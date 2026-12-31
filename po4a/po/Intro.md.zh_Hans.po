@@ -1,0 +1,1106 @@
+# Chinese translations for po package
+# Copyright (C) 2025 Free Software Foundation, Inc.
+# This file is distributed under the same license as the po package.
+# Automatically generated, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: po 4a\n"
+"POT-Creation-Date: 2026-06-14 03:36+0000\n"
+"PO-Revision-Date: 2025-05-15 03:06+0000\n"
+"Last-Translator: running-grass <grass@grass.show>\n"
+"Language-Team: none\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title #
+#: ../src/Appendices/Install.md:63 ../src/Appendices/Neovim.md:171
+#: ../src/Appendices/Projects.md:593 ../src/Appendices/QTT.md:304
+#: ../src/Tutorial/DPair/Conclusion.md:1
+#: ../src/Tutorial/DataTypes/Conclusion.md:1
+#: ../src/Tutorial/Dependent/Conclusion.md:1 ../src/Tutorial/Eq/Conclusion.md:1
+#: ../src/Tutorial/Folds/Conclusion.md:1
+#: ../src/Tutorial/Functions1/Conclusion.md:1
+#: ../src/Tutorial/Functions2/Conclusion.md:1
+#: ../src/Tutorial/Functor/Conclusion.md:1 ../src/Tutorial/IO/Conclusion.md:1
+#: ../src/Tutorial/Interfaces/Conclusion.md:1
+#: ../src/Tutorial/Intro/Conclusion.md:1
+#: ../src/Tutorial/Predicates/Conclusion.md:1
+#: ../src/Tutorial/Traverse/Conclusion.md:1
+#, no-wrap
+msgid "Conclusion"
+msgstr "结论"
+
+#. type: Plain text
+#: ../src/Appendices/Neovim.md:176 ../src/Appendices/Projects.md:598
+#: ../src/Tutorial/DPair.md:25 ../src/Tutorial/DPair/CSV.md:340
+#: ../src/Tutorial/DPair/DNA.md:241 ../src/Tutorial/DPair/DPair.md:220
+#: ../src/Tutorial/DataTypes.md:12
+#: ../src/Tutorial/DataTypes/Enumerations.md:181
+#: ../src/Tutorial/DataTypes/Exercises1.md:58
+#: ../src/Tutorial/DataTypes/Exercises2.md:55
+#: ../src/Tutorial/DataTypes/Exercises4.md:165
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:269
+#: ../src/Tutorial/DataTypes/Records.md:229
+#: ../src/Tutorial/DataTypes/SumTypes.md:106 ../src/Tutorial/Dependent.md:24
+#: ../src/Tutorial/Dependent/Comptime.md:113
+#: ../src/Tutorial/Dependent/Fin.md:73
+#: ../src/Tutorial/Dependent/LengthIndexedLists.md:280 ../src/Tutorial/Eq.md:17
+#: ../src/Tutorial/Eq/Eq.md:209 ../src/Tutorial/Eq/ProgramsAsProofs.md:176
+#: ../src/Tutorial/Eq/Rewrite.md:112 ../src/Tutorial/Eq/Void.md:160
+#: ../src/Tutorial/Folds.md:21 ../src/Tutorial/Folds/Foldable.md:182
+#: ../src/Tutorial/Folds/Recursion.md:225 ../src/Tutorial/Folds/Totality.md:131
+#: ../src/Tutorial/Functions1.md:12 ../src/Tutorial/Functions1/Currying.md:40
+#: ../src/Tutorial/Functions1/Exercises.md:77
+#: ../src/Tutorial/Functions1/FunctionComposition.md:57
+#: ../src/Tutorial/Functions1/FunctionsWithMultipleArguments.md:35
+#: ../src/Tutorial/Functions1/HigherOrder.md:70
+#: ../src/Tutorial/Functions1/Lambdas.md:44
+#: ../src/Tutorial/Functions1/Operators.md:121 ../src/Tutorial/Functions2.md:14
+#: ../src/Tutorial/Functions2/Holes.md:194
+#: ../src/Tutorial/Functions2/LetBindings.md:204
+#: ../src/Tutorial/Functions2/TheTruth.md:209 ../src/Tutorial/Functor.md:18
+#: ../src/Tutorial/Functor/Applicative.md:424
+#: ../src/Tutorial/Functor/Functor.md:261 ../src/Tutorial/Functor/Monad.md:118
+#: ../src/Tutorial/IO.md:12 ../src/Tutorial/IO/DoUnsugared.md:237
+#: ../src/Tutorial/IO/Files.md:62 ../src/Tutorial/IO/Impl.md:49
+#: ../src/Tutorial/IO/PureSideEffects.md:181 ../src/Tutorial/Interfaces.md:44
+#: ../src/Tutorial/Interfaces/Basics.md:107
+#: ../src/Tutorial/Interfaces/More.md:95
+#: ../src/Tutorial/Interfaces/Prelude.md:180 ../src/Tutorial/Intro.md:16
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:50
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:45
+#: ../src/Tutorial/Intro/ShapeOfADef.md:103 ../src/Tutorial/Predicates.md:22
+#: ../src/Tutorial/Predicates/Contracts.md:267
+#: ../src/Tutorial/Predicates/ErrorHandling.md:277
+#: ../src/Tutorial/Predicates/Preconditions.md:164
+#: ../src/Tutorial/Predicates/Truth.md:276 ../src/Tutorial/Prim.md:15
+#: ../src/Tutorial/Prim/Integers.md:181 ../src/Tutorial/Prim/Prim.md:174
+#: ../src/Tutorial/Prim/Refined.md:143 ../src/Tutorial/Prim/Strings.md:130
+#: ../src/Tutorial/Traverse.md:22 ../src/Tutorial/Traverse/CSV.md:149
+#: ../src/Tutorial/Traverse/Composition.md:147
+#: ../src/Tutorial/Traverse/State.md:192
+#, no-wrap
+msgid ""
+"<!-- vi: filetype=idris2:syntax=markdown\n"
+"-->\n"
+msgstr ""
+"<!-- vi: filetype=idris2:syntax=markdown\n"
+"-->\n"
+
+#. type: Title ##
+#: ../src/Tutorial/Dependent.md:1 ../src/Tutorial/Intro/AboutTheLanguage.md:33
+#, no-wrap
+msgid "Dependent Types"
+msgstr "依值类型"
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Conclusion.md:15
+#: ../src/Tutorial/Intro/Conclusion.md:7
+#, no-wrap
+msgid "What's next?"
+msgstr "接下来做什么？"
+
+#. type: Title #
+#: ../src/Tutorial/Intro.md:1
+#, no-wrap
+msgid "Introduction"
+msgstr "引言"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro.md:4
+msgid ""
+"Many of the Markdown files [making up this book](https://github.com/idris-"
+"community/idris2-tutorial) (those with a `.md` file extension) are "
+"_literate_ Idris files, consisting of a mixture of Markdown and Idris code, "
+"and can be type checked and built just like regular code by the Idris "
+"compiler. You can identify a document as a literate Idris document if it "
+"contains a `module` declaration, like so:"
+msgstr ""
+"[构成本书](https://github.com/idris-community/idris2-tutorial)的许多 "
+"Markdown 文件（扩展名为 `.md` 的文件）是 _文学化_ Idris 文件，由 Markdown 和 "
+"Idris 代码混合而成，可以像常规代码一样由 Idris 编译器进行类型检查并构建。如果"
+"一份文档包含 `module` 声明，就可以认定它是文学化 Idris 文档，例如："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Intro.md:5
+#, no-wrap
+msgid "module Tutorial.Intro\n"
+msgstr "module Tutorial.Intro\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro.md:10
+msgid ""
+"Even though this file (`src/Tutorial/Intro.md`) has no actual code in it, by "
+"including that `module` declaration, it qualifies as a literate Idris file. "
+"A module name consists of a list of identifiers separated by dots and must "
+"reflect the folder structure plus the module file's name, starting from the "
+"source directory. For instance, as this file's path, from the root of the "
+"`src` directory is `Tutorial/Intro.md`, it's module name _must_ be "
+"`Tutorial.Intro`."
+msgstr ""
+"尽管这个文件（`src/Tutorial/Intro.md`）中并没有实际代码，但通过包含该 "
+"`module` 声明，它仍然算作一个文学化 Idris 文件。模块名由以点分隔的标识符列表"
+"组成，并且必须反映从源目录开始的文件夹结构加上模块文件名。例如，由于此文件从 "
+"`src` 目录根开始的路径是 `Tutorial/Intro.md`，它的模块名 _必须_ 是 "
+"`Tutorial.Intro`。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro.md:12
+msgid ""
+"Before starting this book, make sure you have the Idris compiler installed "
+"on your computer. While it is technically possible to work through this book "
+"without it, we recommend that you have the _pack_ package manager installed "
+"and have a skeleton package setup as described in the [Getting Started with "
+"pack and Idris2](../Appendices/Install.md) appendix, as such a setup is "
+"assumed."
+msgstr ""
+"在开始阅读本书之前，请确保你的计算机上已安装 Idris 编译器。虽然从技术上讲，没"
+"有它也可以完成本书的学习，但我们建议你安装 _pack_ 包管理器，并按照[使用 pack "
+"和 Idris2 入门](../Appendices/Install.md)附录中所述搭建一个骨架包结构，因为本"
+"书假定你已经具备这样的环境。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro.md:14
+msgid ""
+"Later in the book, you will encounter various exercises. The solutions to "
+"these exercises can be found as regular Idris files in the `src/Solutions` "
+"directory of the [git repository](https://github.com/idris-community/idris2-"
+"tutorial/tree/main/src/Solutions), or in syntax highlight form in the "
+"\"Exercise Solutions\" section at the bottom of the navigation sidebar."
+msgstr ""
+"在本书的后续内容中，你会遇到各种练习。这些练习的解答可以在 [git 仓库]"
+"(https://github.com/idris-community/idris2-tutorial/tree/main/src/Solutions)"
+"的 `src/Solutions` 目录中以普通 Idris 文件的形式找到，也可以在导航侧边栏底部"
+"的“练习解答”部分以语法高亮的形式查看。"
+
+#. type: Title #
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:1
+#, no-wrap
+msgid "About the Idris Programming Language"
+msgstr "关于 Idris 编程语言"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:4
+msgid ""
+"Idris is a *pure*, *dependently typed*, *total* *functional* programming "
+"language."
+msgstr "Idris 是一种*纯粹*、*依值类型*、*全*的*函数式*编程语言。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:6
+msgid ""
+"Lets break that down and explore what each of those terms means on their own."
+msgstr "让我们逐一拆解，探讨其中每个术语各自的含义。"
+
+#. type: Title ##
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:7
+#, no-wrap
+msgid "Functional Programming"
+msgstr "函数式编程"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:10
+msgid ""
+"In functional programming languages, functions are *first-class constructs*, "
+"meaning that they can be assigned to variables, passed as arguments to other "
+"functions, and returned as results from functions, just like any other value "
+"in the language. Unlike in, for instance, object-oriented languages, "
+"functions are the main form of abstraction in functional programming."
+msgstr ""
+"在函数式编程语言中，函数是*一等公民*，这意味着它们可以像语言中的其他任何值一"
+"样被赋给变量、作为参数传递给其他函数，以及作为函数的结果返回。例如，与面向对"
+"象语言不同，函数是函数式编程中的主要抽象形式。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:12
+msgid ""
+"Whenever we find a common pattern or (almost) identical code in several "
+"parts of a project, we try to implement an abstraction over it to avoid "
+"write the same code multiple times. In functional programming, we do this by "
+"introducing one or more new functions implementing the required behavior, "
+"often trying to be as general as possible to maximize the versatility and re-"
+"usability of our functions."
+msgstr ""
+"每当我们在项目的多个部分中发现共同模式或（几乎）相同的代码时，我们都会尝试对"
+"其实施抽象，以避免多次编写相同的代码。在函数式编程中，我们通过引入一个或多个"
+"实现所需行为的新函数来做到这一点，并且通常尽量保持通用，以最大化函数的通用性"
+"和可复用性。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:14
+msgid ""
+"Functional programming languages are concerned with the evaluation of "
+"functions, unlike imperative languages, which are concerned with the "
+"execution of statements."
+msgstr "函数式编程语言关注的是函数的求值，而传统命令式语言关注的是语句的执行。"
+
+#. type: Title ##
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:15
+#, no-wrap
+msgid "Pure Functional Programming"
+msgstr "纯函数式编程"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:18
+#, no-wrap
+msgid "*Pure* functional programming languages come with an additional important guarantee:\n"
+msgstr "*纯粹*函数式编程语言还附带一项额外的重要保证：\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:20
+msgid ""
+"Functions don't have side effects, like writing to a file or mutating global "
+"state. They can only compute a result from their arguments possibly by "
+"invoking other pure functions, *and nothing else*. Given the same input, a "
+"pure function will *always* generate the same output, this property is known "
+"as [referential transparency](https://en.wikipedia.org/wiki/"
+"Referential_transparency)."
+msgstr ""
+"函数不会产生副作用，例如写入文件或修改全局状态。它们只能根据参数计算出一个结"
+"果，期间可能会调用其他纯函数，*除此之外别无他法*。给定相同的输入，纯函数将*总"
+"是*产生相同的输出，这一性质被称为[引用透明](https://en.wikipedia.org/wiki/"
+"Referential_transparency)。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:22
+msgid "Pure functions have several advantages:"
+msgstr "纯函数有诸多优点："
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:24
+msgid ""
+"They are easy to test by specifying (possibly randomly generated) sets of "
+"input arguments alongside the expected results."
+msgstr "可以通过指定（甚至随机生成）输入参数及期望结果，轻松对其进行测试。"
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:26
+msgid ""
+"They are thread-safe. Since they don't mutate global state, they be used in "
+"several computations running in parallel without interfering with each other."
+msgstr ""
+"纯函数是线程安全的。由于不会修改全局状态，它们可以在多个并行运行的计算中使用"
+"而互不干扰。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:28
+msgid "There are, of course, also some disadvantages:"
+msgstr "当然，纯函数也有一些局限："
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:30
+msgid ""
+"Some algorithms are hard to implement efficiently with only pure functions."
+msgstr "有些算法仅用纯函数难以高效实现。"
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:32
+msgid ""
+"Writing programs that actually *do* something (have some observable effect) "
+"is a bit tricky, but certainly possible."
+msgstr ""
+"要编写真正*产生效果*（即有可观察副作用）的程序会更复杂一些，但绝对可行。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:36
+msgid ""
+"Idris is a strongly, statically typed programming language. Every expression "
+"is given a *type* (for instance: integer, list of strings, boolean, function "
+"from integer to boolean, etc.), and types are verified at compile time to "
+"rule out certain common programming errors."
+msgstr ""
+"Idris 是一种强类型、静态类型的编程语言。这意味着每个 Idris 表达式都有一个*类"
+"型*（如：整数、字符串列表、布尔值、从整数到布尔值的函数等），并且类型会在编译"
+"时被检查，以避免常见的编程错误。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:38
+msgid ""
+"For instance, if a function expects an argument of type `String` (a sequence "
+"of unicode characters, such as `\"Hello123\"`), it is a *type error* to "
+"invoke this function with an argument of type `Integer`, and Idris will "
+"refuse to compile such an ill-typed program."
+msgstr ""
+"例如，如果某个函数需要 `String` 类型的参数（即 Unicode 字符序列，如 "
+"`\"Hello123\"`），而你用 `Integer` 类型的参数调用它，这就是*类型错误*，Idris "
+"编译器会拒绝为这种类型错误的程序生成可执行文件。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:40
+msgid ""
+"Being *statically typed* means that Idris will catch type errors at *compile "
+"time*, before it generates an executable program that can be run. This "
+"stands in contrast with *dynamically typed* languages such as Python, which "
+"check for type errors at *runtime*, while a program is already being "
+"executed. It is the goal of statically typed languages to catch as many type "
+"errors as possible before there even is a program that can be run."
+msgstr ""
+"*静态类型*意味着 Idris 会在*编译时*捕获类型错误，即在生成可执行程序之前就能发"
+"现错误。这与*动态类型*语言（如 Python）形成对比，后者在程序已经执行时于*运行"
+"时*检查类型错误。静态类型语言的目标是在甚至还没有可运行的程序之前，就尽可能多"
+"地捕获类型错误。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:42
+msgid ""
+"Furthermore, Idris is *dependently typed*, which is one of its most "
+"characteristic properties in comparison to other programming languages. In "
+"Idris, types are *first class*: Types can be passed as arguments to "
+"functions, and functions can return types as their results. Types can also "
+"*depend* on other *values*, as one example, the return type of a function "
+"can depend on the value of one of its arguments. This is a quite abstract "
+"statement that may be difficult to grasp at first, but we will be exploring "
+"its meaning and the profound impact it has on programming through example as "
+"we move through this book."
+msgstr ""
+"此外，Idris 还是*依值类型*的，这是它与其他编程语言相比最具代表性的特性之一。"
+"在 Idris 中，类型是*一等公民*：类型可以作为参数传递给函数，函数也可以返回类型"
+"作为结果。类型还可以*依赖于*其他*值*，例如，函数的返回类型可以依赖于其某个参"
+"数的值。这是一个相当抽象的说法，起初可能难以理解，但随着我们阅读本书，我们将"
+"通过示例探讨它的含义及其对编程的深远影响。"
+
+#. type: Title ##
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:43
+#, no-wrap
+msgid "Total Functions"
+msgstr "全函数"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:46
+msgid ""
+"A *total* function is a pure function which is guaranteed to return a value "
+"of its return type for every possible set of inputs in a finite number of "
+"computational steps. A total function will never fail with an exception or "
+"loop infinitely, although it can still take arbitrarily long to compute its "
+"result."
+msgstr ""
+"*全*函数是一类纯函数，它保证对每一个可能的输入，都能在有限的计算步骤内返回一"
+"个符合预期类型的值。全函数不会因异常而失败，也不会陷入无限循环（尽管计算时间"
+"可能很长）。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:48
+msgid ""
+"Idris comes with a totality checker built-in, which allows us to verify that "
+"the functions we write are provably total. Totality in Idris is opt-in, as "
+"checking the totality of an arbitrary computer program is undecidable in the "
+"general case (a dilemma you may recognize as the [halting problem](https://"
+"en.wikipedia.org/wiki/Halting_problem)). However, if we annotate a function "
+"with the `total` keyword, and the totality checker is unable to verify that "
+"the function is, indeed, total, Idris will fail with a type error. Notably, "
+"failing to determine a function is total is not the same as judging the "
+"function to be non-total."
+msgstr ""
+"Idris 内置了全性检查器，使我们能够验证所写的函数可证明为全函数。Idris 中的全"
+"性检查是可选的，因为在一般情况下，检查任意计算机程序是否为全是不可判定的（你"
+"可能认出这个两难问题就是[停机问题](https://en.wikipedia.org/wiki/"
+"Halting_problem)）。然而，如果我们用 `total` 关键字标注一个函数，而全性检查器"
+"无法验证该函数确实是全的，Idris 就会报类型错误。值得注意的是，无法确定一个函"
+"数是全的，并不等同于判定该函数不是全的。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/Conclusion.md:4
+msgid ""
+"In this introduction we learned about the most basic features of the Idris "
+"programming language. We used the REPL to tinker with our ideas and inspect "
+"the types of things in our code, and we used the Idris compiler to compile "
+"an Idris source file to an executable."
+msgstr ""
+"在本介绍中，我们了解了 Idris 编程语言的最基本功能。我们使用 REPL 来修改我们的"
+"想法并检查代码中事物的类型，我们使用 Idris 编译器将 Idris 源文件编译为可执行"
+"文件。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/Conclusion.md:6
+msgid ""
+"We also learned about the basic shape of a top level definition in Idris, "
+"which always consists of an identifier (its name), a type, and an "
+"implementation."
+msgstr ""
+"我们还了解了 Idris 中顶级定义的基本形式，它始终由标识符（其名称）、类型和实现"
+"组成。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/Conclusion.md:9
+msgid ""
+"In the next chapter, we start programming in Idris for real. We learn how to "
+"write our own pure functions, how functions compose, and how we can treat "
+"functions just like other values and pass them around as arguments to other "
+"functions."
+msgstr ""
+"在下一章中，我们开始真正用 Idris 编程。我们将学习如何编写自己的纯函数、函数如"
+"何组合，以及如何像对待其他值一样对待函数，并把它们作为参数传递给其他函数。"
+
+#. type: Title #
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:1
+#, no-wrap
+msgid "A First Idris Program"
+msgstr "第一个 Idris 程序"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:3
+#, no-wrap
+msgid "module Tutorial.Intro.FirstIdrisProgram\n"
+msgstr "module Tutorial.Intro.FirstIdrisProgram\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:8
+msgid ""
+"While we will often start with the REPL for tinkering with small parts of "
+"the Idris language, for reading some documentation, or for inspecting the "
+"content of an Idris module, lets go ahead and will write a minimal Idris "
+"program to get started with the language."
+msgstr ""
+"虽然我们经常从 REPL 入手，用它来摆弄 Idris 语言的小片段、查阅一些文档，或检"
+"查 Idris 模块的内容，但现在让我们继续编写一个最小的 Idris 程序来入门。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:10
+msgid "Here comes the mandatory *Hello World*:"
+msgstr "接下来是必不可少的 *Hello World*："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:11
+#, no-wrap
+msgid ""
+"main : IO ()\n"
+"main = putStrLn \"Hello World!\"\n"
+msgstr ""
+"main : IO ()\n"
+"main = putStrLn \"Hello World!\"\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:17
+msgid ""
+"We will inspect the code above in some detail in a moment, but first we'd "
+"like to compile and run it. If you have checked out this books source code, "
+"you can run the following from the root directory:"
+msgstr ""
+"稍后我们会更详细地检查上面的代码，但首先我们想编译并运行它。如果你已经检出了"
+"本书的源代码，可以在根目录下运行以下命令："
+
+#. type: Fenced code block (sh)
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:18
+#, no-wrap
+msgid "pack -o hello exec src/Tutorial/Intro/FirstIdrisProgram.md\n"
+msgstr "pack -o hello exec src/Tutorial/Intro/FirstIdrisProgram.md\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:23
+msgid ""
+"This will create an executable called `hello` in the `build/exec` directory, "
+"which can be invoked from the command-line like so (without the dollar "
+"prefix; this is used here to distinguish the terminal command from its "
+"output):"
+msgstr ""
+"这将在目录 `build/exec` 中创建可执行文件 `hello`，可以像这样从命令行调用它"
+"（没有美元前缀；这里用来区分终端命令和它的输出）："
+
+#. type: Fenced code block (sh)
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:24
+#, no-wrap
+msgid ""
+"$ build/exec/hello\n"
+"Hello World!\n"
+msgstr ""
+"$ build/exec/hello\n"
+"Hello World!\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:30
+#, no-wrap
+msgid "The pack program requires an `.ipkg` to be in scope (in the current directory or one of its parent directories), which provides other settings like the source directory to use (`src` in our case). The optional `-o` option provides a name to use for the executable to be generated. Pack comes up with a name of its own it this is not provided. Type `pack help` for a list of available command-line options and commands, and `pack help <cmd>` for help with a specific command.\n"
+msgstr "pack 程序要求作用域内（当前目录或其父目录之一）存在一个 `.ipkg` 文件，它从中获取其他设置，例如要使用的源码目录（本例中为 `src`）。可选的 `-o` 选项用于指定要生成的可执行文件的名称。如果未提供，pack 会自行拟定一个名称。输入 `pack help` 可查看可用的命令行选项和命令列表，输入 `pack help <cmd>` 可获取特定命令的帮助。\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:32
+msgid ""
+"You can also load this source file in a REPL session and invoke function "
+"`main` from there:"
+msgstr ""
+"作为替代方案，您还可以在 REPL 会话中加载此源文件并从那里调用函数 `main`："
+
+#. type: Fenced code block (sh)
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:33
+#, no-wrap
+msgid "pack repl src/Tutorial/Intro/FirstIdrisProgram.md\n"
+msgstr "pack repl src/Tutorial/Intro/FirstIdrisProgram.md\n"
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:37
+#, no-wrap
+msgid ""
+"Tutorial.Intro> :exec main\n"
+"Hello World!\n"
+msgstr ""
+"Tutorial.Intro> :exec main\n"
+"Hello World!\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:43
+msgid ""
+"Go ahead and try both ways of building and running `main` on your system!"
+msgstr "继续尝试在您的系统上构建和运行函数 `main` 的两种方法！"
+
+#. type: Title #
+#: ../src/Tutorial/Intro/ShapeOfADef.md:1
+#, no-wrap
+msgid "The Shape of an Idris Definition"
+msgstr "如何声明一个 Idris 定义"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:3
+#, no-wrap
+msgid "module Tutorial.Intro.ShapeOfADef\n"
+msgstr "module Tutorial.Intro.ShapeOfADef\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:8
+msgid ""
+"Now that we have executed our first Idris program, lets talk a bit more "
+"about the code we had to write to define it."
+msgstr ""
+"现在我们执行了第一个 Idris 程序，接下来我们将更多地讨论我们如何编写代码来定义"
+"它。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:10
+msgid "A typical top level function in Idris consists of three things:"
+msgstr "Idris 中一个典型的顶层函数由三部分组成："
+
+#. type: Bullet: '1. '
+#: ../src/Tutorial/Intro/ShapeOfADef.md:14
+msgid "The function's name (`main` in our case)"
+msgstr "函数的名称（本例中为 `main`）"
+
+#. type: Bullet: '2. '
+#: ../src/Tutorial/Intro/ShapeOfADef.md:14
+msgid "Its type (`IO ()`)"
+msgstr "它的类型（`IO ()`）"
+
+#. type: Bullet: '3. '
+#: ../src/Tutorial/Intro/ShapeOfADef.md:14
+msgid "Its implementation (`putStrLn \"Hello World\"`)"
+msgstr "它的实现（`putStrLn \"Hello World\"`）"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:16
+msgid ""
+"Lets explore these parts through a couple of examples, starting out by "
+"defining a constant for the largest unsigned 8 bit integer:"
+msgstr ""
+"让我们通过几个例子来探索这些部分，首先为最大的无符号 8 位整数定义一个常量："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:17
+#, no-wrap
+msgid ""
+"maxBits8 : Bits8\n"
+"maxBits8 = 255\n"
+msgstr ""
+"maxBits8 : Bits8\n"
+"maxBits8 = 255\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:23
+msgid "The first line can be read as:"
+msgstr "第一行可以读作："
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:25
+#, no-wrap
+msgid "> We'd like to declare a (nullary, or zero argument) function `maxBits8`. It is of type `Bits8`.\n"
+msgstr "> 我们想声明一个（零元，即无参数的）函数 `maxBits8`。它的类型是 `Bits8`。\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:27
+msgid ""
+"This is called the *function declaration*, we declare that there shall be a "
+"function of the given name and type."
+msgstr "这被称为*函数声明*，我们在此声明存在一个具有给定名称和类型的函数。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:29
+msgid "The second line reads:"
+msgstr "第二行读作："
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:31
+#, no-wrap
+msgid "> The result of invoking `maxBits8` should be `255`. (As you can see, we can use integer literals for other integral types and not just `Integer`.)\n"
+msgstr "> 调用 `maxBits8` 的结果应为 `255`。（如你所见，整数类型也可以使用整数字面量，而不仅仅是 `Integer`。）\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:33
+msgid ""
+"This is called the *function definition*, the function `maxBits8` should "
+"behave as described here when being evaluated."
+msgstr "这被称为*函数定义*，函数 `maxBits8` 在求值时应当如此处所述。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:35
+msgid ""
+"We can inspect this at the REPL, load this source file into an Idris REPL "
+"(as described in the previous section, this time using `src/Tutorial/Intro/"
+"ShapeOfADef.md` as the source file), and try running the following tests:"
+msgstr ""
+"我们可以在 REPL 中检查这一点：将此源文件加载到 Idris REPL 中（如上一节所述，"
+"这次使用 `src/Tutorial/Intro/ShapeOfADef.md` 作为源文件），然后尝试运行以下测"
+"试："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:36
+#, no-wrap
+msgid ""
+"Tutorial.Intro> maxBits8\n"
+"255\n"
+"Tutorial.Intro> :t maxBits8\n"
+"Tutorial.Intro.maxBits8 : Bits8\n"
+msgstr ""
+"Tutorial.Intro> maxBits8\n"
+"255\n"
+"Tutorial.Intro> :t maxBits8\n"
+"Tutorial.Intro.maxBits8 : Bits8\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:44
+msgid "We can also use `maxBits8` as part of another expression:"
+msgstr "我们也可以使用 `maxBits8` 作为另一个表达式的一部分："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:45
+#, no-wrap
+msgid ""
+"Tutorial.Intro> maxBits8 - 100\n"
+"155\n"
+msgstr ""
+"Tutorial.Intro> maxBits8 - 100\n"
+"155\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:51
+msgid ""
+"We previously described `maxBits8` as a *nullary function*, which is just a "
+"fancy word for a *constant*. Let's write and test our first *real* function:"
+msgstr ""
+"我将 `maxBits8` 称为*零元函数*，它只是*常量*的一个花哨的同义词。让我们编写并"
+"测试我们的第一个*真实*的函数："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:52
+#, no-wrap
+msgid ""
+"distanceToMax : Bits8 -> Bits8\n"
+"distanceToMax n = maxBits8 - n\n"
+msgstr ""
+"distanceToMax : Bits8 -> Bits8\n"
+"distanceToMax n = maxBits8 - n\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:58
+msgid "This introduces some new syntax and a new kind of type: Function types."
+msgstr "这引入了一些新语法和一种新的类型：函数类型。"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:60
+#, no-wrap
+msgid "`distanceToMax : Bits8 -> Bits8` can be read as:\n"
+msgstr "`distanceToMax : Bits8 -> Bits8` 可以读作：\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:62
+#, no-wrap
+msgid "> `distanceToMax` is a function of one argument, with type `Bits8`, which returns a result of type `Bits8`.\n"
+msgstr "> `distanceToMax` 是一个单参数函数，参数类型为 `Bits8`，返回类型为 `Bits8` 的结果。\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:64
+msgid ""
+"In the implementation, the argument is given a local identifier (a fancy "
+"term for \"name\") `n`, which is then used in the calculation on the right "
+"hand side. Go ahead and try this function at the REPL:"
+msgstr ""
+"在实现中，该参数被赋予一个局部标识符（“名称”的别致说法）`n`，随后在右侧的计算"
+"中使用。继续在 REPL 中尝试这个函数："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:65
+#, no-wrap
+msgid ""
+"Tutorial.Intro> distanceToMax 12\n"
+"243\n"
+"Tutorial.Intro> :t distanceToMax\n"
+"Tutorial.Intro.distanceToMax : Bits8 -> Bits8\n"
+"Tutorial.Intro> :t distanceToMax 12\n"
+"distanceToMax 12 : Bits8\n"
+msgstr ""
+"Tutorial.Intro> distanceToMax 12\n"
+"243\n"
+"Tutorial.Intro> :t distanceToMax\n"
+"Tutorial.Intro.distanceToMax : Bits8 -> Bits8\n"
+"Tutorial.Intro> :t distanceToMax 12\n"
+"distanceToMax 12 : Bits8\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:75
+msgid ""
+"As a final example, let's implement a function that calculates the square of "
+"an integer:"
+msgstr "作为最后一个例子，让我们实现一个计算整数平方的函数："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:76
+#, no-wrap
+msgid ""
+"square : Integer -> Integer\n"
+"square n = n * n\n"
+msgstr ""
+"square : Integer -> Integer\n"
+"square n = n * n\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:82
+msgid ""
+"We now learn a very important aspect of programming in Idris: Idris is a "
+"*statically typed* programming language. We are not allowed to freely mix "
+"types as we please, doing so will result in an error message from the type "
+"checker (which is part of Idris's compilation process). For instance, if we "
+"try the following at the REPL, we will get a type error:"
+msgstr ""
+"我们现在要学习 Idris 编程的一个非常重要的方面：Idris 是*静态类型*编程语言，不"
+"能随意混用不同类型。否则会收到类型检查器的报错（类型检查是 Idris 编译过程的一"
+"部分）。例如，在 REPL 中尝试如下操作时会报类型错误："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:83
+#, no-wrap
+msgid ""
+"Tutorial.Intro> square maxBits8\n"
+"Error: ...\n"
+msgstr ""
+"Tutorial.Intro> square maxBits8\n"
+"Error: ...\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:89
+msgid ""
+"This is because `square` expects an argument of type `Integer`, but "
+"`maxBits8` is of type `Bits8`. Many primitive types can be converted back "
+"and forth between each other (sometimes with the risk of loss of precision) "
+"using function `cast` (we will cover `cast` in further detail in the section "
+"on Interfaces in the Prelude):"
+msgstr ""
+"这是因为 `square` 期望一个 `Integer` 类型的参数，而 `maxBits8` 的类型是 "
+"`Bits8`。许多原语类型可以借助 `cast` 函数相互转换（有时可能丢失精度；我们将"
+"在 Prelude 的 Interfaces 一节中进一步详细介绍 `cast`）："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:90
+#, no-wrap
+msgid ""
+"Tutorial.Intro> square (cast maxBits8)\n"
+"65025\n"
+msgstr ""
+"Tutorial.Intro> square (cast maxBits8)\n"
+"65025\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/ShapeOfADef.md:96
+msgid ""
+"Notice that the above result is much larger than `maxBits8`. This is because "
+"`maxBits8` is first converted to an `Integer` of the same value, which is "
+"then squared. If we instead squared `maxBits8` directly, the result would be "
+"truncated to still fit in the range of valid `Bits8`s:"
+msgstr ""
+"请注意，上面的结果远大于 `maxBits8`。这是因为 `maxBits8` 先被转换为同值的 "
+"`Integer`，然后进行平方。如果我们改为直接对 `maxBits8` 求平方，结果会被截断以"
+"仍然落在 `Bits8` 的有效范围内："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/ShapeOfADef.md:97
+#, no-wrap
+msgid ""
+"Tutorial.Intro> maxBits8 * maxBits8\n"
+"1\n"
+msgstr ""
+"Tutorial.Intro> maxBits8 * maxBits8\n"
+"1\n"
+
+#. type: Title #
+#: ../src/Tutorial/Intro/UsingTheRepl.md:1
+#, no-wrap
+msgid "Using the REPL"
+msgstr "使用 REPL"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/UsingTheRepl.md:4
+msgid ""
+"Idris comes with a REPL (*Read Evaluate Print Loop*), which is useful for "
+"tinkering with small ideas, and for quickly experimenting with the code we "
+"just wrote. To start a REPL session, run the following command in a terminal:"
+msgstr ""
+"Idris 自带了一个非常实用的 REPL（即 *Read Evaluate Print Loop*，读-求值-打印-"
+"循环），我们可以用它来尝试小想法，或快速测试刚写的代码。要启动 REPL 会话，请"
+"在终端输入："
+
+#. type: Fenced code block (sh)
+#: ../src/Tutorial/Intro/UsingTheRepl.md:5
+#, no-wrap
+msgid "pack repl\n"
+msgstr "pack repl\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/UsingTheRepl.md:10
+msgid "Idris should now be ready to accept your commands:"
+msgstr "Idris 现在应该准备好接受你的命令了："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/UsingTheRepl.md:11
+#, no-wrap
+msgid ""
+"     ____    __     _         ___\n"
+"    /  _/___/ /____(_)____   |__ \\\n"
+"    / // __  / ___/ / ___/   __/ /     Version 0.5.1-3c532ea35\n"
+"  _/ // /_/ / /  / (__  )   / __/      https://www.idris-lang.org\n"
+" /___/\\__,_/_/  /_/____/   /____/      Type :? for help\n"
+"\n"
+"Welcome to Idris 2.  Enjoy yourself!\n"
+"Main>\n"
+msgstr ""
+"     ____    __     _         ___\n"
+"    /  _/___/ /____(_)____   |__ \\\n"
+"    / // __  / ___/ / ___/   __/ /     Version 0.5.1-3c532ea35\n"
+"  _/ // /_/ / /  / (__  )   / __/      https://www.idris-lang.org\n"
+" /___/\\__,_/_/  /_/____/   /____/      Type :? for help\n"
+"\n"
+"Welcome to Idris 2.  Enjoy yourself!\n"
+"Main>\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/UsingTheRepl.md:23
+msgid ""
+"We can go ahead and enter some simple arithmetic expressions, Idris will "
+"*evaluate* them and print the result:"
+msgstr "我们可以输入一些简单的算术表达式，Idris 会*求值*并输出结果："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/UsingTheRepl.md:24
+#, no-wrap
+msgid ""
+"Main> 2 * 4\n"
+"8\n"
+"Main> 3 * (7 + 100)\n"
+"321\n"
+msgstr ""
+"Main> 2 * 4\n"
+"8\n"
+"Main> 3 * (7 + 100)\n"
+"321\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/UsingTheRepl.md:32
+msgid ""
+"Since every expression in Idris has a *type*, we might want to inspect those "
+"as well:"
+msgstr ""
+"由于 Idris 中每个表达式都有对应的*类型*，我们也可以查看它们的类型信息："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/UsingTheRepl.md:33
+#, no-wrap
+msgid ""
+"Main> :t 2\n"
+"2 : Integer\n"
+msgstr ""
+"Main> :t 2\n"
+"2 : Integer\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/UsingTheRepl.md:39
+msgid ""
+"`:t` is a command specific to the Idris REPL (it is not part of the Idris "
+"programming language), and it is used to inspect the type of an expression:"
+msgstr ""
+"这里的 `:t` 是 Idris REPL 的命令（不是 Idris 语言本身的一部分），用于查看表达"
+"式的类型。"
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Intro/UsingTheRepl.md:40
+#, no-wrap
+msgid ""
+"Main> :t 2 * 4\n"
+"2 * 4 : Integer\n"
+msgstr ""
+"Main> :t 2 * 4\n"
+"2 * 4 : Integer\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/UsingTheRepl.md:45
+msgid ""
+"Whenever we perform calculations involving integer literals without "
+"explicitly specifying the types involved, Idris will assume the `Integer` "
+"type by default. `Integer` is an *arbitrary precision* (there is no hard-"
+"coded maximum value) signed integer type. It is one of the *primitive types* "
+"built into the language. Other primitives include fixed precision signed and "
+"unsigned integral types (`Bits8`, `Bits16`, `Bits32` `Bits64`, `Int8`, "
+"`Int16`, `Int32`, and `Int64`), double precision (64 bit) floating point "
+"numbers (`Double`), unicode characters (`Char`) and strings of unicode "
+"characters (`String`)."
+msgstr ""
+"每当我们使用整数字面量进行计算而未显式指定所涉及的类型时，Idris 默认会采用 "
+"`Integer` 类型。`Integer` 是一种*任意精度*（没有硬编码的最大值）的有符号整数"
+"类型，是语言内置的*原语类型*之一。其他原语类型包括定长有符号和无符号整数类型"
+"（`Bits8`、`Bits16`、`Bits32`、`Bits64`、`Int8`、`Int16`、`Int32` 和 "
+"`Int64`）、双精度（64 位）浮点数（`Double`）、Unicode 字符（`Char`）和 "
+"Unicode 字符串（`String`）。"
+
+#. type: Title #
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:1
+#, no-wrap
+msgid "Where to get Help"
+msgstr "在哪里可以获得帮助"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:4
+msgid ""
+"There are several resources available online and in print, where you can "
+"find help and documentation about the Idris programming language. Here is a "
+"non-comprehensive list:"
+msgstr ""
+"有许多线上和纸质资源可以查阅 Idris 编程语言的帮助和文档，下面列出部分常用参"
+"考："
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:6
+msgid ""
+"[Type-Driven Development with Idris](https://www.manning.com/books/type-"
+"driven-development-with-idris)"
+msgstr ""
+"[使用 Idris 进行类型驱动开发](https://www.manning.com/books/type-driven-"
+"development-with-idris)"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:8
+#, no-wrap
+msgid "  *The* Idris book! This describes in great detail the core concepts for using Idris and dependent types to write robust and concise code. It uses Idris 1 in its examples, so parts of it have to be slightly adjusted when using Idris 2. There is also a [list of required updates](https://idris2.readthedocs.io/en/latest/typedd/typedd.html).\n"
+msgstr "*专门*讲 Idris 的书！这描述得很详细。使用 Idris 和依值类型的核心概念编写健壮和简洁的代码。它使用 Idris 1 实现书中的例子，所以使用 Idris 2 时它的一部分必须稍微调整，有一个[所需更新列表](https://idris2.readthedocs.io/en/latest/typedd/typedd.html)。\n"
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:10
+msgid ""
+"[A Crash Course in Idris 2](https://idris2.readthedocs.io/en/latest/tutorial/"
+"index.html)"
+msgstr ""
+"[Idris 2 速成课程](https://idris2.readthedocs.io/en/latest/tutorial/"
+"index.html)"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:12
+#, no-wrap
+msgid "  The official Idris 2 tutorial. A comprehensive but dense explanation of all features of Idris 2. I find this to be useful as a reference, and as such it is highly accessible. However, it is not an introduction to functional programming or type-driven development in general.\n"
+msgstr "Idris 2 官方教程，对 Idris 2 的所有特性做了全面而深入的讲解，适合作为参考手册。但它并不是函数式编程或类型驱动开发的入门读物。\n"
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:14
+msgid "[The Idris 2 GitHub Repository](https://github.com/idris-lang/Idris2)"
+msgstr "[Idris 2 GitHub 存储库](https://github.com/idris-lang/Idris2)"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:16
+#, no-wrap
+msgid "  Look here for detailed installation instructions and some introductory material. There is also a [wiki](https://github.com/idris-lang/Idris2/wiki), where you can find a [list of editor plugins](https://github.com/idris-lang/Idris2/wiki/Editor-Support), a [list of external backends](https://github.com/idris-lang/Idris2/wiki/External-backends), and other useful information.\n"
+msgstr "  在这里查看详细的安装说明和一些入门材料。还有一个 [wiki](https://github.com/idris-lang/Idris2/wiki)，你可以在其中找到[编辑器插件列表](https://github.com/idris-lang/Idris2/wiki/Editor-Support)、[外部后端列表](https://github.com/idris-lang/Idris2/wiki/External-backends)以及其他有用的信息。\n"
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:18
+msgid ""
+"[The pack Database](https://github.com/stefan-hoeck/idris2-pack-db/blob/main/"
+"STATUS.md)"
+msgstr ""
+"[pack 数据库](https://github.com/stefan-hoeck/idris2-pack-db/blob/main/"
+"STATUS.md)"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:20
+#, no-wrap
+msgid "  This is the listing of all the libraries included in [pack](https://github.com/stefan-hoeck/idris2-pack)'s collection, which is currently the most comprehensive source of community contributed libraries for Idris 2.\n"
+msgstr "  这里列出了 [pack](https://github.com/stefan-hoeck/idris2-pack) 集合中包含的所有库，它目前是 Idris 2 社区贡献库最全面的来源。\n"
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:22
+msgid "[The Idris 2 Discord Channel](https://discord.gg/UX68fDs2jc)"
+msgstr "[Idris 2 Discord 频道](https://discord.gg/UX68fDs2jc)"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:24
+#, no-wrap
+msgid "  If you get stuck with a piece of code, want to ask about some obscure language feature, want to promote your new library, or want to just hang out with other Idris programmers, this is the place to go. The discord channel is pretty active and *very* friendly towards newcomers.\n"
+msgstr "  如果你被一段代码卡住了，想问一些晦涩的语言功能，想推广你的新库，或者想和其他 Idris 程序员一起出去玩，可以来这个地方。  Discord 频道非常活跃且对新人*非常*友好。\n"
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:26
+msgid "The Idris REPL"
+msgstr "Idris REPL"
+
+#. type: Plain text
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:28
+#, no-wrap
+msgid "  Finally, a lot of useful information can be provided by Idris itself. Many users tend to kep at least one REPL open while working on an Idris project. Text editors can be set up to use the [language server for Idris 2](https://github.com/idris-community/idris2-lsp), which is incredibly useful. In the REPL,\n"
+msgstr "  最后，Idris 本身可以提供很多有用的信息。许多用户在处理 Idris 项目时倾向于至少打开一个 REPL。文本编辑器可以配置为使用 [Idris 2 的语言服务器](https://github.com/idris-community/idris2-lsp)，这非常有用。在 REPL 中，\n"
+
+#. type: Bullet: '  - '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:35
+msgid ""
+"use `:t` to inspect the type of an expression or meta variable (hole): `:t "
+"foldl`,"
+msgstr "使用 `:t` 检查表达式或元变量（孔）的类型：`:t foldl`,"
+
+#. type: Bullet: '  - '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:35
+msgid ""
+"use `:ti` to inspect the type of a function including implicit arguments: "
+"`:ti foldl`,"
+msgstr "使用 `:ti` 检查包含隐式参数的函数类型：`:ti foldl`,"
+
+#. type: Bullet: '  - '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:35
+msgid "use `:m` to list all meta variables (holes) in scope,"
+msgstr "使用 `:m` 列出作用域内的所有元变量（孔），"
+
+#. type: Bullet: '  - '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:35
+msgid ""
+"use `:doc` to access the documentation of a top level function (`:doc the`), "
+"a data type plus all its constructors and available hints (`:doc Bool`), a "
+"language feature (`:doc case`, `:doc let`, `:doc interface`, `:doc record`, "
+"or even `:doc ?`), or an interface (`:doc Uninhabited`),"
+msgstr ""
+"使用 `:doc` 访问顶级函数 (`:doc the`) 的文档，一种数据类型及其所有构造函数和"
+"可用提示 (`:doc Bool` )，语言特性（`:doc case`, `:doc let`, `:doc "
+"interface`, `:doc record`，甚至是 `:doc ?`)，或者一个接口（`:doc "
+"Uninhabited`），"
+
+#. type: Bullet: '  - '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:35
+msgid ""
+"use `:module` to import a module from one of the available packages: "
+"`:module Data.Vect`,"
+msgstr "使用 `:module` 从可用包之一导入模块：`:module Data.Vect`,"
+
+#. type: Bullet: '  - '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:35
+msgid ""
+"use `:browse` to list the names and types of all functions exported by a "
+"loaded module: `:browse Data.Vect`,"
+msgstr ""
+"使用 `:browse` 列出加载模块导出的所有函数的名称和类型： `:browse Data.Vect`,"
+
+#. type: Bullet: '  - '
+#: ../src/Tutorial/Intro/WhereToGetHelp.md:35
+msgid ""
+"use `:help` to get a list of other commands plus a short description for "
+"each."
+msgstr "使用 `:help` 获取其他命令的列表以及每个命令的简短描述。"

@@ -1,0 +1,253 @@
+# Chinese translations for po package
+# Copyright (C) 2025 Free Software Foundation, Inc.
+# This file is distributed under the same license as the po package.
+# Automatically generated, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: po 4a\n"
+"POT-Creation-Date: 2026-06-14 03:36+0000\n"
+"PO-Revision-Date: 2025-05-15 03:06+0000\n"
+"Last-Translator: running-grass <grass@grass.show>\n"
+"Language-Team: none\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title #
+#: ../README.md:1
+#, no-wrap
+msgid "Idris 2 Community Tutorial"
+msgstr "Idris 2 社区教程"
+
+#. type: Plain text
+#: ../README.md:4
+msgid ""
+"This project is an mdbook based off of Stefan Höck's [idris2-tutorial]"
+"(https://github.com/stefan-hoeck/idris2-tutorial). At present, it's largely "
+"just a direct port, but will evolve as the community maintains it."
+msgstr ""
+"本项目是一个基于 Stefan Höck 的 [idris2-tutorial](https://github.com/stefan-"
+"hoeck/idris2-tutorial) 的 mdbook。目前它基本上只是一个直接移植版本，但随着社"
+"区的维护，它将会不断演进。"
+
+#. type: Plain text
+#: ../README.md:6
+msgid ""
+"This book is rendered automatically from the `main` branch with GitHub "
+"pages, which can be viewed at <https://idris-community.github.io/idris2-"
+"tutorial/>. The [summary page](src/SUMMARY.md) can also be used as a table "
+"of contents for direct viewing in GitHub, though the rendered version is "
+"much preferable."
+msgstr ""
+"本书通过 GitHub Pages 从 `main` 分支自动渲染，可在 <https://idris-"
+"community.github.io/idris2-tutorial/> 查看。[摘要页面](src/SUMMARY.md)也可以"
+"作为目录直接在 GitHub 上查看，不过渲染后的版本要好得多。"
+
+#. type: Title ##
+#: ../README.md:7
+#, no-wrap
+msgid "Contributing"
+msgstr "贡献"
+
+#. type: Plain text
+#: ../README.md:10
+msgid ""
+"Please see [`CONTRIBUTING.md`](CONTRIBUTING.md) for style and formatting "
+"guidance before submitting a PR."
+msgstr ""
+"在提交 PR 之前，请先查阅 [`CONTRIBUTING.md`](CONTRIBUTING.md) 中的风格和格式"
+"指南。"
+
+#. type: Title ##
+#: ../README.md:11
+#, no-wrap
+msgid "Dependencies and Building"
+msgstr "依赖与构建"
+
+#. type: Plain text
+#: ../README.md:14
+msgid ""
+"Building this mdbook is slightly complicated, as highlight.js has no support "
+"for idris, we are using [katla](https://github.com/idris-community/katla) to "
+"perform the highlighting, and injecting that highlighting into the Markdown "
+"before mdbook has a chance to see it using the [build-book](scripts/build-"
+"book) Raku script."
+msgstr ""
+"构建这本 mdbook 略显复杂，因为 highlight.js 不支持 Idris，我们使用 [katla]"
+"(https://github.com/idris-community/katla) 来进行语法高亮，并通过 [build-"
+"book](scripts/build-book) Raku 脚本在 mdbook 处理之前将高亮注入 Markdown 中。"
+
+#. type: Title ###
+#: ../README.md:15
+#, no-wrap
+msgid "Idris Dependencies"
+msgstr "Idris 依赖"
+
+#. type: Plain text
+#: ../README.md:18
+msgid ""
+"This project requires [pack](https://github.com/stefan-hoeck/idris2-pack) "
+"and [katla](https://github.com/idris-community/katla) to build."
+msgstr ""
+"构建本项目需要 [pack](https://github.com/stefan-hoeck/idris2-pack) 和 [katla]"
+"(https://github.com/idris-community/katla)。"
+
+#. type: Plain text
+#: ../README.md:20
+msgid ""
+"After either installing pack from your distro's package manager or following "
+"the [quick installation](https://github.com/stefan-hoeck/idris2-pack?"
+"tab=readme-ov-file#quick-installation) directions in pack's readme, you can "
+"install katla with:"
+msgstr ""
+"在通过发行版的包管理器安装 pack，或按照 pack 的 readme 中的[快速安装]"
+"(https://github.com/stefan-hoeck/idris2-pack?tab=readme-ov-file#quick-"
+"installation)说明操作之后，你可以用以下命令安装 katla："
+
+#. type: Fenced code block (sh)
+#: ../README.md:21
+#, no-wrap
+msgid "pack install-app katla\n"
+msgstr "pack install-app katla\n"
+
+#. type: Title ###
+#: ../README.md:25
+#, no-wrap
+msgid "Raku Dependencies"
+msgstr "Raku 依赖"
+
+#. type: Plain text
+#: ../README.md:28
+msgid ""
+"This project requires [Raku](https://rakudo.org/) and the `File::Temp`, "
+"`Shell::Command`, and `paths` modules to build."
+msgstr ""
+"构建本项目需要 [Raku](https://rakudo.org/) 以及 `File::Temp`、"
+"`Shell::Command` 和 `paths` 模块。"
+
+#. type: Plain text
+#: ../README.md:30
+msgid ""
+"I recommend installing raku and [zef](https://github.com/ugexe/zef) through "
+"your distro's package manger. If your package manger has lacks either zef or "
+"raku, installation through [rakubrew](https://rakubrew.org/) is an option, "
+"and if your package manager has raku but lacks zef, zef can be quite easily "
+"[installed from source](https://github.com/ugexe/zef?tab=readme-ov-"
+"file#installation)."
+msgstr ""
+"我建议通过发行版的包管理器安装 raku 和 [zef](https://github.com/ugexe/zef)。"
+"如果你的包管理器缺少 zef 或 raku，可以考虑通过 [rakubrew](https://"
+"rakubrew.org/) 安装；如果你的包管理器有 raku 但缺少 zef，zef 也很容易[从源码"
+"安装](https://github.com/ugexe/zef?tab=readme-ov-file#installation)。"
+
+#. type: Plain text
+#: ../README.md:32
+msgid ""
+"Once you have zef up and running, the dependencies for this project can be "
+"installed with:"
+msgstr "zef 准备就绪后，可以用以下命令安装本项目的依赖："
+
+#. type: Fenced code block (sh)
+#: ../README.md:33
+#, no-wrap
+msgid "zef install File::Temp Shell::Command paths\n"
+msgstr "zef install File::Temp Shell::Command paths\n"
+
+#. type: Title ###
+#: ../README.md:37
+#, no-wrap
+msgid "mdbook"
+msgstr "mdbook"
+
+#. type: Plain text
+#: ../README.md:40
+msgid ""
+"Many distros have mdbook in their package manager, this is the recommended "
+"way to install it. If your distro lacks mdbook, or if the version it "
+"packages proves to be too old to build this project, after setting up a Rust "
+"toolchain with [rustup](https://rustup.rs/), you can install mdbook from "
+"source with:"
+msgstr ""
+"许多发行版的包管理器中都提供 mdbook，这是推荐的安装方式。如果你的发行版缺少 "
+"mdbook，或者其打包的版本对于构建本项目来说太旧，那么在使用 [rustup](https://"
+"rustup.rs/) 设置好 Rust 工具链后，可以这样从源码安装 mdbook："
+
+#. type: Fenced code block (sh)
+#: ../README.md:41
+#, no-wrap
+msgid "cargo install mdbook\n"
+msgstr "cargo install mdbook\n"
+
+#. type: Title ###
+#: ../README.md:45
+#, no-wrap
+msgid "Building"
+msgstr "构建"
+
+#. type: Plain text
+#: ../README.md:48
+msgid "Once you have all the dependencies in place, simply run:"
+msgstr "所有依赖就绪后，只需运行："
+
+#. type: Plain text
+#: ../README.md:53
+#, no-wrap
+msgid ""
+"> [!IMPORTANT]\n"
+"> The `build-book` script assumes that the Idris code in the project has already been built, and will not function properly if the Idris build directory is not populated, as the build files are required by katla to provide syntax highlighting.\n"
+">\n"
+"> Run `pack build` after a clean checkout or making any changes to Idris files to ensure that the build directory is up to date before running the `build-book` script.\n"
+msgstr ""
+"> [!IMPORTANT]\n"
+"> `build-book` 脚本假设项目中的 Idris 代码已经构建完成；如果 Idris 构建目录没有内容，它将无法正常工作，因为 katla 需要这些构建文件来提供语法高亮。\n"
+">\n"
+"> 在干净检出之后或对 Idris 文件做任何修改之后，请先运行 `pack build` 以确保构建目录是最新的，然后再运行 `build-book` 脚本。\n"
+
+#. type: Fenced code block (sh)
+#: ../README.md:54
+#, no-wrap
+msgid "./scripts/build-book\n"
+msgstr "./scripts/build-book\n"
+
+#. type: Plain text
+#: ../README.md:59
+msgid ""
+"from this project's root directory, and the rendered book will be available "
+"in the `book` directory. I recommend using a simple static file server such "
+"as `python -m http.server`to view the rendered book in your browser, simply "
+"opening the files directly in your browser is unlikely to work."
+msgstr ""
+"在本项目根目录下运行，渲染后的书将位于 `book` 目录中。我建议使用一个简单的静"
+"态文件服务器，例如 `python -m http.server`，在浏览器中查看渲染后的书；直接在"
+"浏览器中打开这些文件很可能无法正常工作。"
+
+#. type: Title ###
+#: ../README.md:60
+#, no-wrap
+msgid "Formatting"
+msgstr "格式化"
+
+#. type: Plain text
+#: ../README.md:63
+msgid ""
+"This project uses [mdformat](https://github.com/hukkin/mdformat) to ensure "
+"consistency in Markdown formatting. While this is not strictly necessary to "
+"have locally, it is linted against in CI."
+msgstr ""
+"本项目使用 [mdformat](https://github.com/hukkin/mdformat) 来确保 Markdown 格"
+"式的一致性。虽然本地不一定要安装它，但 CI 会据此进行格式检查。"
+
+#. type: Plain text
+#: ../README.md:65
+msgid ""
+"The mdformat configuration used in CI can be replicated by running the "
+"following commmand from the base directory of the project:"
+msgstr "通过在项目根目录运行以下命令，可以复现 CI 中使用的 mdformat 配置："
+
+#. type: Fenced code block (sh)
+#: ../README.md:66
+#, no-wrap
+msgid "mdformat --wrap=no --number **/*.md\n"
+msgstr "mdformat --wrap=no --number **/*.md\n"

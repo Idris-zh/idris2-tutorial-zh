@@ -1,0 +1,2371 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Stefan Hoeck, Idris Community
+# This file is distributed under the same license as the Idris 2 Community Tutorial package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Idris 2 Community Tutorial 1.0\n"
+"POT-Creation-Date: 2026-06-14 03:36+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title #
+#: ../src/Appendices/Install.md:63 ../src/Appendices/Neovim.md:171
+#: ../src/Appendices/Projects.md:593 ../src/Appendices/QTT.md:304
+#: ../src/Tutorial/DPair/Conclusion.md:1
+#: ../src/Tutorial/DataTypes/Conclusion.md:1
+#: ../src/Tutorial/Dependent/Conclusion.md:1 ../src/Tutorial/Eq/Conclusion.md:1
+#: ../src/Tutorial/Folds/Conclusion.md:1
+#: ../src/Tutorial/Functions1/Conclusion.md:1
+#: ../src/Tutorial/Functions2/Conclusion.md:1
+#: ../src/Tutorial/Functor/Conclusion.md:1 ../src/Tutorial/IO/Conclusion.md:1
+#: ../src/Tutorial/Interfaces/Conclusion.md:1
+#: ../src/Tutorial/Intro/Conclusion.md:1
+#: ../src/Tutorial/Predicates/Conclusion.md:1
+#: ../src/Tutorial/Traverse/Conclusion.md:1
+#, no-wrap
+msgid "Conclusion"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Appendices/Neovim.md:176 ../src/Appendices/Projects.md:598
+#: ../src/Tutorial/DPair.md:25 ../src/Tutorial/DPair/CSV.md:340
+#: ../src/Tutorial/DPair/DNA.md:241 ../src/Tutorial/DPair/DPair.md:220
+#: ../src/Tutorial/DataTypes.md:12
+#: ../src/Tutorial/DataTypes/Enumerations.md:181
+#: ../src/Tutorial/DataTypes/Exercises1.md:58
+#: ../src/Tutorial/DataTypes/Exercises2.md:55
+#: ../src/Tutorial/DataTypes/Exercises4.md:165
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:269
+#: ../src/Tutorial/DataTypes/Records.md:229
+#: ../src/Tutorial/DataTypes/SumTypes.md:106 ../src/Tutorial/Dependent.md:24
+#: ../src/Tutorial/Dependent/Comptime.md:113
+#: ../src/Tutorial/Dependent/Fin.md:73
+#: ../src/Tutorial/Dependent/LengthIndexedLists.md:280 ../src/Tutorial/Eq.md:17
+#: ../src/Tutorial/Eq/Eq.md:209 ../src/Tutorial/Eq/ProgramsAsProofs.md:176
+#: ../src/Tutorial/Eq/Rewrite.md:112 ../src/Tutorial/Eq/Void.md:160
+#: ../src/Tutorial/Folds.md:21 ../src/Tutorial/Folds/Foldable.md:182
+#: ../src/Tutorial/Folds/Recursion.md:225 ../src/Tutorial/Folds/Totality.md:131
+#: ../src/Tutorial/Functions1.md:12 ../src/Tutorial/Functions1/Currying.md:40
+#: ../src/Tutorial/Functions1/Exercises.md:77
+#: ../src/Tutorial/Functions1/FunctionComposition.md:57
+#: ../src/Tutorial/Functions1/FunctionsWithMultipleArguments.md:35
+#: ../src/Tutorial/Functions1/HigherOrder.md:70
+#: ../src/Tutorial/Functions1/Lambdas.md:44
+#: ../src/Tutorial/Functions1/Operators.md:121 ../src/Tutorial/Functions2.md:14
+#: ../src/Tutorial/Functions2/Holes.md:194
+#: ../src/Tutorial/Functions2/LetBindings.md:204
+#: ../src/Tutorial/Functions2/TheTruth.md:209 ../src/Tutorial/Functor.md:18
+#: ../src/Tutorial/Functor/Applicative.md:424
+#: ../src/Tutorial/Functor/Functor.md:261 ../src/Tutorial/Functor/Monad.md:118
+#: ../src/Tutorial/IO.md:12 ../src/Tutorial/IO/DoUnsugared.md:237
+#: ../src/Tutorial/IO/Files.md:62 ../src/Tutorial/IO/Impl.md:49
+#: ../src/Tutorial/IO/PureSideEffects.md:181 ../src/Tutorial/Interfaces.md:44
+#: ../src/Tutorial/Interfaces/Basics.md:107
+#: ../src/Tutorial/Interfaces/More.md:95
+#: ../src/Tutorial/Interfaces/Prelude.md:180 ../src/Tutorial/Intro.md:16
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:50
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:45
+#: ../src/Tutorial/Intro/ShapeOfADef.md:103 ../src/Tutorial/Predicates.md:22
+#: ../src/Tutorial/Predicates/Contracts.md:267
+#: ../src/Tutorial/Predicates/ErrorHandling.md:277
+#: ../src/Tutorial/Predicates/Preconditions.md:164
+#: ../src/Tutorial/Predicates/Truth.md:276 ../src/Tutorial/Prim.md:15
+#: ../src/Tutorial/Prim/Integers.md:181 ../src/Tutorial/Prim/Prim.md:174
+#: ../src/Tutorial/Prim/Refined.md:143 ../src/Tutorial/Prim/Strings.md:130
+#: ../src/Tutorial/Traverse.md:22 ../src/Tutorial/Traverse/CSV.md:149
+#: ../src/Tutorial/Traverse/Composition.md:147
+#: ../src/Tutorial/Traverse/State.md:192
+#, no-wrap
+msgid ""
+"<!-- vi: filetype=idris2:syntax=markdown\n"
+"-->\n"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DPair/Exercises1.md:1
+#: ../src/Tutorial/Dependent/Exercises1.md:1 ../src/Tutorial/Eq/Exercises1.md:1
+#: ../src/Tutorial/Folds/Exercises1.md:1
+#: ../src/Tutorial/Functor/Exercises1.md:1 ../src/Tutorial/IO/Exercises1.md:1
+#: ../src/Tutorial/Predicates/Exercises1.md:1
+#: ../src/Tutorial/Prim/Exercises1.md:1
+#: ../src/Tutorial/Traverse/Exercises1.md:1
+#, no-wrap
+msgid "Exercises part 1"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DPair/Exercises2.md:1
+#: ../src/Tutorial/Dependent/Exercises2.md:1 ../src/Tutorial/Eq/Exercises2.md:1
+#: ../src/Tutorial/Folds/Exercises2.md:1
+#: ../src/Tutorial/Functor/Exercises2.md:1 ../src/Tutorial/IO/Exercises2.md:1
+#: ../src/Tutorial/Interfaces/Exercises2.md:1
+#: ../src/Tutorial/Predicates/Exercises2.md:1
+#: ../src/Tutorial/Prim/Exercises2.md:1
+#: ../src/Tutorial/Traverse/Exercises2.md:1
+#, no-wrap
+msgid "Exercises part 2"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DPair/Exercises3.md:1
+#: ../src/Tutorial/Dependent/Exercises3.md:1 ../src/Tutorial/Eq/Exercises3.md:1
+#: ../src/Tutorial/Folds/Exercises3.md:1
+#: ../src/Tutorial/Functor/Exercises3.md:1 ../src/Tutorial/IO/Exercises3.md:1
+#: ../src/Tutorial/Interfaces/Exercises3.md:1
+#: ../src/Tutorial/Predicates/Exercises3.md:1
+#: ../src/Tutorial/Prim/Exercises3.md:1
+#: ../src/Tutorial/Traverse/Exercises3.md:1
+#, no-wrap
+msgid "Exercises part 3"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Exercises3.md:13 ../src/Tutorial/Folds/Exercises3.md:7
+#: ../src/Tutorial/Functor/Exercises1.md:27
+#: ../src/Tutorial/Traverse/Exercises1.md:32
+#, no-wrap
+msgid ""
+"   data Crud : (i : Type) -> (a : Type) -> Type where\n"
+"     Create : (value : a) -> Crud i a\n"
+"     Update : (id : i) -> (value : a) -> Crud i a\n"
+"     Read   : (id : i) -> Crud i a\n"
+"     Delete : (id : i) -> Crud i a\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Folds/Exercises3.md:17
+#: ../src/Tutorial/Functor/Exercises1.md:39
+#: ../src/Tutorial/Traverse/Exercises1.md:42
+#, no-wrap
+msgid ""
+"   data Response : (e, i, a : Type) -> Type where\n"
+"     Created : (id : i) -> (value : a) -> Response e i a\n"
+"     Updated : (id : i) -> (value : a) -> Response e i a\n"
+"     Found   : (values : List a) -> Response e i a\n"
+"     Deleted : (id : i) -> Response e i a\n"
+"     Error   : (err : e) -> Response e i a\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functions1/HigherOrder.md:26
+#: ../src/Tutorial/Functor/Applicative.md:306
+#: ../src/Tutorial/Traverse/CSV.md:75
+msgid "Let's give this a go at the REPL:"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/Functor.md:1
+#, no-wrap
+msgid "Functor and Friends"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor.md:4
+msgid ""
+"Programming, like mathematics, is about abstraction. We try to model parts "
+"of the real world, reusing recurring patterns by abstracting over them."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor.md:6
+msgid ""
+"In this chapter, we will learn about several related interfaces, which are "
+"all about abstraction and therefore can be hard to understand at the "
+"beginning. Especially figuring out *why* they are useful and *when* to use "
+"them will take time and experience. This chapter therefore comes with tons "
+"of exercises, most of which can be solved with only a few short lines of "
+"code. Don't skip them. Come back to them several times until these things "
+"start feeling natural to you. You will then realize that their initial "
+"complexity has vanished."
+msgstr ""
+
+#. type: Fenced code block (idris hide)
+#: ../src/Tutorial/Functor.md:7
+#, no-wrap
+msgid ""
+"module Tutorial.Functor\n"
+"\n"
+"import Data.List1\n"
+"import Data.String\n"
+"import Data.Vect\n"
+"\n"
+"%default total\n"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/Functor/Applicative.md:1
+#, no-wrap
+msgid "Applicative"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.Functor.Applicative\n"
+"\n"
+"import Tutorial.Functor.Functor\n"
+"\n"
+"import Data.List1\n"
+"import Data.String\n"
+"import Data.Vect\n"
+"\n"
+"%default total\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:16
+msgid ""
+"While `Functor` allows us to map a pure, unary function over a value in a "
+"context, it doesn't allow us to combine n such values under an n-ary "
+"function."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:18
+msgid "For instance, consider the following functions:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:19
+#, no-wrap
+msgid ""
+"liftMaybe2 : (a -> b -> c) -> Maybe a -> Maybe b -> Maybe c\n"
+"liftMaybe2 f (Just va) (Just vb) = Just $ f va vb\n"
+"liftMaybe2 _ _         _         = Nothing\n"
+"\n"
+"liftVect2 : (a -> b -> c) -> Vect n a -> Vect n b -> Vect n c\n"
+"liftVect2 _ []        []        = []\n"
+"liftVect2 f (x :: xs) (y :: ys) = f x y :: liftVect2 f xs ys\n"
+"\n"
+"liftIO2 : (a -> b -> c) -> IO a -> IO b -> IO c\n"
+"liftIO2 f ioa iob = fromPrim $ go (toPrim ioa) (toPrim iob)\n"
+"  where go : PrimIO a -> PrimIO b -> PrimIO c\n"
+"        go pa pb w =\n"
+"          let MkIORes va w2 = pa w\n"
+"              MkIORes vb w3 = pb w2\n"
+"           in MkIORes (f va vb) w3\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:38
+msgid ""
+"This behavior is not covered by `Functor`, yet it is a very common thing to "
+"do. For instance, we might want to read two numbers from standard input "
+"(both operations might fail), calculating the product of the two. Here's the "
+"code:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:39
+#, no-wrap
+msgid ""
+"multNumbers : Num a => Neg a => IO (Maybe a)\n"
+"multNumbers = do\n"
+"  s1 <- getLine\n"
+"  s2 <- getLine\n"
+"  pure $ liftMaybe2 (*) (parseInteger s1) (parseInteger s2)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:48
+msgid ""
+"And it won't stop here. We might just as well want to have `liftMaybe3` for "
+"ternary functions and three `Maybe` arguments and so on, for arbitrary "
+"numbers of arguments."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:50
+msgid ""
+"But there is more: We'd also like to lift pure values into the context in "
+"question. With this, we could do the following:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:51
+#, no-wrap
+msgid ""
+"liftMaybe3 : (a -> b -> c -> d) -> Maybe a -> Maybe b -> Maybe c -> Maybe d\n"
+"liftMaybe3 f (Just va) (Just vb) (Just vc) = Just $ f va vb vc\n"
+"liftMaybe3 _ _         _         _         = Nothing\n"
+"\n"
+"pureMaybe : a -> Maybe a\n"
+"pureMaybe = Just\n"
+"\n"
+"multAdd100 : Num a => Neg a => String -> String -> Maybe a\n"
+"multAdd100 s t = liftMaybe3 calc (parseInteger s) (parseInteger t) (pure 100)\n"
+"  where calc : a -> a -> a -> a\n"
+"        calc x y z = x * y + z\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:66
+msgid ""
+"As you'll of course already know, I am now going to present a new interface "
+"to encapsulate this behavior. It's called `Applicative`. Here is its "
+"definition and an example implementation:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:67
+#, no-wrap
+msgid ""
+"public export\n"
+"interface Functor' f => Applicative' f where\n"
+"  app   : f (a -> b) -> f a -> f b\n"
+"  pure' : a -> f a\n"
+"\n"
+"export\n"
+"implementation Applicative' Maybe where\n"
+"  app (Just fun) (Just val) = Just $ fun val\n"
+"  app _          _          = Nothing\n"
+"\n"
+"  pure' = Just\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:82
+#, no-wrap
+msgid "Interface `Applicative` is of course already exported by the *Prelude*. There, function `app` is an operator sometimes called *app* or *apply*: `(<*>)`.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:84
+msgid ""
+"You may wonder, how functions like `liftMaybe2` or `liftIO3` are related to "
+"operator *apply*. Let me demonstrate this:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:85
+#, no-wrap
+msgid ""
+"liftA2 : Applicative f => (a -> b -> c) -> f a -> f b -> f c\n"
+"liftA2 fun fa fb = pure fun <*> fa <*> fb\n"
+"\n"
+"liftA3 : Applicative f => (a -> b -> c -> d) -> f a -> f b -> f c -> f d\n"
+"liftA3 fun fa fb fc = pure fun <*> fa <*> fb <*> fc\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:94
+#, no-wrap
+msgid "It is really important for you to understand what's going on here, so let's break these down. If we specialize `liftA2` to use `Maybe` for `f`, `pure fun` is of type `Maybe (a -> b -> c)`. Likewise, `pure fun <*> fa` is of type `Maybe (b -> c)`, as `(<*>)` will apply the value stored in `fa` to the function stored in `pure fun` (currying!).\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:96
+msgid ""
+"You'll often see such chains of applications of *apply*, the number of "
+"*applies* corresponding to the arity of the function we lift. You'll "
+"sometimes also see the following, which allows us to drop the initial call "
+"to `pure`, and use the operator version of `map` instead:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:97
+#, no-wrap
+msgid ""
+"liftA2' : Applicative f => (a -> b -> c) -> f a -> f b -> f c\n"
+"liftA2' fun fa fb = fun <$> fa <*> fb\n"
+"\n"
+"liftA3' : Applicative f => (a -> b -> c -> d) -> f a -> f b -> f c -> f d\n"
+"liftA3' fun fa fb fc = fun <$> fa <*> fb <*> fc\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:106
+msgid ""
+"So, interface `Applicative` allows us to lift values (and functions!) into "
+"computational contexts and apply them to values in the same contexts. Before "
+"we will see an extended example why this is useful, I'll quickly introduce "
+"some syntactic sugar for working with applicative functors."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Applicative.md:107
+#, no-wrap
+msgid "Idiom Brackets"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:110
+msgid ""
+"The programming style used for implementing `liftA2'` and `liftA3'` is also "
+"referred to as *applicative style* and is used a lot in Haskell for "
+"combining several effectful computations with a single pure function."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:112
+msgid ""
+"In Idris, there is an alternative to using such chains of operator "
+"applications: Idiom brackets. Here's another reimplementation of `liftA2` "
+"and `liftA3`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:113
+#, no-wrap
+msgid ""
+"liftA2'' : Applicative f => (a -> b -> c) -> f a -> f b -> f c\n"
+"liftA2'' fun fa fb = [| fun fa fb |]\n"
+"\n"
+"liftA3'' : Applicative f => (a -> b -> c -> d) -> f a -> f b -> f c -> f d\n"
+"liftA3'' fun fa fb fc = [| fun fa fb fc |]\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:122
+#, no-wrap
+msgid "The above implementations will be desugared to the one given for `liftA2` and `liftA3`, again *before disambiguating, type checking, and filling in of implicit values*. Like with the *bind* operator, we can therefore write custom implementations for `pure` and `(<*>)`, and Idris will use these if it can disambiguate between the overloaded function names.\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Applicative.md:123
+#, no-wrap
+msgid "Use Case: CSV Reader"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:126
+msgid ""
+"In order to understand the power and versatility that comes with applicative "
+"functors, we will look at a slightly extended example. We are going to write "
+"some utilities for parsing and decoding content from CSV files. These are "
+"files where each line holds a list of values separated by commas (or some "
+"other delimiter). Typically, they are used to store tabular data, for "
+"instance from spread sheet applications. What we would like to do is convert "
+"lines in a CSV file and store the result in custom records, where each "
+"record field corresponds to a column in the table."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:128
+msgid ""
+"For instance, here is a simple example file, containing tabular user "
+"information from a web store: First name, last name, age (optional), email "
+"address, gender, and password."
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Functor/Applicative.md:129
+#, no-wrap
+msgid ""
+"Jon,Doe,42,jon@doe.ch,m,weijr332sdk\n"
+"Jane,Doe,,jane@doe.ch,f,aa433sd112\n"
+"Stefan,Hoeck,,nope@goaway.ch,m,password123\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:136
+msgid ""
+"And here are the Idris data types necessary to hold this information at "
+"runtime. We use again custom string wrappers for increased type safety and "
+"because it will allow us to define for each data type what we consider to be "
+"valid input:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:137
+#, no-wrap
+msgid ""
+"data Gender = Male | Female | Other\n"
+"\n"
+"public export\n"
+"record Name where\n"
+"  constructor MkName\n"
+"  value : String\n"
+"\n"
+"record Email where\n"
+"  constructor MkEmail\n"
+"  value : String\n"
+"\n"
+"record Password where\n"
+"  constructor MkPassword\n"
+"  value : String\n"
+"\n"
+"record User where\n"
+"  constructor MkUser\n"
+"  firstName : Name\n"
+"  lastName  : Name\n"
+"  age       : Maybe Nat\n"
+"  email     : Email\n"
+"  gender    : Gender\n"
+"  password  : Password\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:164
+msgid ""
+"We start by defining an interface for reading fields in a CSV file and "
+"writing implementations for the data types we'd like to read:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:165
+#, no-wrap
+msgid ""
+"public export\n"
+"interface CSVField a where\n"
+"  read : String -> Maybe a\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:172
+msgid ""
+"Below are implementations for `Gender` and `Bool`. I decided to in these "
+"cases encode each value with a single lower case character:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:173
+#, no-wrap
+msgid ""
+"export\n"
+"CSVField Gender where\n"
+"  read \"m\" = Just Male\n"
+"  read \"f\" = Just Female\n"
+"  read \"o\" = Just Other\n"
+"  read _   = Nothing\n"
+"\n"
+"export\n"
+"CSVField Bool where\n"
+"  read \"t\" = Just True\n"
+"  read \"f\" = Just False\n"
+"  read _   = Nothing\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:189
+msgid "For numeric types, we can use the parsing functions from `Data.String`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:190
+#, no-wrap
+msgid ""
+"export\n"
+"CSVField Nat where\n"
+"  read = parsePositive\n"
+"\n"
+"export\n"
+"CSVField Integer where\n"
+"  read = parseInteger\n"
+"\n"
+"export\n"
+"CSVField Double where\n"
+"  read = parseDouble\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:205
+#, no-wrap
+msgid "For optional values, the stored type must itself come with an instance of `CSVField`. We can then treat the empty string `\"\"` as `Nothing`, while a non-empty string will be passed to the encapsulated type's field reader. (Remember that `(<$>)` is an alias for `map`.)\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:206
+#, no-wrap
+msgid ""
+"export\n"
+"CSVField a => CSVField (Maybe a) where\n"
+"  read \"\" = Just Nothing\n"
+"  read s  = Just <$> read s\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:214
+msgid ""
+"Finally, for our string wrappers, we need to decide what we consider to be "
+"valid values. For simplicity, I decided to limit the length of allowed "
+"strings and the set of valid characters."
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:215
+#, no-wrap
+msgid ""
+"readIf : (String -> Bool) -> (String -> a) -> String -> Maybe a\n"
+"readIf p mk s = if p s then Just (mk s) else Nothing\n"
+"\n"
+"isValidName : String -> Bool\n"
+"isValidName s =\n"
+"  let len = length s\n"
+"   in 0 < len && len <= 100 && all isAlpha (unpack s)\n"
+"\n"
+"export\n"
+"CSVField Name where\n"
+"  read = readIf isValidName MkName\n"
+"\n"
+"isEmailChar : Char -> Bool\n"
+"isEmailChar '.' = True\n"
+"isEmailChar '@' = True\n"
+"isEmailChar c   = isAlphaNum c\n"
+"\n"
+"isValidEmail : String -> Bool\n"
+"isValidEmail s =\n"
+"  let len = length s\n"
+"   in 0 < len && len <= 100 && all isEmailChar (unpack s)\n"
+"\n"
+"CSVField Email where\n"
+"  read = readIf isValidEmail MkEmail\n"
+"\n"
+"isPasswordChar : Char -> Bool\n"
+"isPasswordChar ' ' = True\n"
+"-- please note that isSpace holds as well for other characaters than ' '\n"
+"-- e.g. for non-breaking space: isSpace '\\160' = True\n"
+"-- but only ' ' shall be llowed in passwords\n"
+"isPasswordChar c   = not (isControl c) && not (isSpace c)\n"
+"\n"
+"isValidPassword : String -> Bool\n"
+"isValidPassword s =\n"
+"  let len = length s\n"
+"   in 8 < len && len <= 100 && all isPasswordChar (unpack s)\n"
+"\n"
+"CSVField Password where\n"
+"  read = readIf isValidPassword MkPassword\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:258
+msgid ""
+"In a later chapter, we will learn about refinement types and how to store an "
+"erased proof of validity together with a validated value."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:260
+msgid ""
+"We can now start to decode whole lines in a CSV file. In order to do so, we "
+"first introduce a custom error type encapsulating how things can go wrong:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:261
+#, no-wrap
+msgid ""
+"public export\n"
+"data CSVError : Type where\n"
+"  FieldError           : (line, column : Nat) -> (str : String) -> CSVError\n"
+"  UnexpectedEndOfInput : (line, column : Nat) -> CSVError\n"
+"  ExpectedEndOfInput   : (line, column : Nat) -> CSVError\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:270
+msgid ""
+"We can now use `CSVField` to read a single field at a given line and "
+"position in a CSV file, and return a `FieldError` in case of a failure."
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:271
+#, no-wrap
+msgid ""
+"export\n"
+"readField : CSVField a => (line, column : Nat) -> String -> Either CSVError a\n"
+"readField line col str =\n"
+"  maybe (Left $ FieldError line col str) Right (read str)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:279
+msgid ""
+"If we know in advance the number of fields we need to read, we can try and "
+"convert a list of strings to a `Vect` of the given length. This facilitates "
+"reading record values of a known number of fields, as we get the correct "
+"number of string variables when pattern matching on the vector:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:280
+#, no-wrap
+msgid ""
+"toVect : (n : Nat) -> (line, col : Nat) -> List a -> Either CSVError (Vect n a)\n"
+"toVect 0     line _   []        = Right []\n"
+"toVect 0     line col _         = Left (ExpectedEndOfInput line col)\n"
+"toVect (S k) line col []        = Left (UnexpectedEndOfInput line col)\n"
+"toVect (S k) line col (x :: xs) = (x ::) <$> toVect k line (S col) xs\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:289
+msgid ""
+"Finally, we can implement function `readUser` to try and convert a single "
+"line in a CSV-file to a value of type `User`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:290
+#, no-wrap
+msgid ""
+"readUser' : (line : Nat) -> List String -> Either CSVError User\n"
+"readUser' line ss = do\n"
+"  [fn,ln,a,em,g,pw] <- toVect 6 line 0 ss\n"
+"  [| MkUser (readField line 1 fn)\n"
+"            (readField line 2 ln)\n"
+"            (readField line 3 a)\n"
+"            (readField line 4 em)\n"
+"            (readField line 5 g)\n"
+"            (readField line 6 pw) |]\n"
+"\n"
+"readUser : (line : Nat) -> String -> Either CSVError User\n"
+"readUser line = readUser' line . forget . split (',' ==)\n"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Functor/Applicative.md:307
+#, no-wrap
+msgid ""
+"Tutorial.Functor> readUser 1 \"Joe,Foo,46,j@f.ch,m,pw1234567\"\n"
+"Right (MkUser (MkName \"Joe\") (MkName \"Foo\")\n"
+"  (Just 46) (MkEmail \"j@f.ch\") Male (MkPassword \"pw1234567\"))\n"
+"Tutorial.Functor> readUser 7 \"Joe,Foo,46,j@f.ch,m,shortPW\"\n"
+"Left (FieldError 7 6 \"shortPW\")\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:316
+msgid ""
+"Note, how in the implementation of `readUser'` we used an idiom bracket to "
+"map a function of six arguments (`MkUser`) over six values of type `Either "
+"CSVError`. This will automatically succeed, if and only if all of the "
+"parsings have succeeded. It would have been notoriously cumbersome resulting "
+"in much less readable code to implement `readUser'` with a succession of six "
+"nested pattern matches."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:318
+msgid ""
+"However, the idiom bracket above looks still quite repetitive. Surely, we "
+"can do better?"
+msgstr ""
+
+#. type: Title ###
+#: ../src/Tutorial/Functor/Applicative.md:319
+#, no-wrap
+msgid "A Case for Heterogeneous Lists"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:322
+msgid ""
+"It is time to learn about a family of types, which can be used as a generic "
+"representation for record types, and which will allow us to represent and "
+"read rows in heterogeneous tables with a minimal amount of code: "
+"Heterogeneous lists."
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:323
+#, no-wrap
+msgid ""
+"namespace HList\n"
+"  public export\n"
+"  data HList : (ts : List Type) -> Type where\n"
+"    Nil  : HList Nil\n"
+"    (::) : (v : t) -> (vs : HList ts) -> HList (t :: ts)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:332
+msgid ""
+"A heterogeneous list is a list type indexed over a *list of types*. This "
+"allows us to at each position store a value of the type at the same position "
+"in the list index. For instance, here is a variant, which stores three "
+"values of types `Bool`, `Nat`, and `Maybe String` (in that order):"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:333
+#, no-wrap
+msgid ""
+"hlist1 : HList [Bool, Nat, Maybe String]\n"
+"hlist1 = [True, 12, Nothing]\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:339
+msgid ""
+"You could argue that heterogeneous lists are just tuples storing values of "
+"the given types. That's right, of course, however, as you'll learn the hard "
+"way in the exercises, we can use the list index to perform compile-time "
+"computations on `HList`, for instance when concatenating two such lists to "
+"keep track of the types stored in the result at the same time."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:341
+msgid ""
+"But first, we'll make use of `HList` as a means to concisely parse CSV-"
+"lines. In order to do that, we need to introduce a new interface for types "
+"corresponding to whole lines in a CSV-file:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:342
+#, no-wrap
+msgid ""
+"public export\n"
+"interface CSVLine a where\n"
+"  decodeAt : (line, col : Nat) -> List String -> Either CSVError a\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:349
+msgid ""
+"We'll now write two implementations of `CSVLine` for `HList`: One for the "
+"`Nil` case, which will succeed if and only if the current list of strings is "
+"empty. The other for the *cons* case, which will try and read a single field "
+"from the head of the list and the remainder from its tail. We use again an "
+"idiom bracket to concatenate the results:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:350
+#, no-wrap
+msgid ""
+"export\n"
+"CSVLine (HList []) where\n"
+"  decodeAt _ _ [] = Right Nil\n"
+"  decodeAt l c _  = Left (ExpectedEndOfInput l c)\n"
+"\n"
+"export\n"
+"CSVField t => CSVLine (HList ts) => CSVLine (HList (t :: ts)) where\n"
+"  decodeAt l c []        = Left (UnexpectedEndOfInput l c)\n"
+"  decodeAt l c (s :: ss) = [| readField l c s :: decodeAt l (S c) ss |]\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:363
+msgid ""
+"And that's it! All we need to add is two utility function for decoding whole "
+"lines before they have been split into tokens, one of which is specialized "
+"to `HList` and takes an erased list of types as argument to make it more "
+"convenient to use at the REPL:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:364
+#, no-wrap
+msgid ""
+"decode : CSVLine a => (line : Nat) -> String -> Either CSVError a\n"
+"decode line = decodeAt line 1 . forget . split (',' ==)\n"
+"\n"
+"hdecode :  (0 ts : List Type)\n"
+"        -> CSVLine (HList ts)\n"
+"        => (line : Nat)\n"
+"        -> String\n"
+"        -> Either CSVError (HList ts)\n"
+"hdecode _ = decode\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:377
+msgid ""
+"It's time to reap the fruits of our labour and give this a go at the REPL:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Functor/Applicative.md:378
+#, no-wrap
+msgid ""
+"Tutorial.Functor> hdecode [Bool,Nat,Double] 1 \"f,100,12.123\"\n"
+"Right [False, 100, 12.123]\n"
+"Tutorial.Functor> hdecode [Name,Name,Gender] 3 \"Idris,,f\"\n"
+"Left (FieldError 3 2 \"\")\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Applicative.md:385
+#, no-wrap
+msgid "Applicative Laws"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:388
+msgid ""
+"Again, `Applicative` implementations must follow certain laws. Here they are:"
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Applicative.md:390
+msgid ""
+"`pure id <*> fa = fa`: Lifting and applying the identity function has no "
+"visible effect."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Applicative.md:392
+msgid ""
+"`[| f . g |] <*> v = f <*> (g <*> v)`: I must not matter, whether we compose "
+"our functions first and then apply them, or whether we apply our functions "
+"first and then compose them."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:394
+#, no-wrap
+msgid "  The above might be hard to understand, so here they are again with explicit types and implementations:\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:395
+#, no-wrap
+msgid ""
+"  compL : Maybe (b -> c) -> Maybe (a -> b) -> Maybe a -> Maybe c\n"
+"  compL f g v = [| f . g |] <*> v\n"
+"\n"
+"  compR : Maybe (b -> c) -> Maybe (a -> b) -> Maybe a -> Maybe c\n"
+"  compR f g v = f <*> (g <*> v)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:404
+#, no-wrap
+msgid "  The second applicative law states, that the two implementations `compL` and `compR` should behave identically.\n"
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Applicative.md:406
+msgid ""
+"`pure f <*> pure x = pure (f x)`. This is also called the *homomorphism* "
+"law. It should be pretty self-explaining."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Applicative.md:408
+msgid ""
+"`f <*> pure v = pure ($ v) <*> f`. This is called the law of *interchange*."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:410
+#, no-wrap
+msgid "  This should again be explained with a concrete example:\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Applicative.md:411
+#, no-wrap
+msgid ""
+"  interL : Maybe (a -> b) -> a -> Maybe b\n"
+"  interL f v = f <*> pure v\n"
+"\n"
+"  interR : Maybe (a -> b) -> a -> Maybe b\n"
+"  interR f v = pure ($ v) <*> f\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:420
+#, no-wrap
+msgid "  Note, that `($ v)` has type `(a -> b) -> b`, so this is a function type being applied to `f`, which has a function of type `a -> b` wrapped in a `Maybe` context.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Applicative.md:422
+#, no-wrap
+msgid "  The law of interchange states that it must not matter whether we apply a pure value from the left or right of the *apply* operator.\n"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/Functor/Background.md:1
+#, no-wrap
+msgid "Background and further Reading"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Background.md:4
+msgid ""
+"Concepts like *functor* and *monad* have their origin in *category theory*, "
+"a branch of mathematics. That is also where their laws come from. Category "
+"theory was found to have applications in programming language theory, "
+"especially functional programming. It is a highly abstract topic, but there "
+"is a pretty accessible introduction for programmers, written by [Bartosz "
+"Milewski](https://bartoszmilewski.com/2014/10/28/category-theory-for-"
+"programmers-the-preface/)."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Background.md:5
+msgid ""
+"The usefulness of applicative functors as a middle ground between functor "
+"and monad was discovered several years after monads had already been in use "
+"in Haskell. They were introduced in the article [*Applicative Programming "
+"with Effects*](https://www.staff.city.ac.uk/~ross/papers/Applicative.html), "
+"which is freely available online and a highly recommended read."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Conclusion.md:4
+msgid ""
+"Interfaces `Functor`, `Applicative`, and `Monad` abstract over programming "
+"patterns that come up when working with type constructors of type `Type -> "
+"Type`. Such data types are also referred to as *values in a context*, or "
+"*effectful computations*."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Conclusion.md:6
+msgid ""
+"`Functor` allows us to *map* over values in a context without affecting the "
+"context's underlying structure."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Conclusion.md:8
+msgid ""
+"`Applicative` allows us to apply n-ary functions to n effectful computations "
+"and to lift pure values into a context."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Conclusion.md:10
+msgid ""
+"`Monad` allows us to chain effectful computations, where the intermediary "
+"results can affect, which computation to run further down the chain."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Conclusion.md:12
+msgid ""
+"Unlike `Monad`, `Functor` and `Applicative` compose: The product and "
+"composition of two functors or applicatives are again functors or "
+"applicatives, respectively."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Conclusion.md:14
+msgid ""
+"Idris provides syntactic sugar for working with some of the interfaces "
+"presented here: Idiom brackets for `Applicative`, *do blocks* and the bang "
+"operator for `Monad`."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Conclusion.md:15
+#: ../src/Tutorial/Intro/Conclusion.md:7
+#, no-wrap
+msgid "What's next?"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Conclusion.md:17
+msgid ""
+"In the next chapter we get to learn more about recursion, totality checking, "
+"and an interface for collapsing container types: `Foldable`."
+msgstr ""
+
+#. type: Bullet: '1. '
+#: ../src/Tutorial/Functor/Exercises1.md:4
+msgid ""
+"Write your own implementations of `Functor'` for `Maybe`, `List`, `List1`, "
+"`Vect n`, `Either e`, and `Pair a`."
+msgstr ""
+
+#. type: Bullet: '2. '
+#: ../src/Tutorial/Functor/Exercises1.md:6
+msgid ""
+"Write a named implementation of `Functor` for pairs of functors (similar to "
+"the one implemented for `Product`)."
+msgstr ""
+
+#. type: Bullet: '3. '
+#: ../src/Tutorial/Functor/Exercises1.md:8
+msgid ""
+"Implement `Functor` for data type `Identity` (which is available from "
+"`Control.Monad.Identity` in *base*):"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Exercises1.md:9
+#, no-wrap
+msgid ""
+"   record Identity a where\n"
+"     constructor Id\n"
+"     value : a\n"
+msgstr ""
+
+#. type: Bullet: '4. '
+#: ../src/Tutorial/Functor/Exercises1.md:16
+msgid ""
+"Here is a curious one: Implement `Functor` for `Const e` (which is also "
+"available from `Control.Applicative.Const` in *base*). You might be confused "
+"about the fact that the second type parameter has absolutely no relevance at "
+"runtime, as there is no value of that type. Such types are sometimes called "
+"*phantom types*. They can be quite useful for tagging values with additional "
+"typing information."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises1.md:18
+#, no-wrap
+msgid "   Don't let the above confuse you: There is only one possible implementation. As usual, use holes and let the compiler guide you if you get lost.\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Exercises1.md:19
+#, no-wrap
+msgid ""
+"   record Const (e,a : Type) where\n"
+"     constructor MkConst\n"
+"     value : e\n"
+msgstr ""
+
+#. type: Bullet: '5. '
+#: ../src/Tutorial/Functor/Exercises1.md:26
+msgid ""
+"Here is a sum type for describing CRUD operations (Create, Read, Update, and "
+"Delete) in a data store:"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises1.md:36
+#, no-wrap
+msgid "   Implement `Functor` for `Crud i`.\n"
+msgstr ""
+
+#. type: Bullet: '6. '
+#: ../src/Tutorial/Functor/Exercises1.md:38
+msgid "Here is a sum type for describing responses from a data server:"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises1.md:49
+#, no-wrap
+msgid "   Implement `Functor` for `Repsonse e i`.\n"
+msgstr ""
+
+#. type: Bullet: '7. '
+#: ../src/Tutorial/Functor/Exercises1.md:51
+msgid "Implement `Functor` for `Validated e`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Exercises1.md:52
+#, no-wrap
+msgid ""
+"   data Validated : (e,a : Type) -> Type where\n"
+"     Invalid : (err : e) -> Validated e a\n"
+"     Valid   : (val : a) -> Validated e a\n"
+msgstr ""
+
+#. type: Bullet: '01. '
+#: ../src/Tutorial/Functor/Exercises2.md:4
+msgid "Implement `Applicative'` for `Either e` and `Identity`."
+msgstr ""
+
+#. type: Bullet: '02. '
+#: ../src/Tutorial/Functor/Exercises2.md:6
+msgid ""
+"Implement `Applicative'` for `Vect n`. Note: In order to implement `pure`, "
+"the length must be known at runtime. This can be done by passing it as an "
+"unerased implicit to the interface implementation:"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises2.md:10
+#, no-wrap
+msgid ""
+"    ```idris\n"
+"    implementation {n : _} -> Applicative' (Vect n) where\n"
+"    ```\n"
+msgstr ""
+
+#. type: Bullet: '03. '
+#: ../src/Tutorial/Functor/Exercises2.md:12
+msgid ""
+"Implement `Applicative'` for `Pair e`, with `e` having a `Monoid` constraint."
+msgstr ""
+
+#. type: Bullet: '04. '
+#: ../src/Tutorial/Functor/Exercises2.md:14
+msgid ""
+"Implement `Applicative` for `Const e`, with `e` having a `Monoid` constraint."
+msgstr ""
+
+#. type: Bullet: '05. '
+#: ../src/Tutorial/Functor/Exercises2.md:16
+msgid ""
+"Implement `Applicative` for `Validated e`, with `e` having a `Semigroup` "
+"constraint. This will allow us to use `(<+>)` to accumulate errors in case "
+"of two `Invalid` values in the implementation of *apply*."
+msgstr ""
+
+#. type: Bullet: '06. '
+#: ../src/Tutorial/Functor/Exercises2.md:18
+msgid ""
+"Add an additional data constructor of type `CSVError -> CSVError -> "
+"CSVError` to `CSVError` and use this to implement `Semigroup` for `CSVError`."
+msgstr ""
+
+#. type: Bullet: '07. '
+#: ../src/Tutorial/Functor/Exercises2.md:20
+msgid ""
+"Refactor our CSV-parsers and all related functions so that they return "
+"`Validated` instead of `Either`. This will only work, if you solved exercise "
+"6."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises2.md:22
+#, no-wrap
+msgid "    Two things to note: You will have to adjust very little of the existing code, as we can still use applicative syntax with `Validated`. Also, with this change, we enhanced our CSV-parsers with the ability of error accumulation. Here are some examples from a REPL session:\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises2.md:32
+#, no-wrap
+msgid ""
+"    ```repl\n"
+"    Solutions.Functor> hdecode [Bool,Nat,Gender] 1 \"t,12,f\"\n"
+"    Valid [True, 12, Female]\n"
+"    Solutions.Functor> hdecode [Bool,Nat,Gender] 1 \"o,-12,f\"\n"
+"    Invalid (App (FieldError 1 1 \"o\") (FieldError 1 2 \"-12\"))\n"
+"    Solutions.Functor> hdecode [Bool,Nat,Gender] 1 \"o,-12,foo\"\n"
+"    Invalid (App (FieldError 1 1 \"o\")\n"
+"      (App (FieldError 1 2 \"-12\") (FieldError 1 3 \"foo\")))\n"
+"    ```\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises2.md:34
+#, no-wrap
+msgid "    Behold the power of applicative functors and heterogeneous lists: With only a few lines of code we wrote a pure, type-safe, and total parser with error accumulation for lines in CSV-files, which is very convenient to use at the same time!\n"
+msgstr ""
+
+#. type: Bullet: '08. '
+#: ../src/Tutorial/Functor/Exercises2.md:36
+msgid ""
+"Since we introduced heterogeneous lists in this chapter, it would be a pity "
+"not to experiment with them a little."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises2.md:38
+#, no-wrap
+msgid "    This exercise is meant to sharpen your skills in type wizardry. It therefore comes with very few hints. Try to decide yourself what behavior you'd expect from a given function, how to express this in the types, and how to implement it afterwards. If your types are correct and precise enough, the implementations will almost come for free. Don't give up too early if you get stuck. Only if you truly run out of ideas should you have a glance at the solutions (and then, only at the types at first!)\n"
+msgstr ""
+
+#. type: Bullet: '    1. '
+#: ../src/Tutorial/Functor/Exercises2.md:40
+msgid "Implement `head` for `HList`."
+msgstr ""
+
+#. type: Bullet: '    2. '
+#: ../src/Tutorial/Functor/Exercises2.md:42
+msgid "Implement `tail` for `HList`."
+msgstr ""
+
+#. type: Bullet: '    3. '
+#: ../src/Tutorial/Functor/Exercises2.md:44
+msgid "Implement `(++)` for `HList`."
+msgstr ""
+
+#. type: Bullet: '    4. '
+#: ../src/Tutorial/Functor/Exercises2.md:46
+msgid ""
+"Implement `index` for `HList`. This might be harder than the other three. Go "
+"back and look how we implemented `indexList` in an earlier exercise and "
+"start from there."
+msgstr ""
+
+#. type: Bullet: '    5. '
+#: ../src/Tutorial/Functor/Exercises2.md:48
+msgid ""
+"Package *contrib*, which is part of the Idris project, provides "
+"`Data.HVect.HVect`, a data type for heterogeneous vectors. The only "
+"difference to our own `HList` is, that `HVect` is indexed over a vector of "
+"types instead of a list of types. This makes it easier to express certain "
+"operations at the type level."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises2.md:50
+#, no-wrap
+msgid "       Write your own implementation of `HVect` together with functions `head`, `tail`, `(++)`, and `index`.\n"
+msgstr ""
+
+#. type: Bullet: '    6. '
+#: ../src/Tutorial/Functor/Exercises2.md:52
+msgid ""
+"For a real challenge, try implementing a function for transposing a `Vect m "
+"(HVect ts)`. You'll first have to be creative about how to even express this "
+"in the types."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises2.md:54
+#, no-wrap
+msgid "       Note: In order to implement this, you'll need to pattern match on an erased argument in at least one case to help Idris with type inference. Pattern matching on erased arguments is forbidden (they are erased after all, so we can't inspect them at runtime), *unless* the structure of the value being matched on can be derived from another, un-erased argument.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises2.md:56
+#, no-wrap
+msgid "       Also, don't worry if you get stuck on this one. It took me several tries to figure it out. But I enjoyed the experience, so I just *had* to include it here. :-)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises2.md:58
+#, no-wrap
+msgid "       Note, however, that such a function might be useful when working with CSV-files, as it allows us to convert a table represented as rows (a vector of tuples) to one represented as columns (a tuple of vectors).\n"
+msgstr ""
+
+#. type: Bullet: '09. '
+#: ../src/Tutorial/Functor/Exercises2.md:60
+msgid ""
+"Show, that the composition of two applicative functors is again an "
+"applicative functor by implementing `Applicative` for `Comp f g`."
+msgstr ""
+
+#. type: Bullet: '10. '
+#: ../src/Tutorial/Functor/Exercises2.md:61
+msgid ""
+"Show, that the product of two applicative functors is again an applicative "
+"functor by implementing `Applicative` for `Prod f g`."
+msgstr ""
+
+#. type: Bullet: '1. '
+#: ../src/Tutorial/Functor/Exercises3.md:4
+msgid ""
+"`Applicative` extends `Functor`, because every `Applicative` is also a "
+"`Functor`. Proof this by implementing `map` in terms of `pure` and `(<*>)`."
+msgstr ""
+
+#. type: Bullet: '2. '
+#: ../src/Tutorial/Functor/Exercises3.md:6
+msgid ""
+"`Monad` extends `Applicative`, because every `Monad` is also an "
+"`Applicative`. Proof this by implementing `(<*>)` in terms of `(>>=)` and "
+"`pure`."
+msgstr ""
+
+#. type: Bullet: '3. '
+#: ../src/Tutorial/Functor/Exercises3.md:8
+msgid ""
+"Implement `(>>=)` in terms of `join` and other functions in the `Monad` "
+"hierarchy."
+msgstr ""
+
+#. type: Bullet: '4. '
+#: ../src/Tutorial/Functor/Exercises3.md:10
+msgid ""
+"Implement `join` in terms of `(>>=)` and other functions in the `Monad` "
+"hierarchy."
+msgstr ""
+
+#. type: Bullet: '5. '
+#: ../src/Tutorial/Functor/Exercises3.md:12
+msgid "There is no lawful `Monad` implementation for `Validated e`. Why?"
+msgstr ""
+
+#. type: Bullet: '6. '
+#: ../src/Tutorial/Functor/Exercises3.md:14
+msgid ""
+"In this slightly extended exercise, we are going to simulate CRUD operations "
+"on a data store. We will use a mutable reference (imported from `Data.IORef` "
+"from the *base* library) holding a list of `User`s paired with a unique ID "
+"of type `Nat` as our user data base:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Exercises3.md:15
+#, no-wrap
+msgid ""
+"   DB : Type\n"
+"   DB = IORef (List (Nat,User))\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:21
+#, no-wrap
+msgid "   Most operations on a database come with a risk of failure: When we try to update or delete a user, the entry in question might no longer be there. When we add a new user, a user with the given email address might already exist. Here is a custom error type to deal with this:\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Exercises3.md:22
+#, no-wrap
+msgid ""
+"   data DBError : Type where\n"
+"     UserExists        : Email -> Nat -> DBError\n"
+"     UserNotFound      : Nat -> DBError\n"
+"     SizeLimitExceeded : DBError\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:30
+#, no-wrap
+msgid "   In general, our functions will therefore have a type similar to the following:\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Exercises3.md:31
+#, no-wrap
+msgid "   someDBProg : arg1 -> arg2 -> DB -> IO (Either DBError a)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:36
+#, no-wrap
+msgid "   We'd like to abstract over this, by introducing a new wrapper type:\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Exercises3.md:37
+#, no-wrap
+msgid ""
+"   record Prog a where\n"
+"     constructor MkProg\n"
+"     runProg : DB -> IO (Either DBError a)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:44
+#, no-wrap
+msgid "   We are now ready to write us some utility functions. Make sure to follow the following business rules when implementing the functions below:\n"
+msgstr ""
+
+#. type: Bullet: '   - '
+#: ../src/Tutorial/Functor/Exercises3.md:46
+msgid ""
+"Email addresses in the DB must be unique. (Consider implementing `Eq Email` "
+"to verify this)."
+msgstr ""
+
+#. type: Bullet: '   - '
+#: ../src/Tutorial/Functor/Exercises3.md:48
+msgid "The size limit of 1000 entries must not be exceeded."
+msgstr ""
+
+#. type: Bullet: '   - '
+#: ../src/Tutorial/Functor/Exercises3.md:50
+msgid ""
+"Operations trying to lookup a user by their ID must fail with `UserNotFound` "
+"in case no entry was found in the DB."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:52
+#, no-wrap
+msgid "   You'll need the following functions from `Data.IORef` when working with mutable references: `newIORef`, `readIORef`, and `writeIORef`. In addition, functions `Data.List.lookup` and `Data.List.find` might be useful to implement some of the functions below.\n"
+msgstr ""
+
+#. type: Bullet: '   1. '
+#: ../src/Tutorial/Functor/Exercises3.md:54
+msgid "Implement interfaces `Functor`, `Applicative`, and `Monad` for `Prog`."
+msgstr ""
+
+#. type: Bullet: '   2. '
+#: ../src/Tutorial/Functor/Exercises3.md:56
+msgid "Implement interface `HasIO` for `Prog`."
+msgstr ""
+
+#. type: Bullet: '   3. '
+#: ../src/Tutorial/Functor/Exercises3.md:58
+msgid "Implement the following utility functions:"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:61
+#, no-wrap
+msgid ""
+"      ```idris\n"
+"      throw : DBError -> Prog a\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:63
+#, no-wrap
+msgid "      getUsers : Prog (List (Nat,User))\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:66
+#, no-wrap
+msgid ""
+"      -- check the size limit!\n"
+"      putUsers : List (Nat,User) -> Prog ()\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:70
+#, no-wrap
+msgid ""
+"      -- implement this in terms of `getUsers` and `putUsers`\n"
+"      modifyDB : (List (Nat,User) -> List (Nat,User)) -> Prog ()\n"
+"      ```\n"
+msgstr ""
+
+#. type: Bullet: '   4. '
+#: ../src/Tutorial/Functor/Exercises3.md:72
+msgid ""
+"Implement function `lookupUser`. This should fail with an appropriate error, "
+"if a user with the given ID cannot be found."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:76
+#, no-wrap
+msgid ""
+"      ```idris\n"
+"      lookupUser : (id : Nat) -> Prog User\n"
+"      ```\n"
+msgstr ""
+
+#. type: Bullet: '   5. '
+#: ../src/Tutorial/Functor/Exercises3.md:78
+msgid ""
+"Implement function `deleteUser`. This should fail with an appropriate error, "
+"if a user with the given ID cannot be found. Make use of `lookupUser` in "
+"your implementation."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:82
+#, no-wrap
+msgid ""
+"      ```idris\n"
+"      deleteUser : (id : Nat) -> Prog ()\n"
+"      ```\n"
+msgstr ""
+
+#. type: Bullet: '   6. '
+#: ../src/Tutorial/Functor/Exercises3.md:84
+msgid ""
+"Implement function `addUser`. This should fail, if a user with the given "
+"`Email` already exists, or if the data banks size limit of 1000 entries is "
+"exceeded. In addition, this should create and return a unique ID for the new "
+"user entry."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:88
+#, no-wrap
+msgid ""
+"      ```idris\n"
+"      addUser : (new : User) -> Prog Nat\n"
+"      ```\n"
+msgstr ""
+
+#. type: Bullet: '   7. '
+#: ../src/Tutorial/Functor/Exercises3.md:90
+msgid ""
+"Implement function `updateUser`. This should fail, if the user in question "
+"cannot be found or a user with the updated user's `Email` already exists. "
+"The returned value should be the updated user."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:94
+#, no-wrap
+msgid ""
+"      ```idris\n"
+"      updateUser : (id : Nat) -> (mod : User -> User) -> Prog User\n"
+"      ```\n"
+msgstr ""
+
+#. type: Bullet: '   8. '
+#: ../src/Tutorial/Functor/Exercises3.md:96
+msgid ""
+"Data type `Prog` is actually too specific. We could just as well abstract "
+"over the error type and the `DB` environment:"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:102
+#, no-wrap
+msgid ""
+"      ```idris\n"
+"      record Prog' env err a where\n"
+"        constructor MkProg'\n"
+"        runProg' : env -> IO (Either err a)\n"
+"      ```\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Exercises3.md:103
+#, no-wrap
+msgid "      Verify, that all interface implementations you wrote for `Prog` can be used verbatim to implement the same interfaces for `Prog' env err`. The same goes for `throw` with only a slight adjustment in the function's type.\n"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/Functor/Functor.md:1
+#, no-wrap
+msgid "Functor"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.Functor.Functor\n"
+"\n"
+"import Data.List1\n"
+"import Data.String\n"
+"import Data.Vect\n"
+"\n"
+"%default total\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:14
+#, no-wrap
+msgid "What do type constructors like `List`, `List1`, `Maybe`, or `IO` have in common? First, all of them are of type `Type -> Type`. Second, they all put values of a given type in a certain *context*. With `List`, the *context* is *non-determinism*: We know there to be zero or more values, but we don't know the exact number until we start taking the list apart by pattern matching on it. Likewise for `List1`, though we know for sure that there is at least one value. For `Maybe`, we are still not sure about how many values there are, but the possibilities are much smaller: Zero or one. With `IO`, the context is a different one: Arbitrary side effects.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:16
+msgid ""
+"Although the type constructors discussed above are quite different in how "
+"they behave and when they are useful, there are certain operations that keep "
+"coming up when working with them. The first such operation is *mapping a "
+"pure function over the data type, without affecting its underlying "
+"structure*."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:18
+msgid ""
+"For instance, given a list of numbers, we'd like to multiply each number by "
+"two, without changing their order or removing any values:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:19
+#, no-wrap
+msgid ""
+"multBy2List : Num a => List a -> List a\n"
+"multBy2List []        = []\n"
+"multBy2List (x :: xs) = 2 * x :: multBy2List xs\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:26
+msgid ""
+"But we might just as well convert every string in a list of strings to upper "
+"case characters:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:27
+#, no-wrap
+msgid ""
+"toUpperList : List String -> List String\n"
+"toUpperList []        = []\n"
+"toUpperList (x :: xs) = toUpper x :: toUpperList xs\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:34
+msgid ""
+"Sometimes, the type of the stored value changes. In the next example, we "
+"calculate the lengths of the strings stored in a list:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:35
+#, no-wrap
+msgid ""
+"toLengthList : List String -> List Nat\n"
+"toLengthList []        = []\n"
+"toLengthList (x :: xs) = length x :: toLengthList xs\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:42
+msgid ""
+"I'd like you to appreciate, just how boring these functions are. They are "
+"almost identical, with the only interesting part being the function we apply "
+"to each element. Surely, there must be a pattern to abstract over:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:43
+#, no-wrap
+msgid ""
+"mapList : (a -> b) -> List a -> List b\n"
+"mapList f []        = []\n"
+"mapList f (x :: xs) = f x :: mapList f xs\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:50
+msgid ""
+"This is often the first step of abstraction in functional programming: Write "
+"a (possibly generic) higher-order function. We can now concisely implement "
+"all examples shown above in terms of `mapList`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:51
+#, no-wrap
+msgid ""
+"multBy2List' : Num a => List a -> List a\n"
+"multBy2List' = mapList (2 *)\n"
+"\n"
+"toUpperList' : List String -> List String\n"
+"toUpperList' = mapList toUpper\n"
+"\n"
+"toLengthList' : List String -> List Nat\n"
+"toLengthList' = mapList length\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:63
+msgid ""
+"But surely we'd like to do the same kind of thing with `List1` and `Maybe`! "
+"After all, they are just container types like `List`, the only difference "
+"being some detail about the number of values they can or can't hold:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:64
+#, no-wrap
+msgid ""
+"mapMaybe : (a -> b) -> Maybe a -> Maybe b\n"
+"mapMaybe f Nothing  = Nothing\n"
+"mapMaybe f (Just v) = Just (f v)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:71
+msgid ""
+"Even with `IO`, we'd like to be able to map pure functions over effectful "
+"computations. The implementation is a bit more involved, due to the nested "
+"layers of data constructors, but if in doubt, the types will surely guide "
+"us. Note, however, that `IO` is not publicly exported, so its data "
+"constructor is unavailable to us. We can use functions `toPrim` and "
+"`fromPrim`, however, for converting `IO` from and to `PrimIO`, which we can "
+"freely dissect:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:72
+#, no-wrap
+msgid ""
+"mapIO : (a -> b) -> IO a -> IO b\n"
+"mapIO f io = fromPrim $ mapPrimIO (toPrim io)\n"
+"  where mapPrimIO : PrimIO a -> PrimIO b\n"
+"        mapPrimIO prim w =\n"
+"          let MkIORes va w2 = prim w\n"
+"           in MkIORes (f va) w2\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:82
+msgid ""
+"From the concept of *mapping a pure function over values in a context* "
+"follow some derived functions, which are often useful. Here are some of them "
+"for `IO`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:83
+#, no-wrap
+msgid ""
+"mapConstIO : b -> IO a -> IO b\n"
+"mapConstIO = mapIO . const\n"
+"\n"
+"forgetIO : IO a -> IO ()\n"
+"forgetIO = mapConstIO ()\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:92
+msgid ""
+"Of course, we'd want to implement `mapConst` and `forget` as well for "
+"`List`, `List1`, and `Maybe` (and dozens of other type constructors with "
+"some kind of mapping function), and they'd all look the same and be equally "
+"boring."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:94
+#, no-wrap
+msgid "When we come upon a recurring class of functions with several useful derived functions, we should consider defining an interface. But how should we go about this here? When you look at the types of `mapList`, `mapMaybe`, and `mapIO`, you'll see that it's the `List`, `List1`, and `IO` types we need to get rid of. These are not of type `Type` but of type `Type -> Type`. Luckily, there is nothing preventing us from parametrizing an interface over something else than a `Type`.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:96
+msgid ""
+"The interface we are looking for is called `Functor`. Here is its definition "
+"and an example implementation (I appended a tick at the end of the names for "
+"them not to overlap with the interface and functions exported by the "
+"*Prelude*):"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:97
+#, no-wrap
+msgid ""
+"public export\n"
+"interface Functor' (0 f : Type -> Type) where\n"
+"  map' : (a -> b) -> f a -> f b\n"
+"\n"
+"export\n"
+"implementation Functor' Maybe where\n"
+"  map' _ Nothing  = Nothing\n"
+"  map' f (Just v) = Just $ f v\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:109
+msgid ""
+"Note, that we had to give the type of parameter `f` explicitly, and in that "
+"case it needs to be annotated with quantity zero if you want it to be erased "
+"at runtime (which you almost always want)."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:111
+msgid ""
+"Now, reading type signatures consisting only of type parameters like the one "
+"of `map'` can take some time to get used to, especially when some type "
+"parameters are applied to other parameters as in `f a`. It can be very "
+"helpful to inspect these signatures together with all implicit arguments at "
+"the REPL (I formatted the output to make it more readable):"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Functor/Functor.md:112
+#, no-wrap
+msgid ""
+"Tutorial.Functor> :ti map'\n"
+"Tutorial.Functor.map' :  {0 b : Type}\n"
+"                      -> {0 a : Type}\n"
+"                      -> {0 f : Type -> Type}\n"
+"                      -> Functor' f\n"
+"                      => (a -> b)\n"
+"                      -> f a\n"
+"                      -> f b\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:124
+msgid ""
+"It can also be helpful to replace type parameter `f` with a concrete value "
+"of the same type:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Functor/Functor.md:125
+#, no-wrap
+msgid ""
+"Tutorial.Functor> :t map' {f = Maybe}\n"
+"map' : (?a -> ?b) -> Maybe ?a -> Maybe ?b\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:131
+msgid ""
+"Remember, being able to interpret type signatures is paramount to "
+"understanding what's going on in an Idris declaration. You *must* practice "
+"this and make use of the tools and utilities given to you."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Functor.md:132
+#, no-wrap
+msgid "Derived Functions"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:135
+msgid ""
+"There are several functions and operators directly derivable from interface "
+"`Functor`. Eventually, you should know and remember all of them as they are "
+"highly useful. Here they are together with their types:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Functor/Functor.md:136
+#, no-wrap
+msgid ""
+"Tutorial.Functor> :t (<$>)\n"
+"Prelude.<$> : Functor f => (a -> b) -> f a -> f b\n"
+"\n"
+"Tutorial.Functor> :t (<&>)\n"
+"Prelude.<&> : Functor f => f a -> (a -> b) -> f b\n"
+"\n"
+"Tutorial.Functor> :t ($>)\n"
+"Prelude.$> : Functor f => f a -> b -> f b\n"
+"\n"
+"Tutorial.Functor> :t (<$)\n"
+"Prelude.<$ : Functor f => b -> f a -> f b\n"
+"\n"
+"Tutorial.Functor> :t ignore\n"
+"Prelude.ignore : Functor f => f a -> f ()\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:154
+#, no-wrap
+msgid "`(<$>)` is an operator alias for `map` and allows you to sometimes drop some parentheses. For instance:\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:155
+#, no-wrap
+msgid ""
+"tailShowReversNoOp : Show a => List1 a -> List String\n"
+"tailShowReversNoOp xs = map (reverse . show) (tail xs)\n"
+"\n"
+"tailShowReverse : Show a => List1 a -> List String\n"
+"tailShowReverse xs = reverse . show <$> tail xs\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:164
+#, no-wrap
+msgid "`(<&>)` is an alias for `(<$>)` with the arguments flipped. The other three (`ignore`, `($>)`, and `(<$)`) are all used to replace the values in a context with a constant. They are often useful when you don't care about the values themselves but want to keep the underlying structure.\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Functor.md:165
+#, no-wrap
+msgid "Functors with more than one Type Parameter"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:168
+#, no-wrap
+msgid "The type constructors we looked at so far were all of type `Type -> Type`. However, we can also implement `Functor` for other type constructors. The only prerequisite is that the type parameter we'd like to change with function `map` must be the last in the argument list. For instance, here is the `Functor` implementation for `Either e` (note, that `Either e` has of course type `Type -> Type` as required):\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:169
+#, no-wrap
+msgid ""
+"implementation Functor' (Either e) where\n"
+"  map' _ (Left ve)  = Left ve\n"
+"  map' f (Right va) = Right $ f va\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:176
+#, no-wrap
+msgid "Here is another example, this time for a type constructor of type `Bool -> Type -> Type` (you might remember this from the exercises in the last chapter):\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:177
+#, no-wrap
+msgid ""
+"data List01 : (nonEmpty : Bool) -> Type -> Type where\n"
+"  Nil  : List01 False a\n"
+"  (::) : a -> List01 False a -> List01 ne a\n"
+"\n"
+"implementation Functor (List01 ne) where\n"
+"  map _ []        = []\n"
+"  map f (x :: xs) = f x :: map f xs\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Functor.md:187
+#, no-wrap
+msgid "Functor Composition"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:190
+msgid ""
+"The nice thing about functors is how they can be paired and nested with "
+"other functors and the results are functors again:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:191
+#, no-wrap
+msgid ""
+"record Product (f,g : Type -> Type) (a : Type) where\n"
+"  constructor MkProduct\n"
+"  fst : f a\n"
+"  snd : g a\n"
+"\n"
+"implementation Functor f => Functor g => Functor (Product f g) where\n"
+"  map f (MkProduct l r) = MkProduct (map f l) (map f r)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:202
+msgid ""
+"The above allows us to conveniently map over a pair of functors. Note, "
+"however, that Idris needs some help with inferring the types involved:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:203
+#, no-wrap
+msgid ""
+"toPair : Product f g a -> (f a, g a)\n"
+"toPair (MkProduct fst snd) = (fst, snd)\n"
+"\n"
+"fromPair : (f a, g a) -> Product f g a\n"
+"fromPair (x,y) = MkProduct x y\n"
+"\n"
+"productExample :  Show a\n"
+"               => (Either e a, List a)\n"
+"               -> (Either e String, List String)\n"
+"productExample = toPair . map show . fromPair {f = Either e, g = List}\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:217
+msgid ""
+"More often, we'd like to map over several layers of nested functors at once. "
+"Here's how to do this with an example:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:218
+#, no-wrap
+msgid ""
+"record Comp (f,g : Type -> Type) (a : Type) where\n"
+"  constructor MkComp\n"
+"  unComp  : f (g a)\n"
+"\n"
+"implementation Functor f => Functor g => Functor (Comp f g) where\n"
+"  map f (MkComp v) = MkComp $ map f <$> v\n"
+"\n"
+"compExample :  Show a => List (Either e a) -> List (Either e String)\n"
+"compExample = unComp . map show . MkComp {f = List, g = Either e}\n"
+msgstr ""
+
+#. type: Title ###
+#: ../src/Tutorial/Functor/Functor.md:230
+#, no-wrap
+msgid "Named Implementations"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:233
+msgid ""
+"Sometimes, there are more ways to implement an interface for a given type. "
+"For instance, for numeric types we can have a `Monoid` representing addition "
+"and one representing multiplication. Likewise, for nested functors, `map` "
+"can be interpreted as a mapping over only the first layer of values, or a "
+"mapping over several layers of values."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:235
+msgid ""
+"One way to go about this is to define single-field wrappers as shown with "
+"data type `Comp` above. However, Idris also allows us to define additional "
+"interface implementations, which must then be given a name. For instance:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:236
+#, no-wrap
+msgid ""
+"[Compose'] Functor f => Functor g => Functor (f . g) where\n"
+"  map f = (map . map) f\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:242
+msgid ""
+"Note, that this defines a new implementation of `Functor`, which will *not* "
+"be considered during implicit resolution in order to avoid ambiguities. "
+"However, it is possible to explicitly choose to use this implementation by "
+"passing it as an explicit argument to `map`, prefixed with an `@`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Functor.md:243
+#, no-wrap
+msgid ""
+"compExample2 :  Show a => List (Either e a) -> List (Either e String)\n"
+"compExample2 = map @{Compose} show\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:249
+msgid ""
+"In the example above, we used `Compose` instead of `Compose'`, since the "
+"former is already exported by the *Prelude*."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Functor.md:250
+#, no-wrap
+msgid "Functor Laws"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:253
+msgid ""
+"Implementations of `Functor` are supposed to adhere to certain laws, just "
+"like implementations of `Eq` or `Ord`. Again, these laws are not verified by "
+"Idris, although it would be possible (and often cumbersome) to do so."
+msgstr ""
+
+#. type: Bullet: '1. '
+#: ../src/Tutorial/Functor/Functor.md:255
+msgid ""
+"`map id = id`: Mapping the identity function over a functor must not have "
+"any visible effect such as changing a container's structure or affecting the "
+"side effects perfomed when running an `IO` action."
+msgstr ""
+
+#. type: Bullet: '2. '
+#: ../src/Tutorial/Functor/Functor.md:257
+msgid ""
+"`map (f . g) = map f . map g`: Sequencing two mappings must be identical to "
+"a single mapping using the composition of the two functions."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Functor.md:259
+msgid ""
+"Both of these laws request, that `map` is preserving the *structure* of "
+"values. This is easier to understand with container types like `List`, "
+"`Maybe`, or `Either e`, where `map` is not allowed to add or remove any "
+"wrapped value, nor - in case of `List` - change their order. With `IO`, this "
+"can best be described as `map` not performing additional side effects."
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/Functor/Monad.md:1
+#, no-wrap
+msgid "Monad"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Monad.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.Functor.Monad\n"
+"\n"
+"import Tutorial.Functor.Functor\n"
+"import Tutorial.Functor.Applicative\n"
+"\n"
+"import Data.List1\n"
+"import Data.String\n"
+"import Data.Vect\n"
+"\n"
+"%default total\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:17
+#, no-wrap
+msgid "Finally, `Monad`. A lot of ink has been spilled about this one. However, after what we already saw in the chapter about `IO`, there is not much left to discuss here. `Monad` extends `Applicative` and adds two new related functions: The *bind* operator (`(>>=)`) and function `join`. Here is its definition:\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Monad.md:18
+#, no-wrap
+msgid ""
+"interface Applicative' m => Monad' m where\n"
+"  bind  : m a -> (a -> m b) -> m b\n"
+"  join' : m (m a) -> m a\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:25
+#, no-wrap
+msgid "Implementers of `Monad` are free to choose to either implement `(>>=)` or `join` or both. You will show in an exercise, how `join` can be implemented in terms of *bind* and vice versa.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:27
+msgid ""
+"The big difference between `Monad` and `Applicative` is, that the former "
+"allows a computation to depend on the result of an earlier computation. For "
+"instance, we could decide based on a string read from standard input whether "
+"to delete a file or play a song. The result of the first `IO` action "
+"(reading some user input) will affect, which `IO` action to run next. This "
+"is not possible with the *apply* operator:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Functor/Monad.md:28
+#, no-wrap
+msgid "(<*>) : IO (a -> b) -> IO a -> IO b\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:33
+#, no-wrap
+msgid "The two `IO` actions have already been decided on when they are being passed as arguments to `(<*>)`. The result of the first cannot - in the general case - affect which computation to run in the second. (Actually, with `IO` this would theoretically be possible via side effects: The first action could write some command to a file or overwrite some mutable state, and the second action could read from that file or state, thus deciding on the next thing to do. But this is a speciality of `IO`, not of applicative functors in general. If the functor in question was `Maybe`, `List`, or `Vector`, no such thing would be possible.)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:35
+msgid ""
+"Let's demonstrate the difference with an example. Assume we'd like to "
+"enhance our CSV-reader with the ability to decode a line of tokens to a sum "
+"type. For instance, we'd like to decode CRUD requests from the lines of a "
+"CSV-file:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Monad.md:36
+#, no-wrap
+msgid ""
+"data Crud : (i : Type) -> (a : Type) -> Type where\n"
+"  Create : (value : a) -> Crud i a\n"
+"  Update : (id : i) -> (value : a) -> Crud i a\n"
+"  Read   : (id : i) -> Crud i a\n"
+"  Delete : (id : i) -> Crud i a\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:45
+msgid ""
+"We need a way to on each line decide, which data constructor to choose for "
+"our decoding. One way to do this is to put the name of the data constructor "
+"(or some other tag of identification) in the first column of the CSV-file:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Monad.md:46
+#, no-wrap
+msgid ""
+"hlift : (a -> b) -> HList [a] -> b\n"
+"hlift f [x] = f x\n"
+"\n"
+"hlift2 : (a -> b -> c) -> HList [a,b] -> c\n"
+"hlift2 f [x,y] = f x y\n"
+"\n"
+"decodeCRUD :  CSVField i\n"
+"           => CSVField a\n"
+"           => (line : Nat)\n"
+"           -> (s    : String)\n"
+"           -> Either CSVError (Crud i a)\n"
+"decodeCRUD l s =\n"
+"  let h ::: t = split (',' ==) s\n"
+"   in do\n"
+"     MkName n <- readField l 1 h\n"
+"     case n of\n"
+"       \"Create\" => hlift  Create  <$> decodeAt l 2 t\n"
+"       \"Update\" => hlift2 Update  <$> decodeAt l 2 t\n"
+"       \"Read\"   => hlift  Read    <$> decodeAt l 2 t\n"
+"       \"Delete\" => hlift  Delete  <$> decodeAt l 2 t\n"
+"       _        => Left (FieldError l 1 n)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:71
+msgid ""
+"I added two utility function for helping with type inference and to get "
+"slightly nicer syntax. The important thing to note is, how we pattern match "
+"on the result of the first parsing function to decide on the data "
+"constructor and thus the next parsing function to use."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:73
+msgid "Here's how this works at the REPL:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Functor/Monad.md:74
+#, no-wrap
+msgid ""
+"Tutorial.Functor> decodeCRUD {i = Nat} {a = Email} 1 \"Create,jon@doe.ch\"\n"
+"Right (Create (MkEmail \"jon@doe.ch\"))\n"
+"Tutorial.Functor> decodeCRUD {i = Nat} {a = Email} 1 \"Update,12,jane@doe.ch\"\n"
+"Right (Update 12 (MkEmail \"jane@doe.ch\"))\n"
+"Tutorial.Functor> decodeCRUD {i = Nat} {a = Email} 1 \"Delete,jon@doe.ch\"\n"
+"Left (FieldError 1 2 \"jon@doe.ch\")\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:84
+msgid ""
+"To conclude, `Monad`, unlike `Applicative`, allows us to chain computations "
+"sequentially, where intermediary results can affect the behavior of later "
+"computations. So, if you have n unrelated effectful computations and want to "
+"combine them under a pure, n-ary function, `Applicative` will be sufficient. "
+"If, however, you want to decide based on the result of an effectful "
+"computation what computation to run next, you need a `Monad`."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:86
+msgid ""
+"Note, however, that `Monad` has one important drawback compared to "
+"`Applicative`: In general, monads don't compose. For instance, there is no "
+"`Monad` instance for `Either e . IO`. We will later learn about monad "
+"transformers, which can be composed with other monads."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/Functor/Monad.md:87
+#, no-wrap
+msgid "Monad Laws"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:90
+msgid "Without further ado, here are the laws for `Monad`:"
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Monad.md:92
+msgid ""
+"`ma >>= pure = ma` and `pure v >>= f = f v`. These are monad's identity "
+"laws. Here they are as concrete examples:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Functor/Monad.md:93
+#, no-wrap
+msgid ""
+"  id1L : Maybe a -> Maybe a\n"
+"  id1L ma = ma >>= pure\n"
+"\n"
+"  id2L : a -> (a -> Maybe b) -> Maybe b\n"
+"  id2L v f = pure v >>= f\n"
+"\n"
+"  id2R : a -> (a -> Maybe b) -> Maybe b\n"
+"  id2R v f = f v\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:105
+#, no-wrap
+msgid "  These two laws state that `pure` should behave neutrally w.r.t. *bind*.\n"
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Monad.md:107
+msgid ""
+"`(m >>= f) >>= g = m >>= (f >=> g)`. This is the law of associativity for "
+"monad. You might not have seen the second operator `(>=>)`. It can be used "
+"to sequence effectful computations and has the following type:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Functor/Monad.md:108
+#, no-wrap
+msgid ""
+"  Tutorial.Functor> :t (>=>)\n"
+"  Prelude.>=> : Monad m => (a -> m b) -> (b -> m c) -> a -> m c\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/Functor/Monad.md:114
+#, no-wrap
+msgid "The above are the *official* monad laws. However, we need to consider a third one, given that in Idris (and Haskell) `Monad` extends `Applicative`: As `(<*>)` can be implemented in terms of `(>>=)`, the actual implementation of `(<*>)` must behave the same as the implementation in terms of `(>>=)`:\n"
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Functor/Monad.md:116
+msgid "`mf <*> ma = mf >>= (\\fun => map (fun $) ma)`."
+msgstr ""

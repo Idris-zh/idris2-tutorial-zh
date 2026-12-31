@@ -1,0 +1,2411 @@
+# Chinese translations for po package
+# Copyright (C) 2025 Free Software Foundation, Inc.
+# This file is distributed under the same license as the po package.
+# Automatically generated, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: po 4a\n"
+"POT-Creation-Date: 2026-06-14 03:36+0000\n"
+"PO-Revision-Date: 2025-05-15 03:06+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title #
+#: ../src/Appendices/Install.md:63 ../src/Appendices/Neovim.md:171
+#: ../src/Appendices/Projects.md:593 ../src/Appendices/QTT.md:304
+#: ../src/Tutorial/DPair/Conclusion.md:1
+#: ../src/Tutorial/DataTypes/Conclusion.md:1
+#: ../src/Tutorial/Dependent/Conclusion.md:1 ../src/Tutorial/Eq/Conclusion.md:1
+#: ../src/Tutorial/Folds/Conclusion.md:1
+#: ../src/Tutorial/Functions1/Conclusion.md:1
+#: ../src/Tutorial/Functions2/Conclusion.md:1
+#: ../src/Tutorial/Functor/Conclusion.md:1 ../src/Tutorial/IO/Conclusion.md:1
+#: ../src/Tutorial/Interfaces/Conclusion.md:1
+#: ../src/Tutorial/Intro/Conclusion.md:1
+#: ../src/Tutorial/Predicates/Conclusion.md:1
+#: ../src/Tutorial/Traverse/Conclusion.md:1
+#, no-wrap
+msgid "Conclusion"
+msgstr "结论"
+
+#. type: Plain text
+#: ../src/Appendices/Neovim.md:176 ../src/Appendices/Projects.md:598
+#: ../src/Tutorial/DPair.md:25 ../src/Tutorial/DPair/CSV.md:340
+#: ../src/Tutorial/DPair/DNA.md:241 ../src/Tutorial/DPair/DPair.md:220
+#: ../src/Tutorial/DataTypes.md:12
+#: ../src/Tutorial/DataTypes/Enumerations.md:181
+#: ../src/Tutorial/DataTypes/Exercises1.md:58
+#: ../src/Tutorial/DataTypes/Exercises2.md:55
+#: ../src/Tutorial/DataTypes/Exercises4.md:165
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:269
+#: ../src/Tutorial/DataTypes/Records.md:229
+#: ../src/Tutorial/DataTypes/SumTypes.md:106 ../src/Tutorial/Dependent.md:24
+#: ../src/Tutorial/Dependent/Comptime.md:113
+#: ../src/Tutorial/Dependent/Fin.md:73
+#: ../src/Tutorial/Dependent/LengthIndexedLists.md:280 ../src/Tutorial/Eq.md:17
+#: ../src/Tutorial/Eq/Eq.md:209 ../src/Tutorial/Eq/ProgramsAsProofs.md:176
+#: ../src/Tutorial/Eq/Rewrite.md:112 ../src/Tutorial/Eq/Void.md:160
+#: ../src/Tutorial/Folds.md:21 ../src/Tutorial/Folds/Foldable.md:182
+#: ../src/Tutorial/Folds/Recursion.md:225 ../src/Tutorial/Folds/Totality.md:131
+#: ../src/Tutorial/Functions1.md:12 ../src/Tutorial/Functions1/Currying.md:40
+#: ../src/Tutorial/Functions1/Exercises.md:77
+#: ../src/Tutorial/Functions1/FunctionComposition.md:57
+#: ../src/Tutorial/Functions1/FunctionsWithMultipleArguments.md:35
+#: ../src/Tutorial/Functions1/HigherOrder.md:70
+#: ../src/Tutorial/Functions1/Lambdas.md:44
+#: ../src/Tutorial/Functions1/Operators.md:121 ../src/Tutorial/Functions2.md:14
+#: ../src/Tutorial/Functions2/Holes.md:194
+#: ../src/Tutorial/Functions2/LetBindings.md:204
+#: ../src/Tutorial/Functions2/TheTruth.md:209 ../src/Tutorial/Functor.md:18
+#: ../src/Tutorial/Functor/Applicative.md:424
+#: ../src/Tutorial/Functor/Functor.md:261 ../src/Tutorial/Functor/Monad.md:118
+#: ../src/Tutorial/IO.md:12 ../src/Tutorial/IO/DoUnsugared.md:237
+#: ../src/Tutorial/IO/Files.md:62 ../src/Tutorial/IO/Impl.md:49
+#: ../src/Tutorial/IO/PureSideEffects.md:181 ../src/Tutorial/Interfaces.md:44
+#: ../src/Tutorial/Interfaces/Basics.md:107
+#: ../src/Tutorial/Interfaces/More.md:95
+#: ../src/Tutorial/Interfaces/Prelude.md:180 ../src/Tutorial/Intro.md:16
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:50
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:45
+#: ../src/Tutorial/Intro/ShapeOfADef.md:103 ../src/Tutorial/Predicates.md:22
+#: ../src/Tutorial/Predicates/Contracts.md:267
+#: ../src/Tutorial/Predicates/ErrorHandling.md:277
+#: ../src/Tutorial/Predicates/Preconditions.md:164
+#: ../src/Tutorial/Predicates/Truth.md:276 ../src/Tutorial/Prim.md:15
+#: ../src/Tutorial/Prim/Integers.md:181 ../src/Tutorial/Prim/Prim.md:174
+#: ../src/Tutorial/Prim/Refined.md:143 ../src/Tutorial/Prim/Strings.md:130
+#: ../src/Tutorial/Traverse.md:22 ../src/Tutorial/Traverse/CSV.md:149
+#: ../src/Tutorial/Traverse/Composition.md:147
+#: ../src/Tutorial/Traverse/State.md:192
+#, no-wrap
+msgid ""
+"<!-- vi: filetype=idris2:syntax=markdown\n"
+"-->\n"
+msgstr ""
+"<!-- vi: filetype=idris2:syntax=markdown\n"
+"-->\n"
+
+#. type: Fenced code block (repl)
+#: ../src/Appendices/QTT.md:45 ../src/Tutorial/Eq/ProgramsAsProofs.md:68
+#, no-wrap
+msgid ""
+" 0 b : Type\n"
+" 0 a : Type\n"
+"   xs : List a\n"
+"   f : a -> b\n"
+"   x : a\n"
+"   prf : length xs = length (map f xs)\n"
+"------------------------------\n"
+"mll1 : S (length xs) = S (length (map f xs))\n"
+msgstr ""
+" 0 b : Type\n"
+" 0 a : Type\n"
+"   xs : List a\n"
+"   f : a -> b\n"
+"   x : a\n"
+"   prf : length xs = length (map f xs)\n"
+"------------------------------\n"
+"mll1 : S (length xs) = S (length (map f xs))\n"
+
+#. type: Title #
+#: ../src/Tutorial/DPair/Exercises1.md:1
+#: ../src/Tutorial/Dependent/Exercises1.md:1 ../src/Tutorial/Eq/Exercises1.md:1
+#: ../src/Tutorial/Folds/Exercises1.md:1
+#: ../src/Tutorial/Functor/Exercises1.md:1 ../src/Tutorial/IO/Exercises1.md:1
+#: ../src/Tutorial/Predicates/Exercises1.md:1
+#: ../src/Tutorial/Prim/Exercises1.md:1
+#: ../src/Tutorial/Traverse/Exercises1.md:1
+#, no-wrap
+msgid "Exercises part 1"
+msgstr "练习第 1 部分"
+
+#. type: Title #
+#: ../src/Tutorial/DPair/Exercises2.md:1
+#: ../src/Tutorial/Dependent/Exercises2.md:1 ../src/Tutorial/Eq/Exercises2.md:1
+#: ../src/Tutorial/Folds/Exercises2.md:1
+#: ../src/Tutorial/Functor/Exercises2.md:1 ../src/Tutorial/IO/Exercises2.md:1
+#: ../src/Tutorial/Interfaces/Exercises2.md:1
+#: ../src/Tutorial/Predicates/Exercises2.md:1
+#: ../src/Tutorial/Prim/Exercises2.md:1
+#: ../src/Tutorial/Traverse/Exercises2.md:1
+#, no-wrap
+msgid "Exercises part 2"
+msgstr "练习第 2 部分"
+
+#. type: Title #
+#: ../src/Tutorial/DPair/Exercises3.md:1
+#: ../src/Tutorial/Dependent/Exercises3.md:1 ../src/Tutorial/Eq/Exercises3.md:1
+#: ../src/Tutorial/Folds/Exercises3.md:1
+#: ../src/Tutorial/Functor/Exercises3.md:1 ../src/Tutorial/IO/Exercises3.md:1
+#: ../src/Tutorial/Interfaces/Exercises3.md:1
+#: ../src/Tutorial/Predicates/Exercises3.md:1
+#: ../src/Tutorial/Prim/Exercises3.md:1
+#: ../src/Tutorial/Traverse/Exercises3.md:1
+#, no-wrap
+msgid "Exercises part 3"
+msgstr "练习第 3 部分"
+
+#. type: Title #
+#: ../src/Tutorial/Eq.md:1
+#, no-wrap
+msgid "Propositional Equality"
+msgstr "命题等式"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq.md:4
+msgid ""
+"In the last chapter we learned, how dependent pairs and records can be used "
+"to calculate *types* from values only known at runtime by pattern matching "
+"on these values. We will now look at how we can describe relations - or "
+"*contracts* - between values as types, and how we can use values of these "
+"types as proofs that the contracts hold."
+msgstr ""
+"在上一章中，我们了解了如何使用依值对和记录，通过对这些值进行模式匹配，从仅在"
+"运行时才可知的值计算出*类型*。现在，我们将研究如何将值之间的关系——或者说*契约"
+"*——描述为类型，以及如何使用这些类型的值作为契约成立的证明。"
+
+#. type: Fenced code block (idris hide)
+#: ../src/Tutorial/Eq.md:5
+#, no-wrap
+msgid ""
+"module Tutorial.Eq\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+msgstr ""
+"module Tutorial.Eq\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Conclusion.md:3
+msgid ""
+"The concept of *types as propositions, values as proofs* is a very powerful "
+"tool for writing provably correct programs. We will therefore spend some "
+"more time defining data types for describing contracts between values, and "
+"values of these types as proofs that the contracts hold. This will allow us "
+"to describe necessary pre- and postconditions for our functions, thus "
+"reducing the need to return a `Maybe` or other failure type, because due to "
+"the restricted input, our functions can no longer fail."
+msgstr ""
+"*类型作为命题，值作为证明* 的概念是编写可证明正确的程序的非常强大的工具。因"
+"此，我们将花更多时间定义数据类型来描述值之间的协议，并将这些类型的值作为合约"
+"持有的证据。这将允许我们为我们的函数描述必要的前置条件和后置条件，从而减少返"
+"回 `Maybe` 或其他故障类型的需要，因为由于输入受限，我们的函数不能再失败。"
+
+#. type: Title #
+#: ../src/Tutorial/Eq/Eq.md:1
+#, no-wrap
+msgid "Equality as a Type"
+msgstr "等式作为一种类型"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.Eq.Eq\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+msgstr ""
+"module Tutorial.Eq.Eq\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:15
+msgid ""
+"Imagine, we'd like to concatenate the contents of two CSV files, both of "
+"which we stored on disk as tables together with their schemata as shown in "
+"our discussion about dependent pairs:"
+msgstr ""
+"想象一下，我们想要连接两个 CSV 文件的内容，我们将这两个文件作为表连同它们的模"
+"式一起存储在磁盘上，如我们关于依值对的讨论中所示："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:16
+#, no-wrap
+msgid ""
+"public export\n"
+"data ColType = I64 | Str | Boolean | Float\n"
+"\n"
+"public export\n"
+"Schema : Type\n"
+"Schema = List ColType\n"
+"\n"
+"IdrisType : ColType -> Type\n"
+"IdrisType I64     = Int64\n"
+"IdrisType Str     = String\n"
+"IdrisType Boolean = Bool\n"
+"IdrisType Float   = Double\n"
+"\n"
+"Row : Schema -> Type\n"
+"Row = HList . map IdrisType\n"
+"\n"
+"record Table where\n"
+"  constructor MkTable\n"
+"  schema : Schema\n"
+"  size   : Nat\n"
+"  rows   : Vect size (Row schema)\n"
+"\n"
+"concatTables1 : Table -> Table -> Maybe Table\n"
+msgstr ""
+"public export\n"
+"data ColType = I64 | Str | Boolean | Float\n"
+"\n"
+"public export\n"
+"Schema : Type\n"
+"Schema = List ColType\n"
+"\n"
+"IdrisType : ColType -> Type\n"
+"IdrisType I64     = Int64\n"
+"IdrisType Str     = String\n"
+"IdrisType Boolean = Bool\n"
+"IdrisType Float   = Double\n"
+"\n"
+"Row : Schema -> Type\n"
+"Row = HList . map IdrisType\n"
+"\n"
+"record Table where\n"
+"  constructor MkTable\n"
+"  schema : Schema\n"
+"  size   : Nat\n"
+"  rows   : Vect size (Row schema)\n"
+"\n"
+"concatTables1 : Table -> Table -> Maybe Table\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:43
+msgid ""
+"We will not be able to implement `concatTables1` by appending the two row "
+"vectors, unless we can somehow verify that the two schemata are identical. "
+"\"Well,\" I hear you say, \"that shouldn't be a big issue! Just implement "
+"`Eq` for `ColType`\". Let's give this a try:"
+msgstr ""
+"我们将无法通过附加两个行向量来实现 `concatTables`，除非我们能够以某种方式验证"
+"两个模式是否相同。 “好吧，”我听到你说，“这应该不是什么大问题！只需为 "
+"`ColType` 实现 `Eq`”。让我们试一试："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:44
+#, no-wrap
+msgid ""
+"Eq ColType where\n"
+"  I64     == I64     = True\n"
+"  Str     == Str     = True\n"
+"  Boolean == Boolean = True\n"
+"  Float   == Float   = True\n"
+"  _       == _       = False\n"
+"\n"
+"concatTables1 (MkTable s1 m rs1) (MkTable s2 n rs2) = case s1 == s2 of\n"
+"  True  => ?what_now\n"
+"  False => Nothing\n"
+msgstr ""
+"Eq ColType where\n"
+"  I64     == I64     = True\n"
+"  Str     == Str     = True\n"
+"  Boolean == Boolean = True\n"
+"  Float   == Float   = True\n"
+"  _       == _       = False\n"
+"\n"
+"concatTables1 (MkTable s1 m rs1) (MkTable s2 n rs2) = case s1 == s2 of\n"
+"  True  => ?what_now\n"
+"  False => Nothing\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:58
+msgid ""
+"Somehow, this doesn't seem to work. If we inspect the context of hole "
+"`what_now`, Idris still thinks that `s1` and `s2` are different, and if we "
+"go ahead and invoke `Vect.(++)` anyway in the `True` case, Idris will "
+"respond with a type error."
+msgstr ""
+"不知何故，这似乎不起作用。如果我们检查孔 `what_now` 的上下文，Idris 仍然认为 "
+"`s1` 和 `s2` 是不同的，如果我们继续调用 `Vect.( ++)` ，在 `True` 的情况下，"
+"Idris 将响应类型错误。"
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/Eq.md:59
+#, no-wrap
+msgid ""
+"Tutorial.Relations> :t what_now\n"
+"   m : Nat\n"
+"   s1 : List ColType\n"
+"   rs1 : Vect m (HList (map IdrisType s1))\n"
+"   n : Nat\n"
+"   s2 : List ColType\n"
+"   rs2 : Vect n (HList (map IdrisType s2))\n"
+"------------------------------\n"
+"what_now : Maybe Table\n"
+msgstr ""
+"Tutorial.Relations> :t what_now\n"
+"   m : Nat\n"
+"   s1 : List ColType\n"
+"   rs1 : Vect m (HList (map IdrisType s1))\n"
+"   n : Nat\n"
+"   s2 : List ColType\n"
+"   rs2 : Vect n (HList (map IdrisType s2))\n"
+"------------------------------\n"
+"what_now : Maybe Table\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:72
+msgid ""
+"The problem is, that there is no reason for Idris to unify the two values, "
+"even though `(==)` returned `True` because the result of `(==)` holds no "
+"other information than the type being a `Bool`. *We* think, if this is "
+"`True` the two values should be identical, but Idris is not convinced. In "
+"fact, the following implementation of `Eq ColType` would be perfectly fine "
+"as far as the type checker is concerned:"
+msgstr ""
+"问题是，Idris 没有理由统一这两个值，即使 `(==)` 返回 `True` 因为 `(==)` 的结"
+"果除了类型为 `Bool` 之外没有其他信息。 *我们* 认为，如果这是 `True` 那么两个"
+"值应该是相同的，但 Idris 不相信。事实上，就类型检查器而言，以下 `Eq ColType` "
+"的实现会非常好："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/Eq.md:73
+#, no-wrap
+msgid ""
+"Eq ColType where\n"
+"  _       == _       = True\n"
+msgstr ""
+"Eq ColType where\n"
+"  _       == _       = True\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:79
+msgid ""
+"So Idris is right in not trusting us. You might expect it to inspect the "
+"implementation of `(==)` and figure out on its own, what the `True` result "
+"means, but this is not how these things work in general, because most of the "
+"time the number of computational paths to check would be far too large. As a "
+"consequence, Idris is able to evaluate functions during unification, but it "
+"will not trace back information about function arguments from a function's "
+"result for us. We can do so manually, however, as we will see later."
+msgstr ""
+"所以伊德里斯不信任我们是对的。您可能希望它检查 `(==)` 的实现并自行弄清楚 "
+"`True` 结果的含义，但这并不是这些事情通常的工作方式，因为大多数时候，要检查的"
+"计算路径的数量会太大。因此，Idris 能够在统一期间求值函数，但它不会为我们从函"
+"数结果中追溯有关函数参数的信息。但是，我们可以手动执行此操作，稍后我们将看"
+"到。"
+
+#. type: Title ##
+#: ../src/Tutorial/Eq/Eq.md:80
+#, no-wrap
+msgid "A Type for equal Schemata"
+msgstr "相等 schemata 的类型"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:83
+msgid ""
+"The problem described above is similar to what we saw when we talked about "
+"the benefit of singleton types: The types are not precise enough. What we "
+"are going to do now, is something we'll repeat time again for different use "
+"cases: We encode a contract between values in an indexed data type:"
+msgstr ""
+"上面描述的问题类似于我们之前谈到单例类型（singleton types）的好处时看到的情"
+"况：类型不够精确。接下来我们要做的事情会在不同的使用场景中反复出现：我们将值"
+"之间的契约编码到一个索引数据类型中："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:84
+#, no-wrap
+msgid ""
+"public export\n"
+"data SameSchema : (s1 : Schema) -> (s2 : Schema) -> Type where\n"
+"  Same : SameSchema s s\n"
+msgstr ""
+"public export\n"
+"data SameSchema : (s1 : Schema) -> (s2 : Schema) -> Type where\n"
+"  Same : SameSchema s s\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:91
+msgid ""
+"First, note how `SameSchema` is a family of types indexed over two values of "
+"type `Schema`. But note also that the sole constructor restricts the values "
+"we allow for `s1` and `s2`: The two indices *must* be identical."
+msgstr ""
+"首先，请注意 `SameSchema` 是通过两个 `Schema` 类型的值索引的类型族。但还要注"
+"意，唯一的构造函数限制了我们允许 `s1` 和 `s2` 的值：两个索引 *必须* 相同。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:93
+msgid ""
+"Why is this useful? Well, imagine we had a function for checking the "
+"equality of two schemata, which would try and return a value of type "
+"`SameSchema s1 s2`:"
+msgstr ""
+"为什么这很有用？好吧，假设我们有一个检查两个 schemata 是否相等的函数，它会尝"
+"试返回一个类型为 `SameSchema s1 s2` 的值："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:94
+#, no-wrap
+msgid "sameSchema : (s1, s2 : Schema) -> Maybe (SameSchema s1 s2)\n"
+msgstr "sameSchema : (s1, s2 : Schema) -> Maybe (SameSchema s1 s2)\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:99
+msgid "We could then use this function to implement `concatTables`:"
+msgstr "然后我们可以使用这个函数来实现 `concatTables`："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:100
+#, no-wrap
+msgid ""
+"concatTables : Table -> Table -> Maybe Table\n"
+"concatTables (MkTable s1 m rs1) (MkTable s2 n rs2) = case sameSchema s1 s2 of\n"
+"  Just Same => Just $ MkTable s1 _ (rs1 ++ rs2)\n"
+"  Nothing   => Nothing\n"
+msgstr ""
+"concatTables : Table -> Table -> Maybe Table\n"
+"concatTables (MkTable s1 m rs1) (MkTable s2 n rs2) = case sameSchema s1 s2 of\n"
+"  Just Same => Just $ MkTable s1 _ (rs1 ++ rs2)\n"
+"  Nothing   => Nothing\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:108
+msgid ""
+"It worked! What's going on here? Well, let's inspect the types involved:"
+msgstr "有效！这里发生了什么？好吧，让我们检查一下所涉及的类型："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:109
+#, no-wrap
+msgid ""
+"concatTables2 : Table -> Table -> Maybe Table\n"
+"concatTables2 (MkTable s1 m rs1) (MkTable s2 n rs2) = case sameSchema s1 s2 of\n"
+"  Just Same => ?almost_there\n"
+"  Nothing   => Nothing\n"
+msgstr ""
+"concatTables2 : Table -> Table -> Maybe Table\n"
+"concatTables2 (MkTable s1 m rs1) (MkTable s2 n rs2) = case sameSchema s1 s2 of\n"
+"  Just Same => ?almost_there\n"
+"  Nothing   => Nothing\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:117
+msgid "At the REPL, we get the following context for `almost_there`:"
+msgstr "在 REPL 中，我们得到 `almost_there` 的以下上下文："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/Eq.md:118
+#, no-wrap
+msgid ""
+"Tutorial.Relations> :t almost_there\n"
+"   m : Nat\n"
+"   s2 : List ColType\n"
+"   rs1 : Vect m (HList (map IdrisType s2))\n"
+"   n : Nat\n"
+"   rs2 : Vect n (HList (map IdrisType s2))\n"
+"   s1 : List ColType\n"
+"------------------------------\n"
+"almost_there : Maybe Table\n"
+msgstr ""
+"Tutorial.Relations> :t almost_there\n"
+"   m : Nat\n"
+"   s2 : List ColType\n"
+"   rs1 : Vect m (HList (map IdrisType s2))\n"
+"   n : Nat\n"
+"   rs2 : Vect n (HList (map IdrisType s2))\n"
+"   s1 : List ColType\n"
+"------------------------------\n"
+"almost_there : Maybe Table\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:131
+msgid ""
+"See, how the types of `rs1` and `rs2` unify? Value `Same`, coming as the "
+"result of `sameSchema s1 s2`, is a *witness* that `s1` and `s2` are actually "
+"identical, because this is what we specified in the definition of `Same`."
+msgstr ""
+"看看，`rs1` 和 `rs2` 的类型是怎么统一的？值 `Same`，作为 `sameSchema s1 s2` "
+"的结果， `s1` 和 `s2` 是实际上相同的 *见证*，因为这是我们在 `Same` 的定义中指"
+"定的。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:133
+msgid ""
+"All that remains to do is to implement `sameSchema`. For this, we will write "
+"another data type for specifying when two values of type `ColType` are "
+"identical:"
+msgstr ""
+"剩下要做的就是实现`sameSchema`。为此，我们将编写另一种数据类型，用于指定 "
+"`ColType` 类型的两个值何时相同："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:134
+#, no-wrap
+msgid ""
+"public export\n"
+"data SameColType : (c1, c2 : ColType) -> Type where\n"
+"  SameCT : SameColType c1 c1\n"
+msgstr ""
+"public export\n"
+"data SameColType : (c1, c2 : ColType) -> Type where\n"
+"  SameCT : SameColType c1 c1\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:141
+msgid ""
+"We can now define several utility functions. First, one for figuring out if "
+"two column types are identical:"
+msgstr "我们现在可以定义几个工具函数。首先，用于确定两个列类型是否相同："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:142
+#, no-wrap
+msgid ""
+"sameColType : (c1, c2 : ColType) -> Maybe (SameColType c1 c2)\n"
+"sameColType I64     I64     = Just SameCT\n"
+"sameColType Str     Str     = Just SameCT\n"
+"sameColType Boolean Boolean = Just SameCT\n"
+"sameColType Float   Float   = Just SameCT\n"
+"sameColType _ _             = Nothing\n"
+msgstr ""
+"sameColType : (c1, c2 : ColType) -> Maybe (SameColType c1 c2)\n"
+"sameColType I64     I64     = Just SameCT\n"
+"sameColType Str     Str     = Just SameCT\n"
+"sameColType Boolean Boolean = Just SameCT\n"
+"sameColType Float   Float   = Just SameCT\n"
+"sameColType _ _             = Nothing\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:152
+msgid ""
+"This will convince Idris, because in each pattern match, the return type "
+"will be adjusted according to the values we matched on. For instance, on the "
+"first line, the output type is `Maybe (SameColType I64 I64)` as you can "
+"easily verify yourself by inserting a hole and checking its type at the REPL."
+msgstr ""
+"这将说服 Idris，因为在每个模式匹配中，返回类型将根据我们匹配的值进行调整。例"
+"如，在第一行，输出类型是 `Maybe (SameColType I64 I64)`，因为您可以自己通过插"
+"入一个孔并在 REPL 中检查其类型来轻松验证。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:154
+msgid ""
+"We will need two additional utilities: Functions for creating values of type "
+"`SameSchema` for the nil and cons cases. Please note, how the "
+"implementations are trivial. Still, we often have to quickly write such "
+"small proofs (I'll explain in the next section, why I call them *proofs*), "
+"which will then be used to convince the type checker about some fact we "
+"already take for granted but Idris does not."
+msgstr ""
+"我们将需要两个额外的实用程序： 用于为 nil 和 cons 情况创建 `SameSchema` 类型"
+"值的函数。请注意，实现是多么微不足道。尽管如此，我们还是经常不得不快速写出这"
+"么小的证明（我将在下一节解释，为什么我称它们为 *证明*），然后用来让类型检查器"
+"相信我们已经采取的一些事实是理所当然但 Idris 不知道的。"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:155
+#, no-wrap
+msgid ""
+"sameNil : SameSchema [] []\n"
+"sameNil = Same\n"
+"\n"
+"sameCons :  SameColType c1 c2\n"
+"         -> SameSchema s1 s2\n"
+"         -> SameSchema (c1 :: s1) (c2 :: s2)\n"
+"sameCons SameCT Same = Same\n"
+msgstr ""
+"sameNil : SameSchema [] []\n"
+"sameNil = Same\n"
+"\n"
+"sameCons :  SameColType c1 c2\n"
+"         -> SameSchema s1 s2\n"
+"         -> SameSchema (c1 :: s1) (c2 :: s2)\n"
+"sameCons SameCT Same = Same\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:166
+msgid ""
+"As usual, it can help understanding what's going on by replacing the right "
+"hand side of `sameCons` with a hole an check out its type and context at the "
+"REPL. The presence of values `SameCT` and `Same` on the left hand side "
+"forces Idris to unify `c1` and `c2` as well as `s1` and `s2`, from which the "
+"unification of `c1 :: s1` and `c2 :: s2` immediately follows. With these, we "
+"can finally implement `sameSchema`:"
+msgstr ""
+"像往常一样，它可以通过将 `sameCons` 的右侧替换为一个孔并在 REPL 中检查其类型"
+"和上下文来帮助理解发生了什么。左侧存在值 `SameCT` 和 `Same` 迫使 Idris 统一 "
+"`c1` 和 `c2` 以及 `s1 ` 和 `s2`，紧接着是 `c1 :: s1` 和 `c2 :: s2` 的统一。有"
+"了这些，我们终于可以实现`sameSchema`："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:167
+#, no-wrap
+msgid ""
+"sameSchema []        []        = Just sameNil\n"
+"sameSchema (x :: xs) (y :: ys) =\n"
+"  [| sameCons (sameColType x y) (sameSchema xs ys) |]\n"
+"sameSchema (x :: xs) []        = Nothing\n"
+"sameSchema []        (x :: xs) = Nothing\n"
+msgstr ""
+"sameSchema []        []        = Just sameNil\n"
+"sameSchema (x :: xs) (y :: ys) =\n"
+"  [| sameCons (sameColType x y) (sameSchema xs ys) |]\n"
+"sameSchema (x :: xs) []        = Nothing\n"
+"sameSchema []        (x :: xs) = Nothing\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:176
+msgid ""
+"What we described here is a far stronger form of equality than what is "
+"provided by interface `Eq` and the `(==)` operator: Equality of values that "
+"is accepted by the type checker when trying to unify type level indices. "
+"This is also called *propositional equality*: We will see below, that we can "
+"view types as mathematical *propositions*, and values of these types a "
+"*proofs* that these propositions hold."
+msgstr ""
+"我们在这里描述的是一种比接口 `Eq` 和 `(==)` 运算符提供的更强大的相等形式：类"
+"型检查器在尝试时接受的值相等统一类型级索引。这也称为 *命题等式*：我们将在下面"
+"看到，我们可以将类型视为数学 *命题*，这些类型的值是这些命题所持有的 *证明* ."
+
+#. type: Title ##
+#: ../src/Tutorial/Eq/Eq.md:177
+#, no-wrap
+msgid "Type `Equal`"
+msgstr "`Equal` 类型"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:180
+msgid ""
+"Propositional equality is such a fundamental concept, that the *Prelude* "
+"exports a general data type for this already: `Equal`, with its only data "
+"constructor `Refl`. In addition, there is a built-in operator for expressing "
+"propositional equality, which gets desugared to `Equal`: `(=)`. This can "
+"sometimes lead to some confusion, because the equals symbol is also used for "
+"*definitional equality*: Describing in function implementations that the "
+"left-hand side and right-hand side are defined to be equal. If you want to "
+"disambiguate propositional from definitional equality, you can also use "
+"operator `(===)` for the former."
+msgstr ""
+"命题等式是一个基本概念，以至于 *Prelude* 已经为此导出了一个通用数据类型："
+"`Equal`，以及它唯一的数据构造函数 `Refl`。此外，还有一个用于表达命题相等的内"
+"置运算符，它被脱糖为 `Equal`：`(=)`。这有时会导致一些混淆，因为等号也用于*相"
+"等定义*：在函数实现中描述左侧和右侧被定义为相等。如果您想从定义相等中消除命题"
+"的歧义，您还可以使用运算符 `(===)` 来表示前者。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Eq.md:182
+msgid "Here is another implementation of `concatTables`:"
+msgstr "这是 `concatTables` 的另一个实现："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Eq.md:183
+#, no-wrap
+msgid ""
+"eqColType : (c1,c2 : ColType) -> Maybe (c1 = c2)\n"
+"eqColType I64     I64     = Just Refl\n"
+"eqColType Str     Str     = Just Refl\n"
+"eqColType Boolean Boolean = Just Refl\n"
+"eqColType Float   Float   = Just Refl\n"
+"eqColType _ _             = Nothing\n"
+"\n"
+"eqCons :  {0 c1,c2 : a}\n"
+"       -> {0 s1,s2 : List a}\n"
+"       -> c1 = c2 -> s1 = s2 ->  c1 :: s1 = c2 :: s2\n"
+"eqCons Refl Refl = Refl\n"
+"\n"
+"eqSchema : (s1,s2 : Schema) -> Maybe (s1 = s2)\n"
+"eqSchema []        []        = Just Refl\n"
+"eqSchema (x :: xs) (y :: ys) = [| eqCons (eqColType x y) (eqSchema xs ys) |]\n"
+"eqSchema (x :: xs) []        = Nothing\n"
+"eqSchema []        (x :: xs) = Nothing\n"
+"\n"
+"concatTables3 : Table -> Table -> Maybe Table\n"
+"concatTables3 (MkTable s1 m rs1) (MkTable s2 n rs2) = case eqSchema s1 s2 of\n"
+"  Just Refl => Just $ MkTable _ _ (rs1 ++ rs2)\n"
+"  Nothing   => Nothing\n"
+msgstr ""
+"eqColType : (c1,c2 : ColType) -> Maybe (c1 = c2)\n"
+"eqColType I64     I64     = Just Refl\n"
+"eqColType Str     Str     = Just Refl\n"
+"eqColType Boolean Boolean = Just Refl\n"
+"eqColType Float   Float   = Just Refl\n"
+"eqColType _ _             = Nothing\n"
+"\n"
+"eqCons :  {0 c1,c2 : a}\n"
+"       -> {0 s1,s2 : List a}\n"
+"       -> c1 = c2 -> s1 = s2 ->  c1 :: s1 = c2 :: s2\n"
+"eqCons Refl Refl = Refl\n"
+"\n"
+"eqSchema : (s1,s2 : Schema) -> Maybe (s1 = s2)\n"
+"eqSchema []        []        = Just Refl\n"
+"eqSchema (x :: xs) (y :: ys) = [| eqCons (eqColType x y) (eqSchema xs ys) |]\n"
+"eqSchema (x :: xs) []        = Nothing\n"
+"eqSchema []        (x :: xs) = Nothing\n"
+"\n"
+"concatTables3 : Table -> Table -> Maybe Table\n"
+"concatTables3 (MkTable s1 m rs1) (MkTable s2 n rs2) = case eqSchema s1 s2 of\n"
+"  Just Refl => Just $ MkTable _ _ (rs1 ++ rs2)\n"
+"  Nothing   => Nothing\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises1.md:4
+msgid ""
+"In the following exercises, you are going to implement some very basic "
+"properties of equality proofs. You'll have to come up with the types of the "
+"functions yourself, as the implementations will be incredibly simple."
+msgstr ""
+"在接下来的练习中，您将实现等式证明的一些非常基本的属性。您必须自己提出函数的"
+"类型，因为实现将非常简单。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises1.md:6
+msgid ""
+"Note: If you can't remember what the terms \"reflexive\", \"symmetric\", and "
+"\"transitive\" mean, quickly read about [equivalence relations](https://"
+"en.wikipedia.org/wiki/Equivalence_relation)."
+msgstr ""
+"注意：如果您不记得术语“自反”、“对称”和“传递”的含义，请快速阅读关于等价关系的"
+"内容 [此处](https://en.wikipedia.org/wiki/Equivalence_relation)。"
+
+#. type: Bullet: '1. '
+#: ../src/Tutorial/Eq/Exercises1.md:8
+msgid "Show that `SameColType` is a reflexive relation."
+msgstr "证明 `SameColType` 是自反关系。"
+
+#. type: Bullet: '2. '
+#: ../src/Tutorial/Eq/Exercises1.md:10
+msgid "Show that `SameColType` is a symmetric relation."
+msgstr "证明 `SameColType` 是一个对称关系。"
+
+#. type: Bullet: '3. '
+#: ../src/Tutorial/Eq/Exercises1.md:12
+msgid "Show that `SameColType` is a transitive relation."
+msgstr "证明 `SameColType` 是传递关系。"
+
+#. type: Bullet: '4. '
+#: ../src/Tutorial/Eq/Exercises1.md:14
+msgid ""
+"Let `f` be a function of type `ColType -> a` for an arbitrary type `a`. Show "
+"that from a value of type `SameColType c1 c2` follows that `f c1` and `f c2` "
+"are equal."
+msgstr ""
+"对于任意类型 `a`，令 `f` 为 `ColType -> a` 类型的函数。证明从 `SameColType "
+"c1 c2` 类型的值得出 `f c1` 和 `f c2` 相等。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises1.md:16
+#, no-wrap
+msgid "   For `(=)` the above properties are available from the *Prelude* as functions `sym`, `trans`, and `cong`. Reflexivity comes from the data constructor `Refl` itself.\n"
+msgstr "对于 `(=)`，上述属性可从 *Prelude* 作为函数 `sym`、`trans` 和 `cong` 获得.自反性来自数据构造函数 `Refl` 本身。\n"
+
+#. type: Bullet: '5. '
+#: ../src/Tutorial/Eq/Exercises1.md:18
+msgid ""
+"Implement a function for verifying that two natural numbers are identical. "
+"Try using `cong` in your implementation."
+msgstr "实现一个函数来验证两个自然数是否相同。尝试在您的实现中使用 `cong`。"
+
+#. type: Bullet: '6. '
+#: ../src/Tutorial/Eq/Exercises1.md:20
+msgid ""
+"Use the function from exercise 5 for zipping two `Table`s if they have the "
+"same number of rows."
+msgstr "如果两个 `Table` 的行数相同，请使用练习 5 中的函数压缩它们。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises1.md:22
+#, no-wrap
+msgid "   Hint: Use `Vect.zipWith`. You will need to implement custom function `appRows` for this, since Idris will not automatically figure out that the types unify when using `HList.(++)`:\n"
+msgstr ""
+"   提示：使用 `Vect.zipWith`。您将需要为此实现\n"
+"   自定义函数 `appRows`，因为使用 `HList.(++)` 时 Idris 将\n"
+"   不会自动确定类型何时统一 ：\n"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Exercises1.md:23
+#, no-wrap
+msgid "   appRows : {ts1 : _} -> Row ts1 -> Row ts2 -> Row (ts1 ++ ts2)\n"
+msgstr "   appRows : {ts1 : _} -> Row ts1 -> Row ts2 -> Row (ts1 ++ ts2)\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises1.md:27
+msgid ""
+"We will later learn how to use *rewrite rules* to circumvent the need of "
+"writing custom functions like `appRows` and use `(++)` in `zipWith` directly."
+msgstr ""
+"稍后我们将学习如何使用 *重写规则* 来规避编写自定义函数的需要，例如 "
+"`appRows` ，并在 `zipWith` 中直接使用 `(++)` 。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises2.md:4
+msgid ""
+"In these exercises, you are going to proof several simple properties of "
+"small functions. When writing proofs, it is even more important to use holes "
+"to figure out what Idris expects from you next. Use the tools given to you, "
+"instead of trying to find your way in the dark!"
+msgstr ""
+"在这些练习中，您将证明小函数的几个简单属性。在编写证明时，更重要的是利用漏洞"
+"来弄清楚 Idris 下一步对你的期望。使用提供给您的工具，而不是试图在黑暗中找到自"
+"己的方式！"
+
+#. type: Bullet: '1. '
+#: ../src/Tutorial/Eq/Exercises2.md:6
+msgid "Proof that `map id` on an `Either e` returns the value unmodified."
+msgstr "证明 `Either e` 上的 `map id` 返回未修改的值。"
+
+#. type: Bullet: '2. '
+#: ../src/Tutorial/Eq/Exercises2.md:8
+msgid "Proof that `map id` on a list returns the list unmodified."
+msgstr "证明列表上的 `map id` 返回未修改的列表。"
+
+#. type: Bullet: '3. '
+#: ../src/Tutorial/Eq/Exercises2.md:10
+msgid ""
+"Proof that complementing a strand of a nucleobase (see the previous chapter) "
+"twice leads to the original strand."
+msgstr "证明将一条核碱基链互补两次会得到原来的链（参见上一章）。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises2.md:12
+#, no-wrap
+msgid "   Hint: Proof this for single bases first, and use `cong2` from the *Prelude* in your implementation for sequences of nucleic acids.\n"
+msgstr "   提示：首先对单碱基进行证明，然后在核酸序列的实现中使用 *Prelude* 中的`cong2`。\n"
+
+#. type: Bullet: '4. '
+#: ../src/Tutorial/Eq/Exercises2.md:14
+msgid "Implement function `replaceVect`:"
+msgstr "实现函数 `replaceVect`："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Exercises2.md:15
+#, no-wrap
+msgid "   replaceVect : (ix : Fin n) -> a -> Vect n a -> Vect n a\n"
+msgstr "   replaceVect : (ix : Fin n) -> a -> Vect n a -> Vect n a\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises2.md:20
+#, no-wrap
+msgid "   Now proof, that after replacing an element in a vector using `replaceAt` accessing the same element using `index` will return the value we just added.\n"
+msgstr ""
+"   现在证明，在替换向量中的元素之后\n"
+"   使用 `replaceAt` 访问相同的元素\n"
+"   `index` 将返回我们刚刚添加的值。\n"
+
+#. type: Bullet: '5. '
+#: ../src/Tutorial/Eq/Exercises2.md:22
+msgid "Implement function `insertVect`:"
+msgstr "实现函数 `insertVect`："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Exercises2.md:23
+#, no-wrap
+msgid "   insertVect : (ix : Fin (S n)) -> a -> Vect n a -> Vect (S n) a\n"
+msgstr "   insertVect : (ix : Fin (S n)) -> a -> Vect n a -> Vect (S n) a\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises2.md:28
+#, no-wrap
+msgid "   Use a similar proof as in exercise 4 to show that this behaves correctly.\n"
+msgstr ""
+"   使用与练习 4 中类似的证明来证明\n"
+"   行为正确。\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises2.md:29
+msgid ""
+"Note: Functions `replaceVect` and `insertVect` are available from "
+"`Data.Vect` as `replaceAt` and `insertAt`."
+msgstr ""
+"注意：函数 `replaceVect` 和 `insertVect` 可从 `Data.Vect` 作为 `replaceAt` "
+"和 `insertAt` 获得。"
+
+#. type: Bullet: '1. '
+#: ../src/Tutorial/Eq/Exercises3.md:4
+msgid ""
+"Show that there can be no non-empty vector of `Void` by writing a "
+"corresponding implementation of uninhabited"
+msgstr "通过编写 uninhabited 的对应实现，证明 `Void` 不存在非空向量"
+
+#. type: Bullet: '2. '
+#: ../src/Tutorial/Eq/Exercises3.md:6
+msgid "Generalize exercise 1 for all uninhabited element types."
+msgstr "将练习 1 推广到所有无人居住的元素类型。"
+
+#. type: Bullet: '3. '
+#: ../src/Tutorial/Eq/Exercises3.md:8
+msgid "Show that if `a = b` cannot hold, then `b = a` cannot hold either."
+msgstr "证明如果 `a = b` 不能成立，那么 `b = a` 也不能成立。"
+
+#. type: Bullet: '4. '
+#: ../src/Tutorial/Eq/Exercises3.md:10
+msgid ""
+"Show that if `a = b` holds, and `b = c` cannot hold, then `a = c` cannot "
+"hold either."
+msgstr "证明如果 `a = b` 成立，而 `b = c` 不能成立，那么 `a = c` 也不能成立。"
+
+#. type: Bullet: '5. '
+#: ../src/Tutorial/Eq/Exercises3.md:12
+msgid ""
+"Implement `Uninhabited` for `Crud i a`. Try to be as general as possible."
+msgstr "为 `Crud i a` 实现 `Uninhabited`。尽量笼统。"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Exercises3.md:13 ../src/Tutorial/Folds/Exercises3.md:7
+#: ../src/Tutorial/Functor/Exercises1.md:27
+#: ../src/Tutorial/Traverse/Exercises1.md:32
+#, no-wrap
+msgid ""
+"   data Crud : (i : Type) -> (a : Type) -> Type where\n"
+"     Create : (value : a) -> Crud i a\n"
+"     Update : (id : i) -> (value : a) -> Crud i a\n"
+"     Read   : (id : i) -> Crud i a\n"
+"     Delete : (id : i) -> Crud i a\n"
+msgstr ""
+"   data Crud : (i : Type) -> (a : Type) -> Type where\n"
+"     Create : (value : a) -> Crud i a\n"
+"     Update : (id : i) -> (value : a) -> Crud i a\n"
+"     Read   : (id : i) -> Crud i a\n"
+"     Delete : (id : i) -> Crud i a\n"
+
+#. type: Bullet: '6. '
+#: ../src/Tutorial/Eq/Exercises3.md:22
+msgid "Implement `DecEq` for `ColType`."
+msgstr "为 `ColType` 实现 `DecEq`。"
+
+#. type: Bullet: '7. '
+#: ../src/Tutorial/Eq/Exercises3.md:24
+msgid ""
+"Implementations such as the one from exercise 6 are cumbersome to write as "
+"they require a quadratic number of pattern matches with relation to the "
+"number of data constructors. Here is a trick how to make this more bearable."
+msgstr ""
+"练习 6 中的实现这样的实现写起来很麻烦，因为它们需要与数据构造函数的数量相关的"
+"二次模式匹配。这是一个技巧，如何使它更容易忍受。"
+
+#. type: Bullet: '   1. '
+#: ../src/Tutorial/Eq/Exercises3.md:26
+msgid ""
+"Implement a function `ctNat`, which assigns every value of type `ColType` a "
+"unique natural number."
+msgstr ""
+"实现一个函数 `ctNat`，它为每个 `ColType` 类型的值分配一个唯一的自然数。"
+
+#. type: Bullet: '   2. '
+#: ../src/Tutorial/Eq/Exercises3.md:28
+msgid ""
+"Proof that `ctNat` is injective. Hint: You will need to pattern match on the "
+"`ColType` values, but four matches should be enough to satisfy the coverage "
+"checker."
+msgstr ""
+"证明 `ctNat` 是单射的。提示：您将需要对 `ColType` 值进行模式匹配，但四个匹配"
+"应该足以满足覆盖检查器的要求。"
+
+#. type: Bullet: '   3. '
+#: ../src/Tutorial/Eq/Exercises3.md:30
+msgid ""
+"In your implementation of `DecEq` for `ColType`, use `decEq` on the result "
+"of applying both column types to `ctNat`, thus reducing it to only two lines "
+"of code."
+msgstr ""
+"在为 `ColType` 实现 `DecEq` 时，在将两种列类型应用于 `ctNat` 的结果上使用 "
+"`decEq`，从而将其减少到仅两行代码。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Exercises3.md:31
+#, no-wrap
+msgid "   We will later talk about `with` rules: Special forms of dependent pattern matches, that allow us to learn something about the shape of function arguments by performing computations on them. These will allow us to use a similar technique as shown here to implement `DecEq` requiring only `n` pattern matches for arbitrary sum types with `n` data constructors.\n"
+msgstr ""
+"   我们稍后会讨论 `with` 规则：\n"
+"   依赖模式匹配，让我们学习一些东西\n"
+"   通过执行关于函数参数的形状\n"
+"   对它们进行计算。这些将允许我们使用\n"
+"   与此处所示类似的技术来实现 `DecEq`\n"
+"   只需要 `n` 模式匹配\n"
+"   对于具有 `n` 数据构造函数的任意和类型。\n"
+
+#. type: Title #
+#: ../src/Tutorial/Eq/Exercises4.md:1
+#, no-wrap
+msgid "Exercises part 4"
+msgstr "练习第 4 部分"
+
+#. type: Bullet: '1. '
+#: ../src/Tutorial/Eq/Exercises4.md:4
+msgid "Implement `plusSuccRightSucc` yourself."
+msgstr "自己实现 `plusSuccRightSucc`。"
+
+#. type: Bullet: '2. '
+#: ../src/Tutorial/Eq/Exercises4.md:6
+msgid "Proof that `minus n n` equals zero for all natural numbers `n`."
+msgstr "证明 `minus n n` 对于所有自然数 `n` 等于 0。"
+
+#. type: Bullet: '3. '
+#: ../src/Tutorial/Eq/Exercises4.md:8
+msgid "Proof that `minus n 0` equals n for all natural numbers `n`"
+msgstr "证明 `minus n 0` 等于 n 对于所有自然数 `n`"
+
+#. type: Bullet: '4. '
+#: ../src/Tutorial/Eq/Exercises4.md:10
+msgid "Proof that `n * 1 = n` and `1 * n = n` for all natural numbers `n`."
+msgstr "证明对于所有自然数 `n`，都有 `n * 1 = n` 和 `1 * n = n` 。"
+
+#. type: Bullet: '5. '
+#: ../src/Tutorial/Eq/Exercises4.md:12
+msgid "Proof that addition of natural numbers is commutative."
+msgstr "证明自然数的加法是可交换的。"
+
+#. type: Bullet: '6. '
+#: ../src/Tutorial/Eq/Exercises4.md:14
+msgid "Implement a tail-recursive version of `map` for vectors."
+msgstr "为向量实现 `map` 的尾递归版本。"
+
+#. type: Bullet: '7. '
+#: ../src/Tutorial/Eq/Exercises4.md:16
+msgid "Proof the following proposition:"
+msgstr "证明以下命题："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Exercises4.md:17
+#, no-wrap
+msgid ""
+"   mapAppend :  (f : a -> b)\n"
+"             -> (xs : List a)\n"
+"             -> (ys : List a)\n"
+"             -> map f (xs ++ ys) = map f xs ++ map f ys\n"
+msgstr ""
+"   mapAppend :  (f : a -> b)\n"
+"             -> (xs : List a)\n"
+"             -> (ys : List a)\n"
+"             -> map f (xs ++ ys) = map f xs ++ map f ys\n"
+
+#. type: Bullet: '8. '
+#: ../src/Tutorial/Eq/Exercises4.md:24
+msgid ""
+"Use the proof from exercise 7 to implement again a function for zipping two "
+"`Table`s, this time using a rewrite rule plus `Data.HList.(++)` instead of "
+"custom function `appRows`."
+msgstr ""
+"使用练习 7 中的证明再次实现压缩两个 `Table` 的函数，这次使用重写规则加上 "
+"`Data.HList.(++)` 而不是自定义函数 `appRows`。"
+
+#. type: Title #
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:1
+#, no-wrap
+msgid "Programs as Proofs"
+msgstr "程序作为证明"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.Eq.ProgramsAsProofs\n"
+"\n"
+"import Tutorial.Eq.Eq\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+msgstr ""
+"module Tutorial.Eq.ProgramsAsProofs\n"
+"\n"
+"import Tutorial.Eq.Eq\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:17
+msgid ""
+"A famous observation by mathematician *Haskell Curry* and logician *William "
+"Alvin Howard* leads to the conclusion, that we can view a *type* in a "
+"programming language with a sufficiently rich type system as a mathematical "
+"proposition and a total program calculating a *value* of this type as a "
+"proof that the proposition holds. This is also known as the [Curry-Howard "
+"isomorphism](https://en.wikipedia.org/wiki/"
+"Curry%E2%80%93Howard_correspondence)."
+msgstr ""
+"数学家 *Haskell Curry* 和逻辑学家 *William Alvin Howard* 的著名观察得出的结论"
+"是，我们可以在具有足够丰富类型的编程语言中查看 *类型*系统作为一个数学命题和一"
+"个计算这种类型的*值*的完全程序作为命题成立的证明。这也称为 [Curry-Howard 同"
+"构](https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence)。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:19
+msgid "For instance, here is a simple proof that one plus one equals two:"
+msgstr "例如，这里有一个简单的证明，证明一加一等于二："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:20
+#, no-wrap
+msgid ""
+"onePlusOne : the Nat 1 + 1 = 2\n"
+"onePlusOne = Refl\n"
+msgstr ""
+"onePlusOne : the Nat 1 + 1 = 2\n"
+"onePlusOne = Refl\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:26
+msgid ""
+"The above proof is trivial, as Idris solves this by unification. But we "
+"already stated some more interesting things in the exercises. For instance, "
+"the symmetry and transitivity of `SameColType`:"
+msgstr ""
+"上面的证明是微不足道的，因为 Idris 通过统一解决了这个问题。但是我们已经在练习"
+"中陈述了一些更有趣的事情。例如 `SameColType` 的对称性和传递性："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:27
+#, no-wrap
+msgid ""
+"sctSymmetric : SameColType c1 c2 -> SameColType c2 c1\n"
+"sctSymmetric SameCT = SameCT\n"
+"\n"
+"sctTransitive : SameColType c1 c2 -> SameColType c2 c3 -> SameColType c1 c3\n"
+"sctTransitive SameCT SameCT = SameCT\n"
+msgstr ""
+"sctSymmetric : SameColType c1 c2 -> SameColType c2 c1\n"
+"sctSymmetric SameCT = SameCT\n"
+"\n"
+"sctTransitive : SameColType c1 c2 -> SameColType c2 c3 -> SameColType c1 c3\n"
+"sctTransitive SameCT SameCT = SameCT\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:36
+msgid ""
+"Note, that a type alone is not a proof. For instance, we are free to state "
+"that one plus one equals three:"
+msgstr "请注意，单独的类型不是证明。例如，我们可以自由地说一加一等于三："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:37
+#, no-wrap
+msgid "onePlusOneWrong : the Nat 1 + 1 = 3\n"
+msgstr "onePlusOneWrong : the Nat 1 + 1 = 3\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:42
+msgid ""
+"We will, however, have a hard time implementing this in a provably total "
+"way. We say: \"The type `the Nat 1 + 1 = 3` is *uninhabited*\", meaning, "
+"that there is no value of this type."
+msgstr ""
+"然而，我们将很难以可证明的整体方式实现这一点。我们说：“类型 `the Nat 1 + 1 = "
+"3` 是 *uninhabited*”，意思是这个类型没有值。"
+
+#. type: Title ##
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:43
+#, no-wrap
+msgid "When Proofs replace Tests"
+msgstr "当证明取代测试时"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:46
+msgid ""
+"We will see several different use cases for compile time proofs, a very "
+"straight forward one being to show that our functions behave as they should "
+"by proofing some properties about them. For instance, here is a proposition "
+"that `map` on list does not change the number of elements in the list:"
+msgstr ""
+"我们将看到几个不同的编译时证明用例，一个非常直接的用例是通过证明我们的函数的"
+"一些属性来证明我们的函数行为应该如此。例如，这里有一个命题，列表上的 `map` 不"
+"会改变列表中元素的数量："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:47
+#, no-wrap
+msgid "mapListLength : (f : a -> b) -> (as : List a) -> length as = length (map f as)\n"
+msgstr "mapListLength : (f : a -> b) -> (as : List a) -> length as = length (map f as)\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:52
+msgid ""
+"Read this as a universally quantified statement: For all functions `f` from "
+"`a` to `b` and for all lists `as` holding values of type `a`, the length of "
+"`map f as` is the same the as the length of the original list."
+msgstr ""
+"将此视为一个普遍量化的陈述：对于从 `a` 到 `b` 的所有函数 `f` 以及所有包含 "
+"`as` 类型值的列表 `a`，`map f as`的长度与原始列表的长度相同。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:54
+msgid ""
+"We can implement `mapListLength` by pattern matching on `as`. The `Nil` case "
+"will be trivial: Idris solves this by unification. It knows the value of the "
+"input list (`Nil`), and since `map` is implemented by pattern matching on "
+"the input as well, it follows immediately that the result will be `Nil` as "
+"well:"
+msgstr ""
+"我们可以通过在 `as` 上进行模式匹配来实现 `mapListLength`。 `Nil` 的情况很简"
+"单：Idris 通过统一解决了这个问题。它知道输入列表的值 (`Nil`)，并且由于 `map` "
+"也是通过对输入的模式匹配实现的，因此立即得出结果将为 `Nil ` ，所以："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:55
+#, no-wrap
+msgid "mapListLength f []        = Refl\n"
+msgstr "mapListLength f []        = Refl\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:60
+msgid ""
+"The `cons` case is more involved, and we will do this stepwise. First, note "
+"that we can proof that the length of a map over the tail will stay the same "
+"by means of recursion:"
+msgstr ""
+"`cons` 的情况比较复杂，我们将逐步进行。首先，请注意，我们可以通过递归证明映射"
+"在尾部的长度将保持不变："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:61
+#, no-wrap
+msgid ""
+"mapListLength f (x :: xs) = case mapListLength f xs of\n"
+"  prf => ?mll1\n"
+msgstr ""
+"mapListLength f (x :: xs) = case mapListLength f xs of\n"
+"  prf => ?mll1\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:67
+msgid "Let's inspect the types and context we have here:"
+msgstr "让我们检查一下我们在这里拥有的类型和上下文："
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:80
+msgid ""
+"So, we have a proof of type `length xs = length (map f xs)`, and from the "
+"implementation of `map` Idris concludes that what we are actually looking "
+"for is a result of type `S (length xs) = S (length (map f xs))`. This is "
+"exactly what function `cong` from the *Prelude* is for (\"cong\" is an "
+"abbreviation for *congruence*). We can thus implement the *cons* case "
+"concisely like so:"
+msgstr ""
+"所以，我们有一个类型 `length xs = length (map f xs)` 的证明，并且从 `map` 的"
+"实现 Idris 得出结论，我们真正要寻找的是类型的结果`S (length xs) = S (length "
+"(map f xs))`。这正是 *Prelude* 中的函数 `cong` 的用途（“cong”是 *congruence* "
+"的缩写）。因此，我们可以像这样简洁地实现 *cons* 案例："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:81
+#, no-wrap
+msgid "mapListLength f (x :: xs) = cong S $ mapListLength f xs\n"
+msgstr "mapListLength f (x :: xs) = cong S $ mapListLength f xs\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:86
+msgid ""
+"Please take a moment to appreciate what we achieved here: A *proof* in the "
+"mathematical sense that our function will not affect the length of our list. "
+"We no longer need a unit test or similar program to verify this."
+msgstr ""
+"请花点时间欣赏一下我们在这里取得的成就：数学意义上的 *证明*，我们的函数不会影"
+"响列表的长度。我们不再需要单元测试或类似程序来验证这一点。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:88
+msgid ""
+"Before we continue, please note an important thing: In our case expression, "
+"we used a *variable* for the result from the recursive call:"
+msgstr ""
+"在我们继续之前，请注意一件重要的事情：在我们的 case 表达式中，我们使用 *变量"
+"* 来表示递归调用的结果："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:89
+#, no-wrap
+msgid ""
+"mapListLength f (x :: xs) = case mapListLength f xs of\n"
+"  prf => cong S prf\n"
+msgstr ""
+"mapListLength f (x :: xs) = case mapListLength f xs of\n"
+"  prf => cong S prf\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:95
+msgid ""
+"Here, we did not want the two lengths to unify, because we needed the "
+"distinction in our call to `cong`. Therefore: If you need a proof of type `x "
+"= y` in order for two variables to unify, use the `Refl` data constructor in "
+"the pattern match. If, on the other hand, you need to run further "
+"computations on such a proof, use a variable and the left and right-hand "
+"sides will remain distinct."
+msgstr ""
+"在这里，我们不希望这两个长度统一，因为我们需要在调用 `cong` 时加以区分。因"
+"此：如果您需要 `x = y` 类型的证明来统一两个变量，请在模式匹配中使用 `Refl` 数"
+"据构造函数。另一方面，如果您需要对这样的证明进行进一步的计算，请使用变量，并"
+"且左侧和右侧将保持不同。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:97
+msgid ""
+"Here is another example from the last chapter: We want to show that parsing "
+"and printing column types behaves correctly. Writing proofs about parsers "
+"can be very hard in general, but here it can be done with a mere pattern "
+"match:"
+msgstr ""
+"这是上一章的另一个例子：我们想证明解析和打印列类型的行为是正确的。一般来说，"
+"编写关于解析器的证明可能非常困难，但在这里可以仅通过模式匹配来完成："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:98
+#, no-wrap
+msgid ""
+"showColType : ColType -> String\n"
+"showColType I64      = \"i64\"\n"
+"showColType Str      = \"str\"\n"
+"showColType Boolean  = \"boolean\"\n"
+"showColType Float    = \"float\"\n"
+"\n"
+"readColType : String -> Maybe ColType\n"
+"readColType \"i64\"      = Just I64\n"
+"readColType \"str\"      = Just Str\n"
+"readColType \"boolean\"  = Just Boolean\n"
+"readColType \"float\"    = Just Float\n"
+"readColType s          = Nothing\n"
+"\n"
+"showReadColType : (c : ColType) -> readColType (showColType c) = Just c\n"
+"showReadColType I64     = Refl\n"
+"showReadColType Str     = Refl\n"
+"showReadColType Boolean = Refl\n"
+"showReadColType Float   = Refl\n"
+msgstr ""
+"showColType : ColType -> String\n"
+"showColType I64      = \"i64\"\n"
+"showColType Str      = \"str\"\n"
+"showColType Boolean  = \"boolean\"\n"
+"showColType Float    = \"float\"\n"
+"\n"
+"readColType : String -> Maybe ColType\n"
+"readColType \"i64\"      = Just I64\n"
+"readColType \"str\"      = Just Str\n"
+"readColType \"boolean\"  = Just Boolean\n"
+"readColType \"float\"    = Just Float\n"
+"readColType s          = Nothing\n"
+"\n"
+"showReadColType : (c : ColType) -> readColType (showColType c) = Just c\n"
+"showReadColType I64     = Refl\n"
+"showReadColType Str     = Refl\n"
+"showReadColType Boolean = Refl\n"
+"showReadColType Float   = Refl\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:120
+msgid ""
+"Such simple proofs give us quick but strong guarantees that we did not make "
+"any stupid mistakes."
+msgstr "这样简单的证明给了我们快速但有力的保证，我们没有犯任何愚蠢的错误。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:122
+msgid ""
+"The examples we saw so far were very easy to implement. In general, this is "
+"not the case, and we will have to learn about several additional techniques "
+"in order to proof interesting things about our programs. However, when we "
+"use Idris as a general purpose programming language and not as a proof "
+"assistant, we are free to choose whether some aspect of our code needs such "
+"strong guarantees or not."
+msgstr ""
+"到目前为止，我们看到的示例非常容易实现。一般来说，情况并非如此，我们将不得不"
+"学习一些额外的技术来证明我们程序的有趣之处。但是，当我们将 Idris 用作通用编程"
+"语言而不是用作证明助手时，我们可以自由选择代码的某些方面是否需要这种强有力的"
+"保证。"
+
+#. type: Title ##
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:123
+#, no-wrap
+msgid "A Note of Caution: Lowercase Identifiers in Function Types"
+msgstr "注意事项：函数类型中的小写标识符"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:126
+msgid ""
+"When writing down the types of proofs as we did above, one has to be very "
+"careful not to fall into the following trap: In general, Idris will treat "
+"lowercase identifiers in function types as type parameters (erased implicit "
+"arguments). For instance, here is a try at proofing the identity functor law "
+"for `Maybe`:"
+msgstr ""
+"在写下我们上面所做的证明类型时，必须非常小心不要落入以下陷阱：通常，Idris 会"
+"将函数类型中的小写标识符视为类型参数（已删除的隐式参数）。例如，这里尝试证明 "
+"`Maybe` 的恒等函子定律："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:127
+#, no-wrap
+msgid ""
+"mapMaybeId1 : (ma : Maybe a) -> map id ma = ma\n"
+"mapMaybeId1 Nothing  = Refl\n"
+"mapMaybeId1 (Just x) = ?mapMaybeId1_rhs\n"
+msgstr ""
+"mapMaybeId1 : (ma : Maybe a) -> map id ma = ma\n"
+"mapMaybeId1 Nothing  = Refl\n"
+"mapMaybeId1 (Just x) = ?mapMaybeId1_rhs\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:134
+msgid ""
+"You will not be able to implement the `Just` case, because Idris treats `id` "
+"as an implicit argument as can easily be seen when inspecting the context of "
+"`mapMaybeId1_rhs`:"
+msgstr ""
+"您将无法实现 `Just` 案例，因为 Idris 将 `id` 视为隐式参数，这在检查 "
+"`mapMaybeId1_rhs` 的上下文时很容易看出："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:135
+#, no-wrap
+msgid ""
+"Tutorial.Relations> :t mapMaybeId1_rhs\n"
+" 0 a : Type\n"
+" 0 id : a -> a\n"
+"   x : a\n"
+"------------------------------\n"
+"mapMaybeId1_rhs : Just (id x) = Just x\n"
+msgstr ""
+"Tutorial.Relations> :t mapMaybeId1_rhs\n"
+" 0 a : Type\n"
+" 0 id : a -> a\n"
+"   x : a\n"
+"------------------------------\n"
+"mapMaybeId1_rhs : Just (id x) = Just x\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:145
+#, no-wrap
+msgid "As you can see, `id` is an erased argument of type `a -> a`. And in fact, when type-checking this module, Idris will issue a warning that parameter `id` is shadowing an existing function:\n"
+msgstr "如您所见，`id` 是 `a -> a` 类型的已擦除参数。事实上，在对该模块进行类型检查时，Idris 会发出警告，指出参数 `id` 正在隐藏现有函数：\n"
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:146
+#, no-wrap
+msgid ""
+"Warning: We are about to implicitly bind the following lowercase names.\n"
+"You may be unintentionally shadowing the associated global definitions:\n"
+"  id is shadowing Prelude.Basics.id\n"
+msgstr ""
+"警告：我们即将隐式绑定以下小写名称。\n"
+"您可能无意中隐藏了相关的全局定义：\n"
+"  id 正在影响 Prelude.Basics.id\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:153
+msgid ""
+"The same is not true for `map`: Since we explicitly pass arguments to `map`, "
+"Idris treats this as a function name and not as an implicit argument."
+msgstr ""
+"`map` 的情况并非如此：由于我们将参数显式传递给 `map`，Idris 将其视为函数名而"
+"不是隐式参数。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:155
+msgid ""
+"You have several options here. For instance, you could use an uppercase "
+"identifier, as these will never be treated as implicit arguments:"
+msgstr ""
+"您在这里有几个选择。例如，您可以使用大写标识符，因为这些标识符永远不会被视为"
+"隐式参数："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:156
+#, no-wrap
+msgid ""
+"Id : a -> a\n"
+"Id = id\n"
+"\n"
+"mapMaybeId2 : (ma : Maybe a) -> map Id ma = ma\n"
+"mapMaybeId2 Nothing  = Refl\n"
+"mapMaybeId2 (Just x) = Refl\n"
+msgstr ""
+"Id : a -> a\n"
+"Id = id\n"
+"\n"
+"mapMaybeId2 : (ma : Maybe a) -> map Id ma = ma\n"
+"mapMaybeId2 Nothing  = Refl\n"
+"mapMaybeId2 (Just x) = Refl\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:166
+msgid ""
+"As an alternative - and this is the preferred way to handle this case - you "
+"can prefix `id` with part of its namespace, which will immediately resolve "
+"the issue:"
+msgstr ""
+"作为替代方案 - 这是处理这种情况的首选方式 - 您可以在 `id` 前加上其命名空间的"
+"一部分，这将立即解决问题："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:167
+#, no-wrap
+msgid ""
+"mapMaybeId : (ma : Maybe a) -> map Prelude.id ma = ma\n"
+"mapMaybeId Nothing  = Refl\n"
+"mapMaybeId (Just x) = Refl\n"
+msgstr ""
+"mapMaybeId : (ma : Maybe a) -> map Prelude.id ma = ma\n"
+"mapMaybeId Nothing  = Refl\n"
+"mapMaybeId (Just x) = Refl\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/ProgramsAsProofs.md:174
+msgid ""
+"Note: If you have semantic highlighting turned on in your editor (for "
+"instance, by using the [idris2-lsp plugin](https://github.com/idris-"
+"community/idris2-lsp)), you will note that `map` and `id` in `mapMaybeId1` "
+"get highlighted differently: `map` as a function name, `id` as a bound "
+"variable."
+msgstr ""
+"注意：如果您在编辑器中打开了语义突出显示（例如，通过使用 [idris2-lsp 插件]"
+"(https://github.com/idris-community/idris2-lsp)），您会注意到 `mapMaybeId1` "
+"中的 `map` 和 `id` 以不同的方式突出显示：`map` 作为函数名称，`id` 作为绑定变"
+"量。"
+
+#. type: Title #
+#: ../src/Tutorial/Eq/Rewrite.md:1
+#, no-wrap
+msgid "Rewrite Rules"
+msgstr "重写规则"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Rewrite.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.Eq.Rewrite\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+msgstr ""
+"module Tutorial.Eq.Rewrite\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:15
+msgid ""
+"One of the most important use cases of propositional equality is to replace "
+"or *rewrite* existing types, which Idris can't unify automatically "
+"otherwise. For instance, the following is no problem: Idris know that `0 + "
+"n` equals `n`, because `plus` on natural numbers is implemented by pattern "
+"matching on the first argument. The two vector lengths therefore unify just "
+"fine."
+msgstr ""
+"命题等式的最重要用例之一是替换或 *重写* 现有类型，否则 Idris 无法自动统一这些"
+"类型。例如，以下是没有问题的： Idris 知道 `0 + n` 等于 `n`，因为自然数上的 "
+"`plus` 是通过第一个参数的模式匹配实现的.因此，这两个向量长度可以很好地统一。"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Rewrite.md:16
+#, no-wrap
+msgid ""
+"leftZero :  List (Vect n Nat)\n"
+"         -> List (Vect (0 + n) Nat)\n"
+"         -> List (Vect n Nat)\n"
+"leftZero = (++)\n"
+msgstr ""
+"leftZero :  List (Vect n Nat)\n"
+"         -> List (Vect (0 + n) Nat)\n"
+"         -> List (Vect n Nat)\n"
+"leftZero = (++)\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:24
+msgid ""
+"However, the example below can't be implemented as easily (try it!), because "
+"Idris can't figure out on its own that the two lengths unify."
+msgstr ""
+"但是，下面的示例无法轻松实现（尝试 id！），因为 Idris 无法自行确定这两个长度"
+"是否统一。"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Rewrite.md:25
+#, no-wrap
+msgid ""
+"rightZero' :  List (Vect n Nat)\n"
+"           -> List (Vect (n + 0) Nat)\n"
+"           -> List (Vect n Nat)\n"
+msgstr ""
+"rightZero' :  List (Vect n Nat)\n"
+"           -> List (Vect (n + 0) Nat)\n"
+"           -> List (Vect n Nat)\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:32
+msgid ""
+"Probably for the first time we realize, just how little Idris knows about "
+"the laws of arithmetics. Idris is able to unify values when"
+msgstr "可能是我们第一次意识到，Idris 对算术定律知之甚少。Idris 能够统一值"
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Eq/Rewrite.md:35
+msgid "all values in a computation are known at compile time"
+msgstr "计算中的所有值在编译期都是已知的"
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/Eq/Rewrite.md:35
+msgid ""
+"one expression follows directly from the other due to the pattern matches "
+"used in a function's implementation."
+msgstr "由于函数实现中使用的模式匹配，一个表达式直接跟随另一个表达式。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:37
+msgid ""
+"In expression `n + 0`, not all values are known (`n` is a variable), and "
+"`(+)` is implemented by pattern matching on the first argument, about which "
+"we know nothing here."
+msgstr ""
+"在表达式 `n + 0` 中，并非所有值都是已知的（`n` 是一个变量），并且 `(+)` 是通"
+"过第一个参数的模式匹配来实现的，我们在这里一无所知。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:39
+msgid ""
+"However, we can teach Idris. If we can proof that the two expressions are "
+"equivalent, we can replace one expression for the other, so that the two "
+"unify again. Here is a lemma and its proof, that `n + 0` equals `n`, for all "
+"natural numbers `n`."
+msgstr ""
+"但是，我们可以教 Idris 。如果我们可以证明这两个表达式是等价的，我们可以用一个"
+"表达式替换另一个表达式，从而使两者再次统一。这是一个引理及其证明，对于所有自"
+"然数 `n`，`n + 0` 等于 `n`。"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Rewrite.md:40
+#, no-wrap
+msgid ""
+"addZeroRight : (n : Nat) -> n + 0 = n\n"
+"addZeroRight 0     = Refl\n"
+"addZeroRight (S k) = cong S $ addZeroRight k\n"
+msgstr ""
+"addZeroRight : (n : Nat) -> n + 0 = n\n"
+"addZeroRight 0     = Refl\n"
+"addZeroRight (S k) = cong S $ addZeroRight k\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:47
+msgid ""
+"Note, how the base case is trivial: Since there are no variables left, Idris "
+"can immediately figure out that `0 + 0 = 0`. In the recursive case, it can "
+"be instructive to replace `cong S` with a hole and look at its type and "
+"context to figure out how to proceed."
+msgstr ""
+"请注意，基本情况是多么微不足道：由于没有剩余变量，Idris 可以立即计算出 `0 + "
+"0 = 0`。在递归的情况下，将 `cong S` 替换为一个孔并查看其类型和上下文以确定如"
+"何进行可能是有益的。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:49
+msgid ""
+"The *Prelude* exports function `replace` for substituting one variable in a "
+"term by another, based on a proof of equality. Make sure to inspect its type "
+"first before looking at the example below:"
+msgstr ""
+"*Prelude* 导出函数 `replace` 用于根据等式证明将一个变量中的一个变量替换为另一"
+"个变量。在查看下面的示例之前，请务必先检查其类型："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Rewrite.md:50
+#, no-wrap
+msgid ""
+"replaceVect : Vect (n + 0) a -> Vect n a\n"
+"replaceVect as = replace {p = \\k => Vect k a} (addZeroRight n) as\n"
+msgstr ""
+"replaceVect : Vect (n + 0) a -> Vect n a\n"
+"replaceVect as = replace {p = \\k => Vect k a} (addZeroRight n) as\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:56
+#, no-wrap
+msgid "As you can see, we *replace* a value of type `p x` with a value of type `p y` based on a proof that `x = y`, where `p` is a function from some type `t` to `Type`, and `x` and `y` are values of type `t`. In our `replaceVect` example, `t` equals `Nat`, `x` equals `n + 0`, `y` equals `n`, and `p` equals `\\k => Vect k a`.\n"
+msgstr "如您所见，我们将 `p x` 类型的值 *替换* 为 `p y` 类型的值，基于 `x = y` 的证明, 其中 `p` 是从某种类型 `t` 到 `Type` 的函数，而 `x` 和 `y` 是类型 `t` 的值。在我们的 `replaceVect` 示例中，`t` 等于 `Nat`，`x` 等于 `n + 0`，`y` 等于 `n`，`p` 等于 `\\k => Vect k a`。\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:58
+msgid ""
+"Using `replace` directly is not very convenient, because Idris can often not "
+"infer the value of `p` on its own. Indeed, we had to give its type "
+"explicitly in `replaceVect`. Idris therefore provides special syntax for "
+"such *rewrite rules*, which will get desugared to calls to `replace` with "
+"all the details filled in for us. Here is an implementation of `replaceVect` "
+"with a rewrite rule:"
+msgstr ""
+"直接使用 `replace` 不是很方便，因为 Idris 往往无法自行推断出 `p` 的值。实际"
+"上，我们必须在 `replaceVect` 中明确给出它的类型。因此，Idris 为此类 *重写规则"
+"* 提供了特殊语法，这将减少对 `replace` 的调用，并为我们填写所有详细信息。这"
+"是 `replaceVect` 的实现，带有重写规则："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Rewrite.md:59
+#, no-wrap
+msgid ""
+"rewriteVect : Vect (n + 0) a -> Vect n a\n"
+"rewriteVect as = rewrite sym (addZeroRight n) in as\n"
+msgstr ""
+"rewriteVect : Vect (n + 0) a -> Vect n a\n"
+"rewriteVect as = rewrite sym (addZeroRight n) in as\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:65
+msgid ""
+"One source of confusion is that *rewrite* uses proofs of equality the other "
+"way round: Given an `y = x` it replaces `p x` with `p y`. Hence the need to "
+"call `sym` in our implementation above."
+msgstr ""
+"混淆的一个来源是 *rewrite* 使用相反的相等性证明：给定 `y = x` 它将 `p x` 替换"
+"为 `p y` .因此需要在我们上面的实现中调用 `sym`。"
+
+#. type: Title ##
+#: ../src/Tutorial/Eq/Rewrite.md:66
+#, no-wrap
+msgid "Use Case: Reversing Vectors"
+msgstr "用例：反转向量"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:69
+msgid ""
+"Rewrite rules are often required when we perform interesting type-level "
+"computations. For instance, we have already seen many interesting examples "
+"of functions operating on `Vect`, which allowed us to keep track of the "
+"exact lengths of the vectors involved, but one key functionality has been "
+"missing from our discussions so far, and for good reasons: Function "
+"`reverse`. Here is a possible implementation, which is how `reverse` is "
+"implemented for lists:"
+msgstr ""
+"当我们执行有趣的类型级计算时，通常需要重写规则。例如，我们已经看到了许多在 "
+"`Vect` 上运行的函数的有趣示例，这使我们能够跟踪所涉及向量的确切长度，但是到目"
+"前为止我们的讨论中缺少一个关键函数，并且有充分的理由：函数 `reverse`。这是一"
+"个可能的实现，这就是 `reverse` 对列表的实现方式："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/Rewrite.md:70
+#, no-wrap
+msgid ""
+"revOnto' : Vect m a -> Vect n a -> Vect (m + n) a\n"
+"revOnto' xs []        = xs\n"
+"revOnto' xs (x :: ys) = revOnto' (x :: xs) ys\n"
+"\n"
+"\n"
+"reverseVect' : Vect n a -> Vect n a\n"
+"reverseVect' = revOnto' []\n"
+msgstr ""
+"revOnto' : Vect m a -> Vect n a -> Vect (m + n) a\n"
+"revOnto' xs []        = xs\n"
+"revOnto' xs (x :: ys) = revOnto' (x :: xs) ys\n"
+"\n"
+"\n"
+"reverseVect' : Vect n a -> Vect n a\n"
+"reverseVect' = revOnto' []\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:81
+msgid ""
+"As you might have guessed, this will not compile as the length indices in "
+"the two clauses of `revOnto'` do not unify."
+msgstr ""
+"正如您可能已经猜到的那样，这不会通过编译，因为 `revOnto'` 的两个子句中的长度"
+"索引不统一。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:83
+msgid ""
+"The *nil* case is a case we've already seen above: Here `n` is zero, because "
+"the second vector is empty, so we have to convince Idris once again that `m "
+"+ 0 = m`:"
+msgstr ""
+"*nil* 情况是我们在上面已经看到的情况：这里 `n` 为零，因为第二个向量是空的，所"
+"以我们必须再次说服 Idris `m + 0 = m`："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Rewrite.md:84
+#, no-wrap
+msgid ""
+"revOnto : Vect m a -> Vect n a -> Vect (m + n) a\n"
+"revOnto xs [] = rewrite addZeroRight m in xs\n"
+msgstr ""
+"revOnto : Vect m a -> Vect n a -> Vect (m + n) a\n"
+"revOnto xs [] = rewrite addZeroRight m in xs\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:90
+msgid ""
+"The second case is more complex. Here, Idris fails to unify `S (m + len)` "
+"with `m + S len`, where `len` is the length of `ys`, the tail of the second "
+"vector. Module `Data.Nat` provides many proofs about arithmetic operations "
+"on natural numbers, one of which is `plusSuccRightSucc`. Here's its type:"
+msgstr ""
+"第二种情况更复杂。这里，Idris 无法统一 `S (m + len)` 和 `m + S len`，其中 "
+"`len` 是 `ys` 的长度，第二个向量的尾部。模块 `Data.Nat` 提供了许多关于自然数"
+"算术运算的证明，其中之一是 `plusSuccRightSucc`。这是它的类型："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/Rewrite.md:91
+#, no-wrap
+msgid ""
+"Tutorial.Eq> :t plusSuccRightSucc\n"
+"Data.Nat.plusSuccRightSucc :  (left : Nat)\n"
+"                           -> (right : Nat)\n"
+"                           -> S (left + right) = left + S right\n"
+msgstr ""
+"Tutorial.Eq> :t plusSuccRightSucc\n"
+"Data.Nat.plusSuccRightSucc :  (left : Nat)\n"
+"                           -> (right : Nat)\n"
+"                           -> S (left + right) = left + S right\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:99
+msgid ""
+"In our case, we want to replace `S (m + len)` with `m + S len`, so we will "
+"need the version with arguments flipped. However, there is one more "
+"obstacle: We need to invoke `plusSuccRightSucc` with the length of `ys`, "
+"which is not given as an implicit function argument of `revOnto`. We "
+"therefore need to pattern match on `n` (the length of the second vector), in "
+"order to bind the length of the tail to a variable. Remember, that we are "
+"allowed to pattern match on an erased argument only if the constructor used "
+"follows from a match on another, unerased, argument (`ys` in this case). "
+"Here's the implementation of the second case:"
+msgstr ""
+"在我们的例子中，我们想用 `m + S len` 替换 `S (m + len)`，所以我们需要参数翻转"
+"的版本。但是，还有一个障碍：我们需要调用长度为 `ys` 的 `plusSuccRightSucc`，"
+"它没有作为 `revOnto` 的隐式函数参数给出。因此，我们需要对 `n`（第二个向量的长"
+"度）进行模式匹配，以便将尾部的长度绑定到一个变量。请记住，只有当使用的构造函"
+"数遵循另一个未擦除参数（在本例中为 `ys`）的匹配时，我们才允许对已擦除参数进行"
+"模式匹配。下面是第二种情况的实现："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Rewrite.md:100
+#, no-wrap
+msgid ""
+"revOnto {n = S len} xs (x :: ys) =\n"
+"  rewrite sym (plusSuccRightSucc m len) in revOnto (x :: xs) ys\n"
+msgstr ""
+"revOnto {n = S len} xs (x :: ys) =\n"
+"  rewrite sym (plusSuccRightSucc m len) in revOnto (x :: xs) ys\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:106
+msgid ""
+"I know from my own experience that this can be highly confusing at first. If "
+"you use Idris as a general purpose programming language and not as a proof "
+"assistant, you probably will not have to use rewrite rules too often. Still, "
+"it is important to know that they exist, as they allow us to teach complex "
+"equivalences to Idris."
+msgstr ""
+"我从我自己的经验中知道，起初这可能会让人非常困惑。如果您将 Idris 用作通用编程"
+"语言而不是证明助手，您可能不必经常使用重写规则。尽管如此，重要的是要知道它们"
+"的存在，因为它们允许我们向 Idris 教授复杂的等价性。"
+
+#. type: Title ##
+#: ../src/Tutorial/Eq/Rewrite.md:107
+#, no-wrap
+msgid "A Note on Erasure"
+msgstr "关于擦除的说明"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Rewrite.md:110
+msgid ""
+"Single value data types like `Unit`, `Equal`, or `SameSchema` have not "
+"runtime relevance, as values of these types are always identical. We can "
+"therefore always use them as erased function arguments while still being "
+"able to pattern match on these values. For instance, when you look at the "
+"type of `replace`, you will see that the equality proof is an erased "
+"argument. This allows us to run arbitrarily complex computations to produce "
+"such values without fear of these computations slowing down the compiled "
+"Idris program."
+msgstr ""
+"`Unit`、`Equal` 或 `SameSchema` 等单值数据类型没有运行时相关性，因为这些类型"
+"的值始终相同。因此，我们始终可以将它们用作已擦除的函数参数，同时仍然能够对这"
+"些值进行模式匹配。例如，当您查看 `replace` 的类型时，您会看到等式证明是一个已"
+"删除的参数。这允许我们运行任意复杂的计算来生成这样的值，而不必担心这些计算会"
+"减慢编译的 Idris 程序。"
+
+#. type: Title #
+#: ../src/Tutorial/Eq/Void.md:1
+#, no-wrap
+msgid "Into the Void"
+msgstr "进入虚空"
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.Eq.Void\n"
+"\n"
+"import Tutorial.Eq.Eq\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+msgstr ""
+"module Tutorial.Eq.Void\n"
+"\n"
+"import Tutorial.Eq.Eq\n"
+"\n"
+"import Data.Either\n"
+"import Data.HList\n"
+"import Data.Vect\n"
+"import Data.String\n"
+"\n"
+"%default total\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:17
+msgid ""
+"Remember function `onePlusOneWrong` from above? This was definitely a wrong "
+"statement: One plus one does not equal three. Sometimes, we want to express "
+"exactly this: That a certain statement is false and does not hold. Consider "
+"for a moment what it means to proof a statement in Idris: Such a statement "
+"(or proposition) is a type, and a proof of the statement is a value or "
+"expression of this type: The type is said to be *inhabited*. If a statement "
+"is not true, there can be no value of the given type. We say, the given type "
+"is *uninhabited*. If we still manage to get our hands on a value of an "
+"uninhabited type, that is a logical contradiction and from this, anything "
+"follows (remember [ex falso quodlibet](https://en.wikipedia.org/wiki/"
+"Principle_of_explosion))."
+msgstr ""
+"还记得上面的函数 `onePlusOneWrong` 吗？这绝对是一个错误的说法：一加一不等于"
+"三。有时，我们想准确地表达这一点：某个陈述是错误的并且不成立。考虑一下在 "
+"Idris 中证明一个陈述意味着什么：这样一个陈述（或命题）是一种类型，并且该陈述"
+"的证明是这种类型的一个值或表达式：该类型被称为 *有人居住的*。如果陈述不正确，"
+"则不能有给定类型的值。我们说，给定的类型是 *无人居住的*。如果我们仍然设法获得"
+"一个无人居住类型的值，这是一个逻辑矛盾，因此，任何事情都会随之而来（记住 [ex "
+"falso quodlibet](https://en.wikipedia.org/wiki/Principle_of_explosion)） ."
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:19
+msgid ""
+"So this is how to express that a proposition does not hold: We state that if "
+"it *would* hold, this would lead to a contradiction. The most natural way to "
+"express a contradiction in Idris is to return a value of type `Void`:"
+msgstr ""
+"所以这就是如何表达一个命题不成立：我们声明如果它 *会* 成立，这将导致矛盾。在 "
+"Idris 中表达矛盾最自然的方式是返回一个 `Void` 类型的值："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:20
+#, no-wrap
+msgid ""
+"onePlusOneWrongProvably : the Nat 1 + 1 = 3 -> Void\n"
+"onePlusOneWrongProvably Refl impossible\n"
+msgstr ""
+"onePlusOneWrongProvably : the Nat 1 + 1 = 3 -> Void\n"
+"onePlusOneWrongProvably Refl impossible\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:26
+msgid ""
+"See how this is a provably total implementation of the given type: A "
+"function from `1 + 1 = 3` to `Void`. We implement this by pattern matching, "
+"and there is only one constructor to match on, which leads to an impossible "
+"case."
+msgstr ""
+"看看这是如何证明给定类型的完整实现：从 `1 + 1 = 3` 到 `Void` 的函数。我们通过"
+"模式匹配来实现这一点，并且只有一个构造函数可以匹配，这导致了一种不可能的情"
+"况。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:28
+msgid ""
+"We can also use contradictory statements to proof other such statements. For "
+"instance, here is a proof that if the lengths of two lists are not the same, "
+"then the two list can't be the same either:"
+msgstr ""
+"我们还可以使用相互矛盾的陈述来证明其他此类陈述。例如，这是一个证明，如果两个"
+"列表的长度不同，那么这两个列表也不可能相同："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:29
+#, no-wrap
+msgid ""
+"notSameLength1 : (List.length as = length bs -> Void) -> as = bs -> Void\n"
+"notSameLength1 f prf = f (cong length prf)\n"
+msgstr ""
+"notSameLength1 : (List.length as = length bs -> Void) -> as = bs -> Void\n"
+"notSameLength1 f prf = f (cong length prf)\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:35
+msgid ""
+"This is cumbersome to write and pretty hard to read, so there is function "
+"`Not` in the prelude to express the same thing more naturally:"
+msgstr ""
+"这写起来很麻烦，读起来也很难，所以 prelude 中有函数`Not` 可以更自然地表达同样"
+"的事情："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:36
+#, no-wrap
+msgid ""
+"notSameLength : Not (List.length as = length bs) -> Not (as = bs)\n"
+"notSameLength f prf = f (cong length prf)\n"
+msgstr ""
+"notSameLength : Not (List.length as = length bs) -> Not (as = bs)\n"
+"notSameLength f prf = f (cong length prf)\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:42
+msgid ""
+"Actually, this is just a specialized version of the contraposition of "
+"`cong`: If from `a = b` follows `f a = f b`, then from `not (f a = f b)` "
+"follows `not (a = b)`:"
+msgstr ""
+"实际上，这只是 `cong` 对偶的一个特殊版本：如果从 `a = b` 遵循 `f a = f b`，那"
+"么从 `not (f a = f b)` 遵循 `not (a = b)`："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:43
+#, no-wrap
+msgid ""
+"contraCong : {0 f : _} -> Not (f a = f b) -> Not (a = b)\n"
+"contraCong fun x = fun $ cong f x\n"
+msgstr ""
+"contraCong : {0 f : _} -> Not (f a = f b) -> Not (a = b)\n"
+"contraCong fun x = fun $ cong f x\n"
+
+#. type: Title ##
+#: ../src/Tutorial/Eq/Void.md:48
+#, no-wrap
+msgid "Interface `Uninhabited`"
+msgstr "`Uninhabited` 接口"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:51
+msgid ""
+"There is an interface in the *Prelude* for uninhabited types: `Uninhabited` "
+"with its sole function `uninhabited`. Have a look at its documentation at "
+"the REPL. You will see, that there is already an impressive number of "
+"implementations available, many of which involve data type `Equal`."
+msgstr ""
+"*Prelude* 中有一个接口用于无人居住类型：`Uninhabited`，其唯一函数是"
+"`uninhabited`。在 REPL 中查看它的文档。您会看到，已经有大量可用的实现，其中许"
+"多涉及数据类型 `Equal`。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:53
+msgid ""
+"We can use `Uninhabited`, to for instance express that the empty schema is "
+"not equal to a non-empty schema:"
+msgstr "我们可以使用 `Uninhabited`，例如表示空模式不等于非空模式："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:54
+#, no-wrap
+msgid ""
+"Uninhabited (SameSchema [] (h :: t)) where\n"
+"  uninhabited Same impossible\n"
+"\n"
+"Uninhabited (SameSchema (h :: t) []) where\n"
+"  uninhabited Same impossible\n"
+msgstr ""
+"Uninhabited (SameSchema [] (h :: t)) where\n"
+"  uninhabited Same impossible\n"
+"\n"
+"Uninhabited (SameSchema (h :: t) []) where\n"
+"  uninhabited Same impossible\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:63
+msgid ""
+"There is a related function you need to know about: `absurd`, which combines "
+"`uninhabited` with `void`:"
+msgstr "有一个相关的函数你需要知道：`absurd`，它结合了`uninhabited`和`void`："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/Void.md:64
+#, no-wrap
+msgid ""
+"Tutorial.Eq> :printdef absurd\n"
+"Prelude.absurd : Uninhabited t => t -> a\n"
+"absurd h = void (uninhabited h)\n"
+msgstr ""
+"Tutorial.Eq> :printdef absurd\n"
+"Prelude.absurd : Uninhabited t => t -> a\n"
+"absurd h = void (uninhabited h)\n"
+
+#. type: Title ##
+#: ../src/Tutorial/Eq/Void.md:70
+#, no-wrap
+msgid "Decidable Equality"
+msgstr "可判定等式"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:73
+#, no-wrap
+msgid "When we implemented `sameColType`, we got a proof that two column types are indeed the same, from which we could figure out, whether two schemata are identical. The types guarantee we do not generate any false positives: If we generate a value of type `SameSchema s1 s2`, we have a proof that `s1` and `s2` are indeed identical. However, `sameColType` and thus `sameSchema` could theoretically still produce false negatives by returning `Nothing` although the two values are identical. For instance, we could implement `sameColType` in such a way that it always returns `Nothing`. This would be in agreement with the types, but definitely not what we want. So, here is what we'd like to do in order to get yet stronger guarantees: We'd either want to return a proof that the two schemata are the same, or return a proof that the two schemata are not the same. (Remember that `Not a` is an alias for `a -> Void`).\n"
+msgstr "当我们实现 `sameColType` 时，我们得到了两个列类型确实相同的证据，由此我们可以确定两个模式是否相同。这些类型保证我们不会产生任何误报：如果我们产生一个类型为 `SameSchema s1 s2` 的值，我们就有证据证明 `s1` 和 `s2` 确实是完全相同的。但是，`sameColType` 和 `sameSchema` 理论上仍然可以通过返回 `Nothing` 来产生假阴性，尽管这两个值是相同的。例如，我们可以实现 `sameColType`，使其始终返回 `Nothing`。这将与类型一致，但绝对不是我们想要的。因此，为了获得更强有力的保证，我们想要做以下事情：我们要么想要返回两个模式相同的证明，要么返回两个模式不同的证明。 （记住 `Not a` 是 `a -> Void` 的别名）。\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:75
+msgid ""
+"We call a property, which either holds or leads to a contradiction a "
+"*decidable property*, and the *Prelude* exports data type `Dec prop`, which "
+"encapsulates this distinction."
+msgstr ""
+"我们将持有或导致矛盾的属性称为 *可判定属性*，而 *Prelude* 导出数据类型 `Dec "
+"prop`，它封装了这种区别。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:77
+msgid "Here is a way to encode this for `ColType`:"
+msgstr "这是为 `ColType` 编码的一种方法："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:78
+#, no-wrap
+msgid ""
+"decSameColType :  (c1,c2 : ColType) -> Dec (SameColType c1 c2)\n"
+"decSameColType I64 I64         = Yes SameCT\n"
+"decSameColType I64 Str         = No $ \\case SameCT impossible\n"
+"decSameColType I64 Boolean     = No $ \\case SameCT impossible\n"
+"decSameColType I64 Float       = No $ \\case SameCT impossible\n"
+"\n"
+"decSameColType Str I64         = No $ \\case SameCT impossible\n"
+"decSameColType Str Str         = Yes SameCT\n"
+"decSameColType Str Boolean     = No $ \\case SameCT impossible\n"
+"decSameColType Str Float       = No $ \\case SameCT impossible\n"
+"\n"
+"decSameColType Boolean I64     = No $ \\case SameCT impossible\n"
+"decSameColType Boolean Str     = No $ \\case SameCT impossible\n"
+"decSameColType Boolean Boolean = Yes SameCT\n"
+"decSameColType Boolean Float   = No $ \\case SameCT impossible\n"
+"\n"
+"decSameColType Float I64       = No $ \\case SameCT impossible\n"
+"decSameColType Float Str       = No $ \\case SameCT impossible\n"
+"decSameColType Float Boolean   = No $ \\case SameCT impossible\n"
+"decSameColType Float Float     = Yes SameCT\n"
+msgstr ""
+"decSameColType :  (c1,c2 : ColType) -> Dec (SameColType c1 c2)\n"
+"decSameColType I64 I64         = Yes SameCT\n"
+"decSameColType I64 Str         = No $ \\case SameCT impossible\n"
+"decSameColType I64 Boolean     = No $ \\case SameCT impossible\n"
+"decSameColType I64 Float       = No $ \\case SameCT impossible\n"
+"\n"
+"decSameColType Str I64         = No $ \\case SameCT impossible\n"
+"decSameColType Str Str         = Yes SameCT\n"
+"decSameColType Str Boolean     = No $ \\case SameCT impossible\n"
+"decSameColType Str Float       = No $ \\case SameCT impossible\n"
+"\n"
+"decSameColType Boolean I64     = No $ \\case SameCT impossible\n"
+"decSameColType Boolean Str     = No $ \\case SameCT impossible\n"
+"decSameColType Boolean Boolean = Yes SameCT\n"
+"decSameColType Boolean Float   = No $ \\case SameCT impossible\n"
+"\n"
+"decSameColType Float I64       = No $ \\case SameCT impossible\n"
+"decSameColType Float Str       = No $ \\case SameCT impossible\n"
+"decSameColType Float Boolean   = No $ \\case SameCT impossible\n"
+"decSameColType Float Float     = Yes SameCT\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:102
+msgid ""
+"First, note how we could use a pattern match in a single argument lambda "
+"directly. This is sometimes called the *lambda case* style, named after an "
+"extension of the Haskell programming language. If we use the `SameCT` "
+"constructor in the pattern match, Idris is forced to try and unify for "
+"instance `Float` with `I64`. This is not possible, so the case as a whole is "
+"impossible."
+msgstr ""
+"首先，请注意我们如何直接在单个参数 lambda 中使用模式匹配。这有时被称为 "
+"*lambda case* 风格，以 Haskell 编程语言的扩展命名。如果我们在模式匹配中使用 "
+"`SameCT` 构造函数，Idris 将被迫尝试将 `Float` 与 `I64` 统一起来。这是不可能"
+"的，所以整个案例是不可能的。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:104
+msgid ""
+"Yet, this was pretty cumbersome to implement. In order to convince Idris we "
+"did not miss a case, there is no way around treating every possible pairing "
+"of constructors explicitly. However, we get *much* stronger guarantees out "
+"of this: We can no longer create false positives *or* false negatives, and "
+"therefore, `decSameColType` is provably correct."
+msgstr ""
+"然而，这实现起来相当麻烦。为了让 Idris 相信我们没有遗漏任何一个案例，没有办法"
+"明确地处理每个可能的构造函数配对。然而，我们 *必须* 得到更强的保证：我们不能"
+"再创建误报 *或* 误报，因此 `decSameColType` 可证明是正确的。"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:106
+msgid ""
+"Doing the same thing for schemata requires some utility functions, the types "
+"of which we can figure out by placing some holes:"
+msgstr ""
+"对模式做同样的事情需要一些实用函数，我们可以通过放置一些孔来找出它们的类型："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:107
+#, no-wrap
+msgid ""
+"decSameSchema' :  (s1, s2 : Schema) -> Dec (SameSchema s1 s2)\n"
+"decSameSchema' []        []        = Yes Same\n"
+"decSameSchema' []        (y :: ys) = No ?decss1\n"
+"decSameSchema' (x :: xs) []        = No ?decss2\n"
+"decSameSchema' (x :: xs) (y :: ys) = case decSameColType x y of\n"
+"  Yes SameCT => case decSameSchema' xs ys of\n"
+"    Yes Same => Yes Same\n"
+"    No  contra => No $ \\prf => ?decss3\n"
+"  No  contra => No $ \\prf => ?decss4\n"
+msgstr ""
+"decSameSchema' :  (s1, s2 : Schema) -> Dec (SameSchema s1 s2)\n"
+"decSameSchema' []        []        = Yes Same\n"
+"decSameSchema' []        (y :: ys) = No ?decss1\n"
+"decSameSchema' (x :: xs) []        = No ?decss2\n"
+"decSameSchema' (x :: xs) (y :: ys) = case decSameColType x y of\n"
+"  Yes SameCT => case decSameSchema' xs ys of\n"
+"    Yes Same => Yes Same\n"
+"    No  contra => No $ \\prf => ?decss3\n"
+"  No  contra => No $ \\prf => ?decss4\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:120
+#, no-wrap
+msgid "The first two cases are not too hard. The type of `decss1` is `SameSchema [] (y :: ys) -> Void`, which you can easily verify at the REPL. But that's just `uninhabited`, specialized to `SameSchema [] (y :: ys)`, and this we already implemented further above. The same goes for `decss2`.\n"
+msgstr "前两种情况并不难。 `decss1` 的类型是 `SameSchema [] (y :: ys) -> Void`，您可以在 REPL 轻松验证。但这只是 `uninhabited`，专门用于 `SameSchema [] (y :: ys)`，我们已经在上面进一步实现了这一点。 `decss2` 也是如此。\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:122
+msgid ""
+"The other two cases are harder, so I already filled in as much stuff as "
+"possible. We know that we want to return a `No`, if either the heads or "
+"tails are provably distinct. The `No` holds a function, so I already added a "
+"lambda, leaving a hole only for the return value. Here are the type and - "
+"more important - context of `decss3`:"
+msgstr ""
+"其他两种情况比较难，所以我已经尽可能多地填写了。我们知道我们想要返回一个 "
+"`No`，如果可以证明正面或反面是不同的。 `No` 包含一个函数，所以我已经添加了一"
+"个 lambda，只为返回值留了一个洞。以下是 `decss3` 的类型和更重要的上下文："
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/Eq/Void.md:123
+#, no-wrap
+msgid ""
+"Tutorial.Relations> :t decss3\n"
+"   y : ColType\n"
+"   xs : List ColType\n"
+"   ys : List ColType\n"
+"   x : ColType\n"
+"   contra : SameSchema xs ys -> Void\n"
+"   prf : SameSchema (y :: xs) (y :: ys)\n"
+"------------------------------\n"
+"decss3 : Void\n"
+msgstr ""
+"Tutorial.Relations> :t decss3\n"
+"   y : ColType\n"
+"   xs : List ColType\n"
+"   ys : List ColType\n"
+"   x : ColType\n"
+"   contra : SameSchema xs ys -> Void\n"
+"   prf : SameSchema (y :: xs) (y :: ys)\n"
+"------------------------------\n"
+"decss3 : Void\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:136
+msgid ""
+"The types of `contra` and `prf` are what we need here: If `xs` and `ys` are "
+"distinct, then `y :: xs` and `y :: ys` must be distinct as well. This is the "
+"contraposition of the following statement: If `x :: xs` is the same as `y :: "
+"ys`, then `xs` and `ys` are the same as well. We must therefore implement a "
+"lemma, which proves that the *cons* constructor is [*injective*](https://"
+"en.wikipedia.org/wiki/Injective_function):"
+msgstr ""
+"`contra` 和 `prf` 的类型是我们这里需要的：如果 `xs` 和 `ys` 是不同的，那么 "
+"`y :: xs` 和 `y :: ys` 也必须不同。这是以下语句的对置：如果 `x :: xs` 与 "
+"`y :: ys` 相同，则 `xs` 和 `ys` 也一样。因此，我们必须实现一个引理，证明 "
+"*cons* 构造函数是 [*injective*](https://en.wikipedia.org/wiki/"
+"Injective_function)："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:137
+#, no-wrap
+msgid ""
+"consInjective :  SameSchema (c1 :: cs1) (c2 :: cs2)\n"
+"              -> (SameColType c1 c2, SameSchema cs1 cs2)\n"
+"consInjective Same = (SameCT, Same)\n"
+msgstr ""
+"consInjective :  SameSchema (c1 :: cs1) (c2 :: cs2)\n"
+"              -> (SameColType c1 c2, SameSchema cs1 cs2)\n"
+"consInjective Same = (SameCT, Same)\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:144
+msgid ""
+"We can now pass `prf` to `consInjective` to extract a value of type "
+"`SameSchema xs ys`, which we then pass to `contra` in order to get the "
+"desired value of type `Void`. With these observations and utilities, we can "
+"now implement `decSameSchema`:"
+msgstr ""
+"我们现在可以将 `prf` 传递给 `consInjective` 以提取 `SameSchema xs ys` 类型的"
+"值，然后我们将其传递给 `contra` 以便获取类型 `Void` 的所需值。有了这些观察和"
+"实用程序，我们现在可以实现 `decSameSchema`："
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/Eq/Void.md:145
+#, no-wrap
+msgid ""
+"decSameSchema :  (s1, s2 : Schema) -> Dec (SameSchema s1 s2)\n"
+"decSameSchema []        []        = Yes Same\n"
+"decSameSchema []        (y :: ys) = No absurd\n"
+"decSameSchema (x :: xs) []        = No absurd\n"
+"decSameSchema (x :: xs) (y :: ys) = case decSameColType x y of\n"
+"  Yes SameCT => case decSameSchema xs ys of\n"
+"    Yes Same   => Yes Same\n"
+"    No  contra => No $ contra . snd . consInjective\n"
+"  No  contra => No $ contra . fst . consInjective\n"
+msgstr ""
+"decSameSchema :  (s1, s2 : Schema) -> Dec (SameSchema s1 s2)\n"
+"decSameSchema []        []        = Yes Same\n"
+"decSameSchema []        (y :: ys) = No absurd\n"
+"decSameSchema (x :: xs) []        = No absurd\n"
+"decSameSchema (x :: xs) (y :: ys) = case decSameColType x y of\n"
+"  Yes SameCT => case decSameSchema xs ys of\n"
+"    Yes Same   => Yes Same\n"
+"    No  contra => No $ contra . snd . consInjective\n"
+"  No  contra => No $ contra . fst . consInjective\n"
+
+#. type: Plain text
+#: ../src/Tutorial/Eq/Void.md:158
+msgid ""
+"There is an interface called `DecEq` exported by module `Decidable.Equality` "
+"for types for which we can implement a decision procedure for propositional "
+"equality. We can implement this to figure out if two values are equal or not."
+msgstr ""
+"有一个名为 `DecEq` 的接口由模块 `Decidable.Equality` 导出，用于我们可以为命题"
+"相等性实现决策过程的类型。我们可以实现它来确定两个值是否相等。"

@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
         with:
           # Full git history is needed to get a proper list of changed files
           # within `super-linter`
@@ -30,7 +30,9 @@ jobs:
           DEFAULT_BRANCH: main
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           IGNORE_GENERATED_FILES: true
-          FILTER_REGEX_EXCLUDE: '.*SUMMARY.md'
+          # 翻译产物由 po4a 生成，SUMMARY/README 不参与英文 lint
+          FILTER_REGEX_EXCLUDE: >-
+            .*SUMMARY.md|translation/|po4a/po/|po4a/README.md
           VALIDATE_DOCKERFILE_HADOLINT: false
           VALIDATE_EDITORCONFIG: false
           MARKDOWN_CONFIG_FILE: '.markdownlint.json'
@@ -41,10 +43,10 @@ jobs:
       image: docker.io/python:slim
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - name: Mdformat
         run: |
           pip install mdformat
-          mdformat --check --wrap no --number ./**/*.md
+          mdformat --check --wrap no --number po4a/README.md

@@ -1,0 +1,45 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Stefan Hoeck, Idris Community
+# This file is distributed under the same license as the Idris 2 Community Tutorial package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Idris 2 Community Tutorial 1.0\n"
+"POT-Creation-Date: 2026-06-14 03:36+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title #
+#: ../src/Preface.md:1
+#, no-wrap
+msgid "The Idris 2 Programming Language"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Preface.md:4
+msgid ""
+"_by Stefan Höck, Nathan McCarty, [and others](https://github.com/idris-"
+"community/idris2-tutorial/graphs/contributors)_"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Preface.md:6
+msgid ""
+"Welcome to the community Idris 2 tutorial! This book aims to be a "
+"comprehensive resource for learning the Idris 2 programming language."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Preface.md:7
+msgid ""
+"This book is rendered from a collection of [Idris source files](https://"
+"github.com/idris-community/idris2-tutorial) structured as a normal Idris "
+"project, which you can download and play around with."
+msgstr ""

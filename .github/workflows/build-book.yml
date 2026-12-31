@@ -1,42 +1,115 @@
-name: Publish Book
+---
+name: 构建并发布中文书
 
 on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
+  workflow_run:
+    workflows:
+      - 基于 po4a 更新翻译
+    types:
+      - completed
+  workflow_dispatch: {}
+
+concurrency:
+  group: pages-main
+  cancel-in-progress: false
 
 jobs:
-  build:
-    name: Build Book
+  check:
+    name: Check Translation
     runs-on: ubuntu-latest
-    container:
-      image: ghcr.io/${{ github.repository }}:latest
-      options: --user root
-    env:
-      PACK_DIR: /root/.pack
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Build
+        with:
+          ref: ${{github.event_name == 'workflow_run' && 'main' || github.ref}}
+      - name: Install po4a
         run: |
+          sudo apt-get update
+          sudo apt-get install -y po4a gettext
+      - name: Regenerate translation
+        run: cd po4a && make update
+      - name: Validate PO files and generated Markdown
+        run: cd po4a && make check
+      - name: Upload generated translation
+        uses: actions/upload-artifact@v4
+        with:
+          name: translation
+          path: translation
+          retention-days: 1
+
+  build:
+    name: Build Translation Book
+    needs: check
+    runs-on: ubuntu-latest
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{github.event_name == 'workflow_run' && 'main' || github.ref}}
+      - name: Download generated translation
+        uses: actions/download-artifact@v4
+        with:
+          name: translation
+          path: translation
+      - name: Cache build dependencies
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.local/bin
+            ~/.local/state/pack
+            ~/.cache/pack
+            ~/.config/pack
+            ~/.raku
+            ~/.zef
+          key: book-build-${{ runner.os }}-v1
+      - name: Install build dependencies
+        run: ./ci/setup-build-env.sh
+      - name: Build Idris project
+        run: |
+          export PATH="$HOME/.local/bin:$HOME/.raku/bin:$PATH"
+          cd translation
           pack build
+      - name: Build mdbook
+        run: |
+          export PATH="$HOME/.local/bin:$HOME/.raku/bin:$PATH"
+          cd translation
+          chmod +x scripts/build-book
           ./scripts/build-book
-      - name: Upload artifact
+      - name: Upload Pages artifact
+        if: >-
+          github.ref == 'refs/heads/main' &&
+          github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
-          path: book/
+          path: translation/book/
+
   deploy:
     name: Deploy Pages
     needs: build
+    if: |
+      github.ref == 'refs/heads/main' &&
+      github.event_name != 'pull_request' &&
+      (github.event_name != 'workflow_run' ||
+       github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
     permissions:
       pages: write
       id-token: write
-    # Deploy to the github-pages environment
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    # Specify runner + deployment step
-    runs-on: ubuntu-latest
     steps:
       - name: Deploy to GitHub Pages
         id: deployment

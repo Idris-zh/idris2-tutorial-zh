@@ -1,0 +1,2560 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Stefan Hoeck, Idris Community
+# This file is distributed under the same license as the Idris 2 Community Tutorial package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Idris 2 Community Tutorial 1.0\n"
+"POT-Creation-Date: 2026-06-14 03:36+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title #
+#: ../src/Appendices/Install.md:63 ../src/Appendices/Neovim.md:171
+#: ../src/Appendices/Projects.md:593 ../src/Appendices/QTT.md:304
+#: ../src/Tutorial/DPair/Conclusion.md:1
+#: ../src/Tutorial/DataTypes/Conclusion.md:1
+#: ../src/Tutorial/Dependent/Conclusion.md:1 ../src/Tutorial/Eq/Conclusion.md:1
+#: ../src/Tutorial/Folds/Conclusion.md:1
+#: ../src/Tutorial/Functions1/Conclusion.md:1
+#: ../src/Tutorial/Functions2/Conclusion.md:1
+#: ../src/Tutorial/Functor/Conclusion.md:1 ../src/Tutorial/IO/Conclusion.md:1
+#: ../src/Tutorial/Interfaces/Conclusion.md:1
+#: ../src/Tutorial/Intro/Conclusion.md:1
+#: ../src/Tutorial/Predicates/Conclusion.md:1
+#: ../src/Tutorial/Traverse/Conclusion.md:1
+#, no-wrap
+msgid "Conclusion"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Appendices/Neovim.md:176 ../src/Appendices/Projects.md:598
+#: ../src/Tutorial/DPair.md:25 ../src/Tutorial/DPair/CSV.md:340
+#: ../src/Tutorial/DPair/DNA.md:241 ../src/Tutorial/DPair/DPair.md:220
+#: ../src/Tutorial/DataTypes.md:12
+#: ../src/Tutorial/DataTypes/Enumerations.md:181
+#: ../src/Tutorial/DataTypes/Exercises1.md:58
+#: ../src/Tutorial/DataTypes/Exercises2.md:55
+#: ../src/Tutorial/DataTypes/Exercises4.md:165
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:269
+#: ../src/Tutorial/DataTypes/Records.md:229
+#: ../src/Tutorial/DataTypes/SumTypes.md:106 ../src/Tutorial/Dependent.md:24
+#: ../src/Tutorial/Dependent/Comptime.md:113
+#: ../src/Tutorial/Dependent/Fin.md:73
+#: ../src/Tutorial/Dependent/LengthIndexedLists.md:280 ../src/Tutorial/Eq.md:17
+#: ../src/Tutorial/Eq/Eq.md:209 ../src/Tutorial/Eq/ProgramsAsProofs.md:176
+#: ../src/Tutorial/Eq/Rewrite.md:112 ../src/Tutorial/Eq/Void.md:160
+#: ../src/Tutorial/Folds.md:21 ../src/Tutorial/Folds/Foldable.md:182
+#: ../src/Tutorial/Folds/Recursion.md:225 ../src/Tutorial/Folds/Totality.md:131
+#: ../src/Tutorial/Functions1.md:12 ../src/Tutorial/Functions1/Currying.md:40
+#: ../src/Tutorial/Functions1/Exercises.md:77
+#: ../src/Tutorial/Functions1/FunctionComposition.md:57
+#: ../src/Tutorial/Functions1/FunctionsWithMultipleArguments.md:35
+#: ../src/Tutorial/Functions1/HigherOrder.md:70
+#: ../src/Tutorial/Functions1/Lambdas.md:44
+#: ../src/Tutorial/Functions1/Operators.md:121 ../src/Tutorial/Functions2.md:14
+#: ../src/Tutorial/Functions2/Holes.md:194
+#: ../src/Tutorial/Functions2/LetBindings.md:204
+#: ../src/Tutorial/Functions2/TheTruth.md:209 ../src/Tutorial/Functor.md:18
+#: ../src/Tutorial/Functor/Applicative.md:424
+#: ../src/Tutorial/Functor/Functor.md:261 ../src/Tutorial/Functor/Monad.md:118
+#: ../src/Tutorial/IO.md:12 ../src/Tutorial/IO/DoUnsugared.md:237
+#: ../src/Tutorial/IO/Files.md:62 ../src/Tutorial/IO/Impl.md:49
+#: ../src/Tutorial/IO/PureSideEffects.md:181 ../src/Tutorial/Interfaces.md:44
+#: ../src/Tutorial/Interfaces/Basics.md:107
+#: ../src/Tutorial/Interfaces/More.md:95
+#: ../src/Tutorial/Interfaces/Prelude.md:180 ../src/Tutorial/Intro.md:16
+#: ../src/Tutorial/Intro/AboutTheLanguage.md:50
+#: ../src/Tutorial/Intro/FirstIdrisProgram.md:45
+#: ../src/Tutorial/Intro/ShapeOfADef.md:103 ../src/Tutorial/Predicates.md:22
+#: ../src/Tutorial/Predicates/Contracts.md:267
+#: ../src/Tutorial/Predicates/ErrorHandling.md:277
+#: ../src/Tutorial/Predicates/Preconditions.md:164
+#: ../src/Tutorial/Predicates/Truth.md:276 ../src/Tutorial/Prim.md:15
+#: ../src/Tutorial/Prim/Integers.md:181 ../src/Tutorial/Prim/Prim.md:174
+#: ../src/Tutorial/Prim/Refined.md:143 ../src/Tutorial/Prim/Strings.md:130
+#: ../src/Tutorial/Traverse.md:22 ../src/Tutorial/Traverse/CSV.md:149
+#: ../src/Tutorial/Traverse/Composition.md:147
+#: ../src/Tutorial/Traverse/State.md:192
+#, no-wrap
+msgid ""
+"<!-- vi: filetype=idris2:syntax=markdown\n"
+"-->\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Appendices/QTT.md:219 ../src/Tutorial/DataTypes/Enumerations.md:36
+#, no-wrap
+msgid "Pattern Matching"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes.md:1
+#, no-wrap
+msgid "Algebraic Data Types"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes.md:4
+msgid ""
+"In the previous chapter, we learned how to write our own functions and "
+"combine them to create more complex functionality. Of equal importance is "
+"the ability to define our own data types and use them as arguments and "
+"results in functions."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes.md:6
+msgid ""
+"This is a lengthy chapter, densely packed with information. While much of "
+"this content may be familiar if you have prior experience with functional "
+"programming, if you are new to functional programming it is advisable to "
+"follow along slowly, taking time to play around with the examples, maybe "
+"even coming up with some examples of your own. Make sure to complete as many "
+"of the exercises as you need to in order to develop a working understanding "
+"of the concepts, if these concepts are new to you, this will likely mean all "
+"of them."
+msgstr ""
+
+#. type: Fenced code block (idris hide)
+#: ../src/Tutorial/DataTypes.md:7
+#, no-wrap
+msgid "module Tutorial.DataTypes\n"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes/AltSyntax.md:1
+#, no-wrap
+msgid "Alternative Syntax for Data Definitions"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/AltSyntax.md:3
+#, no-wrap
+msgid "module Tutorial.DataTypes.AltSyntax\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/AltSyntax.md:8
+msgid ""
+"While the examples in the section about parameterized data types are short "
+"and concise, there is a slightly more verbose but much more general form for "
+"writing such definitions, which makes it much more explicit what's going on. "
+"This form is generally considered to be preferable for all but the most "
+"basic of data definitions."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/AltSyntax.md:10
+msgid ""
+"Here are the definitions of `Option`, `Validated`, and `Seq` again, using "
+"this more general form:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/AltSyntax.md:11
+#, no-wrap
+msgid ""
+"-- GADT is an acronym for \"generalized algebraic data type\"\n"
+"namespace GADT\n"
+"  data Option : Type -> Type where\n"
+"    Some : a -> Option a\n"
+"    None : Option a\n"
+"\n"
+"  data Validated : Type -> Type -> Type where\n"
+"    Invalid : e -> Validated e a\n"
+"    Valid   : a -> Validated e a\n"
+"\n"
+"  data Seq : Type -> Type where\n"
+"    Nil  : Seq a\n"
+"    (::) : a -> Seq a -> Seq a\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/AltSyntax.md:27
+#, no-wrap
+msgid "Here, `Option` is clearly declared as a type constructor (a function of type `Type -> Type`), while `Some` is a generic function of type `a -> Option a` (where `a` is a *type parameter*) and `None` is a nullary generic function of type `Option a` (`a` again being a type parameter). Likewise for `Validated` and `Seq`.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Conclusion.md:4
+msgid "In this chapter we learned that:"
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Conclusion.md:6
+msgid ""
+"Enumerations are data types consisting of a finite number of possible "
+"*values*."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Conclusion.md:8
+msgid ""
+"Sum types are data types with more than one data constructor, where each "
+"constructor describes a *choice* that can be made."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Conclusion.md:10
+msgid ""
+"Product types are data types with a single constructor used to group several "
+"values of possibly different types."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Conclusion.md:12
+msgid ""
+"We use pattern matching to deconstruct immutable values in Idris. The "
+"possible patterns correspond to a data type's data constructors."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Conclusion.md:14
+msgid ""
+"We can *bind* variables to values in a pattern or use an underscore as a "
+"placeholder for a value that's not needed on the right hand side of an "
+"implementation."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Conclusion.md:16
+msgid ""
+"We can pattern match on an intermediary result by introducing a *case block*."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Conclusion.md:18
+msgid ""
+"The preferred way to define new product types is to define them as "
+"*records*, since these come with additional syntactic conveniences for "
+"setting and modifying individual *record fields*."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Conclusion.md:20
+msgid ""
+"Generic types and functions allow us generalize certain concepts and make "
+"them available for many types by using *type parameters* instead of concrete "
+"types in function and type signatures."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Conclusion.md:22
+msgid ""
+"Common concepts like *nullary values* (`Maybe`), computations that might "
+"fail with some error condition (`Either`), and handling collections of "
+"values of the same type at once (`List`) are example use cases of generic "
+"types and functions already provided by the *Prelude*."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Conclusion.md:23
+#: ../src/Tutorial/Dependent/Conclusion.md:17
+#: ../src/Tutorial/Functions1/Conclusion.md:30
+#: ../src/Tutorial/Functions2/Conclusion.md:19
+#: ../src/Tutorial/IO/Conclusion.md:15
+#: ../src/Tutorial/Interfaces/Conclusion.md:12
+#, no-wrap
+msgid "What's next"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Conclusion.md:25
+msgid ""
+"In the next chapter, we will introduce *interfaces*, another approach to "
+"*function overloading*."
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes/Enumerations.md:1
+#, no-wrap
+msgid "Enumerations"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:3
+#, no-wrap
+msgid "module Tutorial.DataTypes.Enumerations\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:8
+msgid ""
+"Enumerations, the most basic form of a more general concept known as sum "
+"types or a [tagged unions](https://en.wikipedia.org/wiki/Tagged_union) are "
+"one the two basic forms of algebraic data types. Enumerations are data types "
+"that can store one of several specified options as their values."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:10
+msgid ""
+"Lets define a basic enumeration over the days of the week as a first "
+"example. This very basic form of enumeration may be familiar to you from "
+"other languages:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:11
+#, no-wrap
+msgid ""
+"public export\n"
+"data Weekday = Monday\n"
+"             | Tuesday\n"
+"             | Wednesday\n"
+"             | Thursday\n"
+"             | Friday\n"
+"             | Saturday\n"
+"             | Sunday\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:23
+msgid ""
+"The declaration above defines a new *type* (`Weekday`) and several new "
+"*values* (`Monday` through `Sunday`) of the given type (`Weekday`). Go ahead "
+"and try this type out this at the REPL:"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:26
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> Notice that the value `Monday` has type `Weekday`, while `Weekday` itself has type `Type`.\n"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/Enumerations.md:27
+#, no-wrap
+msgid ""
+"Tutorial.DataTypes.Enumerations> :t Monday\n"
+"Tutorial.DataTypes.Enumerations.Monday : Weekday\n"
+"Tutorial.DataTypes.Enumerations> :t Weekday\n"
+"Tutorial.DataTypes.Enumerations.Weekday : Type\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:35
+msgid ""
+"It is important to note that a value of type `Weekday` can only ever be one "
+"of the values listed above, it is a *type error* to use any other value "
+"where a `Weekday` is expected."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:39
+msgid ""
+"In order to make effective use of our new data type as a function argument, "
+"we need to introduce one of the fundamental building blocks of functions in "
+"functional programming languages: Pattern matching."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:41
+msgid "Let's implement a function which calculates the successor of a weekday:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:42
+#, no-wrap
+msgid ""
+"total\n"
+"next : Weekday -> Weekday\n"
+"next Monday    = Tuesday\n"
+"next Tuesday   = Wednesday\n"
+"next Wednesday = Thursday\n"
+"next Thursday  = Friday\n"
+"next Friday    = Saturday\n"
+"next Saturday  = Sunday\n"
+"next Sunday    = Monday\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:55
+msgid ""
+"In order to inspect an argument of type `Weekday`, we need to *pattern "
+"match* on the different possible values and return a result for each of them."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:57
+msgid ""
+"This is a very powerful concept, as it allows us to match on and extract "
+"values from deeply nested data structures. The compiler works through the "
+"different cases in a pattern match from top to bottom, with each potential "
+"match being compared against the current function argument. Once a matching "
+"pattern is found, the computation on the right hand side of the matching "
+"pattern is evaluated, with any further patterns then being ignored."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:59
+msgid ""
+"For instance, if we invoke `next` with `Thursday` given as the argument, the "
+"first three patterns (`Monday`, `Tuesday`, and `Wednesday`) will be checked "
+"against the argument, but they do not match. However, the fourth pattern, "
+"`Thursday`, is a match, and as a result `Friday` is returned. The later "
+"patterns are then ignored, even if they would also match the input (this "
+"becomes relevant with catch-all patterns, which we will talk about in a "
+"moment)."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:61
+msgid ""
+"Our `next` function is provably total. Since Idris knows about the possible "
+"values of type `Weekday`, it can therefore figure out that our pattern match "
+"covers all the possible cases. We can therefore annotate the function with "
+"the `total` keyword, and Idris will fail to compile with a type error if it "
+"can't verify the function's totality."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:64
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> The totality and type checkers provide a very strong set of guarantees here. Given enough resources, a provably total function will *always* return a result of the specified type in a finite amount of time (*resources* here meaning computational resources like memory, time, or, in case of recursive functions, stack space).\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:66
+msgid ""
+"Try removing one of the clauses in `next` to get a feel for what error "
+"messages from the coverage checker look like."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Enumerations.md:67
+#, no-wrap
+msgid "Catch-all Patterns"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:70
+msgid ""
+"Sometimes, it is convenient to only match on a subset of the possible values "
+"of a type, and collect the remaining possibilities in a catch-all clause:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:71
+#, no-wrap
+msgid ""
+"export\n"
+"total\n"
+"isWeekend : Weekday -> Bool\n"
+"isWeekend Saturday = True\n"
+"isWeekend Sunday   = True\n"
+"isWeekend _        = False\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:81
+msgid ""
+"The final line with the catch-all pattern (here we use `_` since we want to "
+"ignore the exact value of the argument in this option, but we could also put "
+"a variable name here) is only invoked if the argument is not equal to either "
+"`Saturday` or `Sunday`. Remember: Patterns in a pattern match are matched "
+"against the input from top to bottom, and the first match decides which path "
+"on the right hand side will be taken."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:83
+msgid ""
+"We can use catch-all patterns to implement a function that tests values of "
+"`Weekday` for equality (we will use the `==` operator for this here, we will "
+"explore that in the section on interfaces). To do this, we define pattern "
+"matches for each case where the two arguments are the same `Weekday`, "
+"returning `True` in those branches, then specifying a catch-all branch at "
+"the end that returns `False`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:84
+#, no-wrap
+msgid ""
+"total\n"
+"eqWeekday : Weekday -> Weekday -> Bool\n"
+"eqWeekday Monday Monday        = True\n"
+"eqWeekday Tuesday Tuesday      = True\n"
+"eqWeekday Wednesday Wednesday  = True\n"
+"eqWeekday Thursday Thursday    = True\n"
+"eqWeekday Friday Friday        = True\n"
+"eqWeekday Saturday Saturday    = True\n"
+"eqWeekday Sunday Sunday        = True\n"
+"eqWeekday _ _                  = False\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Enumerations.md:97
+#, no-wrap
+msgid "Enumeration Types in the Prelude"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:100
+msgid ""
+"Data types like `Weekday` that consist of a finite set of values are "
+"sometimes called *enumerations*. The Idris *Prelude* defines some common "
+"enumerations for us, such as `Bool` and `Ordering`. As with `Weekday`, we "
+"can use pattern matching to implement functions over these types:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:101
+#, no-wrap
+msgid ""
+"-- this is how `not` is implemented in the *Prelude*\n"
+"total\n"
+"negate : Bool -> Bool\n"
+"negate False = True\n"
+"negate True  = False\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:110
+msgid ""
+"The `Ordering` data type describes an ordering relation (defining a notion "
+"of \"less than\", \"equal to\", and \"greater than\") between two values. "
+"For instance:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:111
+#, no-wrap
+msgid ""
+"total\n"
+"compareBool : Bool -> Bool -> Ordering\n"
+"compareBool False False = EQ\n"
+"compareBool False True  = LT\n"
+"compareBool True True   = EQ\n"
+"compareBool True False  = GT\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:121
+msgid ""
+"Here, `LT` means that the first argument is *less than* the second, `EQ` "
+"means that the two arguments are *equal* and `GT` means, that the first "
+"argument is *greater than* the second."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Enumerations.md:122
+#, no-wrap
+msgid "Case Expressions"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:125
+msgid ""
+"Sometimes, instead of pattern matching directly on the arguments to a "
+"function, we instead want to perform some computation with them first, and "
+"then pattern match on the result of that computation. *Case expressions* "
+"provide the ability to perform pattern in such a situation:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:126
+#, no-wrap
+msgid ""
+"-- returns the larger of the two arguments\n"
+"total\n"
+"maxBits8 : Bits8 -> Bits8 -> Bits8\n"
+"maxBits8 x y =\n"
+"  case compare x y of\n"
+"    LT => y\n"
+"    _  => x\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:137
+#, no-wrap
+msgid "The first line of the case expression (`case compare x y of`) will invoke the function `compare` with arguments `x` and `y`. On the following (indented) lines, we pattern match on the result of this computation, much as we would in the top level of our function declaration, only using `=>` to separate the pattern from the resulting expression to be evaluated instead of `=`. The value we get from calling `compare` is of type `Ordering`, so we expect one of the three constructors `LT`, `EQ`, or `GT` as the result. On the first line, we handle the `LT` case explicitly, while the other two cases are handled with an underscore as a catch-all pattern.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:139
+msgid ""
+"It is important to note that the indentation matters here, the case block as "
+"a whole must be indented (if it starts on a new line), and the each case "
+"must be indented by the same amount of whitespace as all of the other cases."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:141
+msgid ""
+"The `compare` function is overloaded for many data types, which we will "
+"explore in depth in the section on interfaces."
+msgstr ""
+
+#. type: Title ###
+#: ../src/Tutorial/DataTypes/Enumerations.md:142
+#, no-wrap
+msgid "If Then Else"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:145
+msgid ""
+"When working with `Bool`, there is an alternative to pattern matching common "
+"to most programming languages:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:146
+#, no-wrap
+msgid ""
+"total\n"
+"maxBits8' : Bits8 -> Bits8 -> Bits8\n"
+"maxBits8' x y = if compare x y == LT then y else x\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:153
+msgid ""
+"Note that the `if then else` expression *always* returns a value and, unlike "
+"in typical imperative languages where a bare `if` may be desirable for "
+"executing side effects, the `else` branch cannot be dropped."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Enumerations.md:154
+#, no-wrap
+msgid "Naming Conventions: Identifiers"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:157
+msgid ""
+"While we are free to use lower-case and upper-case identifiers for function "
+"names, type and data constructors must be given upper-case identifiers in "
+"order not to confuse Idris (operators are also fine). For instance, the "
+"following data definition is not valid, and Idris will complain that it "
+"expected upper-case identifiers:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/Enumerations.md:158
+#, no-wrap
+msgid "data foo = bar | baz\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:163
+msgid ""
+"The same goes for similar data definitions like records and sum types (both "
+"will be explained below):"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/Enumerations.md:164
+#, no-wrap
+msgid ""
+"-- not valid Idris\n"
+"record Foo where\n"
+"  constructor mkfoo\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Enumerations.md:171
+msgid ""
+"On the other hand, we typically use lower-case identifiers for function "
+"names, unless we plan to use them mostly at the type level (which will be "
+"covered in a future section). However, this is not enforced by Idris, so if "
+"you are working in a domain where upper-case identifiers are preferable, "
+"feel free to use those:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Enumerations.md:172
+#, no-wrap
+msgid ""
+"foo : Bits32 -> Bits32\n"
+"foo = (* 2)\n"
+"\n"
+"Bar : Bits32 -> Bits32\n"
+"Bar = foo\n"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes/Exercises1.md:1
+#, no-wrap
+msgid "Enumeration Exercises"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises1.md:3
+#, no-wrap
+msgid "module Tutorial.DataTypes.Exercises1\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises1.md:8
+#: ../src/Tutorial/DataTypes/Exercises2.md:10
+#: ../src/Tutorial/DataTypes/Exercises3.md:4
+#: ../src/Tutorial/DataTypes/Exercises4.md:15
+msgid ""
+"The solutions to these exercises can be found in [`src/Solutions/"
+"DataTypes.idr`](../../Solutions/DataTypes.md)."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Exercises1.md:9
+#: ../src/Tutorial/DataTypes/Exercises2.md:11
+#: ../src/Tutorial/DataTypes/Exercises3.md:5
+#: ../src/Tutorial/DataTypes/Exercises4.md:20
+#: ../src/Tutorial/Functions1/Exercises.md:9
+#, no-wrap
+msgid "Exercise 1"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises1.md:12
+msgid ""
+"Use pattern matching to implement your own versions of boolean operators "
+"`(&&)` and `(||)`, calling them `and` and `or` respectively."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises1.md:15
+#, no-wrap
+msgid ""
+"> [!TIP]\n"
+"> One way to go about this is to enumerate all four possible combinations of two boolean values and give the result for each. However, there is a shorter, more clever way, requiring only two pattern matches for each of the two functions.\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Exercises1.md:16
+#: ../src/Tutorial/DataTypes/Exercises2.md:20
+#: ../src/Tutorial/DataTypes/Exercises3.md:9
+#: ../src/Tutorial/DataTypes/Exercises4.md:57
+#: ../src/Tutorial/Functions1/Exercises.md:13
+#, no-wrap
+msgid "Exercise 2"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises1.md:19
+msgid ""
+"Define your own data type representing different units of time (seconds, "
+"minutes, hours, days, weeks), and implement the following functions for "
+"converting between time spans with different units."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises1.md:22
+#, no-wrap
+msgid ""
+"> [!TIP]\n"
+"> Use integer division (`div`) when going from seconds to some larger unit like hours).\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises1.md:23
+#, no-wrap
+msgid ""
+"data UnitOfTime = Second -- add additional values\n"
+"\n"
+"-- calculate the number of seconds from a\n"
+"-- number of steps in the given unit of time\n"
+"total\n"
+"toSeconds : UnitOfTime -> Integer -> Integer\n"
+"\n"
+"-- Given a number of seconds, calculate the\n"
+"-- number of steps in the given unit of time\n"
+"total\n"
+"fromSeconds : UnitOfTime -> Integer -> Integer\n"
+"\n"
+"-- convert the number of steps in a given unit of time\n"
+"-- to the number of steps in another unit of time.\n"
+"-- use `fromSeconds` and `toSeconds` in your implementation\n"
+"total\n"
+"convert : UnitOfTime -> Integer -> UnitOfTime -> Integer\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Exercises1.md:43
+#: ../src/Tutorial/DataTypes/Exercises2.md:29
+#: ../src/Tutorial/DataTypes/Exercises3.md:13
+#: ../src/Tutorial/DataTypes/Exercises4.md:89
+#: ../src/Tutorial/Functions1/Exercises.md:17
+#, no-wrap
+msgid "Exercise 3"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises1.md:46
+msgid ""
+"Define a data type for representing a subset of the chemical elements: "
+"Hydrogen (H), Carbon (C), Nitrogen (N), Oxygen (O), and Fluorine (F)."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises1.md:48
+msgid ""
+"Declare and implement function `atomicMass`, which for each element returns "
+"its atomic mass in dalton:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/Exercises1.md:49
+#, no-wrap
+msgid ""
+"Hydrogen : 1.008\n"
+"Carbon : 12.011\n"
+"Nitrogen : 14.007\n"
+"Oxygen : 15.999\n"
+"Fluorine : 18.9984\n"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes/Exercises2.md:1
+#, no-wrap
+msgid "Sum Type Exercises"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises2.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.DataTypes.Exercises2\n"
+"\n"
+"import Tutorial.DataTypes.SumTypes\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises2.md:14
+msgid ""
+"Implement an equality test for `Title` (you can use the equality operator "
+"`(==)` for comparing two `String`s):"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises2.md:15
+#, no-wrap
+msgid ""
+"total\n"
+"eqTitle : Title -> Title -> Bool\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises2.md:23
+msgid ""
+"Implement a simple test for `Title` to check whether or not a custom title "
+"is being used:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises2.md:24
+#, no-wrap
+msgid ""
+"total\n"
+"isOther : Title -> Bool\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises2.md:32
+msgid ""
+"Given our simple `Credentials` type, there are three ways for authentication "
+"to fail:"
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Exercises2.md:36
+msgid "An unknown username was used."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Exercises2.md:36
+msgid "The password given does not match the one associated with the username."
+msgstr ""
+
+#. type: Bullet: '- '
+#: ../src/Tutorial/DataTypes/Exercises2.md:36
+msgid "An invalid key was used."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises2.md:38
+msgid ""
+"Encapsulate these three possibilities in a sum type called `LoginError`. "
+"Make sure not to disclose any confidential information, an invalid username "
+"should be stored in the corresponding error value, but an invalid password "
+"or key should not."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Exercises2.md:39
+#: ../src/Tutorial/DataTypes/Exercises3.md:17
+#: ../src/Tutorial/DataTypes/Exercises4.md:136
+#: ../src/Tutorial/Functions1/Exercises.md:21
+#, no-wrap
+msgid "Exercise 4"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises2.md:42
+msgid ""
+"Implement the following function , which can be used to display an error "
+"message to the user after they unsuccessfully tried to login into our web "
+"application:"
+msgstr ""
+
+#. type: Fenced code block (idris hide)
+#: ../src/Tutorial/DataTypes/Exercises2.md:43
+#, no-wrap
+msgid ""
+"-- Hidden forward declaration to make this module compile so we can have syntax\n"
+"-- highlighting\n"
+"data LoginError : Type\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises2.md:49
+#, no-wrap
+msgid ""
+"total\n"
+"showError : LoginError -> String\n"
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes/Exercises3.md:1
+#, no-wrap
+msgid "Record Exercises"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises3.md:8
+msgid ""
+"Define a record type for time spans by pairing a `UnitOfTime` with an "
+"integer representing the duration of the time span in the given unit of "
+"time. Also define a function for converting a time span to an `Integer` "
+"representing the duration in seconds."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises3.md:12
+msgid ""
+"Implement an equality check for time spans. Two time spans should be "
+"considered equal, if and only if they correspond to the same number of "
+"seconds."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises3.md:16
+msgid ""
+"Implement a function for pretty printing time spans. The resulting string "
+"should display the time span in its given unit, plus show the number of "
+"seconds in parentheses, if the unit is not already seconds."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises3.md:19
+msgid ""
+"Implement a function for adding two time spans. If the two time spans use "
+"different units of time, use the smaller unit of time to ensure a lossless "
+"conversion."
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes/Exercises4.md:1
+#, no-wrap
+msgid "Generic Data Type Exercises"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises4.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.DataTypes.Exercises4\n"
+"\n"
+"import Tutorial.DataTypes.SumTypes\n"
+msgstr ""
+
+#. type: Fenced code block (idris hide)
+#: ../src/Tutorial/DataTypes/Exercises4.md:9
+#, no-wrap
+msgid ""
+"-- Define this so we can syntax highlight the examples using it, but don't show it\n"
+"data Element = C | H | O\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:17
+msgid ""
+"If this is your first time programming in a pure functional language, these "
+"exercises are *very* important. Do not skip any of them! Take your time and "
+"work through them all. In most cases, the types should be enough to explain "
+"what's going on, even though they might appear cryptic in the beginning. "
+"Otherwise, have a look at the comments (if any) of each exercise."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:19
+msgid ""
+"Remember, that lower-case identifiers in a function signature are treated as "
+"type parameters."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:23
+msgid "Implement the following generic functions for `Maybe`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises4.md:24
+#, no-wrap
+msgid ""
+"-- make sure to map a `Just` to a `Just`.\n"
+"total\n"
+"mapMaybe : (a -> b) -> Maybe a -> Maybe b\n"
+"\n"
+"-- Example: `appMaybe (Just (+2)) (Just 20) = Just 22`\n"
+"total\n"
+"appMaybe : Maybe (a -> b) -> Maybe a -> Maybe b\n"
+"\n"
+"-- Example: `bindMaybe (Just 12) Just = Just 12`\n"
+"total\n"
+"bindMaybe : Maybe a -> (a -> Maybe b) -> Maybe b\n"
+"\n"
+"-- keep the value in a `Just` only if the given predicate holds\n"
+"total\n"
+"filterMaybe : (a -> Bool) -> Maybe a -> Maybe a\n"
+"\n"
+"-- keep the first value that is not a `Nothing` (if any)\n"
+"total\n"
+"first : Maybe a -> Maybe a -> Maybe a\n"
+"\n"
+"-- keep the last value that is not a `Nothing` (if any)\n"
+"total\n"
+"last : Maybe a -> Maybe a -> Maybe a\n"
+"\n"
+"-- this is another general way to extract a value from a `Maybe`.\n"
+"-- Make sure the following holds:\n"
+"-- `foldMaybe (+) 5 Nothing = 5`\n"
+"-- `foldMaybe (+) 5 (Just 12) = 17`\n"
+"total\n"
+"foldMaybe : (acc -> el -> acc) -> acc -> Maybe el -> acc\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:60
+msgid "Implement the following generic functions for `Either`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises4.md:61
+#, no-wrap
+msgid ""
+"total\n"
+"mapEither : (a -> b) -> Either e a -> Either e b\n"
+"\n"
+"-- In case of both `Either`s being `Left`s, keep the\n"
+"-- value stored in the first `Left`.\n"
+"total\n"
+"appEither : Either e (a -> b) -> Either e a -> Either e b\n"
+"\n"
+"total\n"
+"bindEither : Either e a -> (a -> Either e b) -> Either e b\n"
+"\n"
+"-- Keep the first value that is not a `Left`\n"
+"-- If both `Either`s are `Left`s, use the given accumulator\n"
+"-- for the error values\n"
+"total\n"
+"firstEither : (e -> e -> e) -> Either e a -> Either e a -> Either e a\n"
+"\n"
+"-- Keep the last value that is not a `Left`\n"
+"-- If both `Either`s are `Left`s, use the given accumulator\n"
+"-- for the error values\n"
+"total\n"
+"lastEither : (e -> e -> e) -> Either e a -> Either e a -> Either e a\n"
+"\n"
+"total\n"
+"fromEither : (e -> c) -> (a -> c) -> Either e a -> c\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:92
+msgid "Implement the following generic functions for `List`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises4.md:93
+#, no-wrap
+msgid ""
+"total\n"
+"mapList : (a -> b) -> List a -> List b\n"
+"\n"
+"total\n"
+"filterList : (a -> Bool) -> List a -> List a\n"
+"\n"
+"-- re-implement list concatenation (++) such that e.g. (++) [1, 2] [3, 4] = [1, 2, 3, 4]\n"
+"-- note that because this function conflicts with the standard\n"
+"-- Prelude.List.(++), if you use it then you will need to prefix it with\n"
+"-- the name of your module, like DataTypes.(++) or Ch3.(++). alternatively\n"
+"-- you could simply call the function something unique like myListConcat or concat'\n"
+"total\n"
+"(++) : List a -> List a -> List a\n"
+"\n"
+"-- return the first value of a list, if it is non-empty\n"
+"total\n"
+"headMaybe : List a -> Maybe a\n"
+"\n"
+"-- return everything but the first value of a list, if it is non-empty\n"
+"total\n"
+"tailMaybe : List a -> Maybe (List a)\n"
+"\n"
+"-- return the last value of a list, if it is non-empty\n"
+"total\n"
+"lastMaybe : List a -> Maybe a\n"
+"\n"
+"-- return everything but the last value of a list,\n"
+"-- if it is non-empty\n"
+"total\n"
+"initMaybe : List a -> Maybe (List a)\n"
+"\n"
+"-- accumulate the values in a list using the given\n"
+"-- accumulator function and initial value\n"
+"--\n"
+"-- Examples:\n"
+"-- `foldList (+) 10 [1,2,7] = 20`\n"
+"-- `foldList String.(++) \"\" [\"Hello\",\"World\"] = \"HelloWorld\"`\n"
+"-- `foldList last Nothing (mapList Just [1,2,3]) = Just 3`\n"
+"total\n"
+"foldList : (acc -> el -> acc) -> acc -> List el -> acc\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:139
+msgid ""
+"Assume we store user data for our web application in the following record:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises4.md:140
+#, no-wrap
+msgid ""
+"record Client where\n"
+"  constructor MkClient\n"
+"  name          : String\n"
+"  title         : Title\n"
+"  age           : Bits8\n"
+"  passwordOrKey : Either Bits64 String\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:150
+msgid ""
+"Using `LoginError` from an earlier exercise, implement function `login`, "
+"which, given a list of `Client`s plus a value of type `Credentials` will "
+"return either a `LoginError` in case no valid credentials where provided, or "
+"the first `Client` for whom the credentials match."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Exercises4.md:151
+#: ../src/Tutorial/Functions1/Exercises.md:25
+#, no-wrap
+msgid "Exercise 5"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:154
+msgid ""
+"Using your data type for chemical elements from an earlier exercise, "
+"implement a function for calculating the molar mass of a molecular formula."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:156
+msgid ""
+"Use a list of elements each paired with its count (a natural number) for "
+"representing formulae. For instance:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Exercises4.md:157
+#, no-wrap
+msgid ""
+"ethanol : List (Element,Nat)\n"
+"ethanol = [(C,2),(H,6),(O,1)]\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Exercises4.md:163
+msgid ""
+"Hint: You can use function `cast` to convert a natural number to a `Double`."
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:1
+#, no-wrap
+msgid "Generic Data Types"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.DataTypes.GenericDataTypes\n"
+"\n"
+"import Tutorial.DataTypes.Enumerations\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:10
+msgid ""
+"Sometimes, a concept is general enough that we'd like to apply it not just "
+"to one type, but to all kinds of types. For instance, it would be highly "
+"inconvenient if we had to define a notion of a list over and over again for "
+"every type we might want to put in a list, a list of integers and a list of "
+"strings may have differently typed contents, but they share the same "
+"structure, and repeating that structure would lead to lots of code "
+"duplication. Instead we'd like to have a single generic list type "
+"*parameterized* by the type of value it stores."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:12
+msgid ""
+"In this section, we will explore the definition and use of generic types."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:13
+#, no-wrap
+msgid "Maybe"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:16
+msgid ""
+"Suppose we want to parse a value of the `Weekday` type, described in the "
+"section on enumerations, from user input. Such a parsing function should "
+"return `Saturday` if the user provided string was `\"Saturday\"`, but what "
+"should it return if the input were, say, `\"sdfkl332\"`? We have a number of "
+"options here. For instance, we could return another \"default\" value, such "
+"as `Sunday`, but we must consider what behavior programmers using our "
+"library might expect. Silently continuing with such a default value in the "
+"face of invalid user input is very rarely the best option, and can lead to a "
+"lot of confusion."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:18
+msgid ""
+"If we were working in a traditional imperative language, our parsing "
+"function would probably throw an exception upon encountering such invalid "
+"input. Idris has the option to throw an exception too, through the "
+"[`idris_crash`](https://www.idris-lang.org/Idris2/prelude/docs/"
+"Builtin.html#Builtin.idris_crash) function in the *Prelude*, but we need to "
+"abandon totality to do this; our function would no longer return a value for "
+"every possible input. This is a high price to pay for something as "
+"commonplace as a parsing error."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:20
+msgid ""
+"In a language like Java, C#, or C++, our function *might* also return some "
+"sort of `null` value (leading to the dreaded `NullPointerException` if not "
+"handled properly in the consuming code). Our solution will be conceptually "
+"similar, but instead of silently returning a `null`, we will make the "
+"possibility of failure visible in the type. We'll define a custom data type, "
+"which encapsulates the possibility of failure."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:22
+msgid ""
+"Defining new data types in Idris is very cheap, in terms of the amount of "
+"code needed, so this pattern is very often encountered as a way of "
+"increasing type safety. Here's what such a bespoke type might look like for "
+"our use-case, along with the associated parsing function:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:23
+#, no-wrap
+msgid ""
+"data MaybeWeekday = WD Weekday | NoWeekday\n"
+"\n"
+"total\n"
+"readWeekday : String -> MaybeWeekday\n"
+"readWeekday \"Monday\"    = WD Monday\n"
+"readWeekday \"Tuesday\"   = WD Tuesday\n"
+"readWeekday \"Wednesday\" = WD Wednesday\n"
+"readWeekday \"Thursday\"  = WD Thursday\n"
+"readWeekday \"Friday\"    = WD Friday\n"
+"readWeekday \"Saturday\"  = WD Saturday\n"
+"readWeekday \"Sunday\"    = WD Sunday\n"
+"readWeekday _           = NoWeekday\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:39
+msgid ""
+"But what if we'd like also like to read a `Bool` from user input? We'd have "
+"to write another custom data type, `MaybeBool`, and so on for all the types "
+"we'd like to be able to parse from a `String`."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:41
+msgid ""
+"Idris, like many other programming languages, allows us to generalize this "
+"behavior by using *generic data types*. Here's what the *generic* version of "
+"our `MaybeWeekday` might look like:"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:46
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> While the prelude calls this type `Maybe`, we are calling it `Option` to avoid conflict. We are also altering the names of the data constructors `Some` is equivlant to `Just`, and `None` is equivalent to `Nothing`.\n"
+">\n"
+"> You may recognize the name `Option` from other programming languages. For instance Rust uses the name `Option` to refer to this concept and C++ uses `optional`.\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:47
+#, no-wrap
+msgid ""
+"data Option a = Some a | None\n"
+"\n"
+"total\n"
+"readBool : String -> Option Bool\n"
+"readBool \"True\"    = Some True\n"
+"readBool \"False\"   = Some False\n"
+"readBool _         = None\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:58
+msgid ""
+"Let's go to the REPL and take a look at the types to get a feel for what we "
+"are working with here:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:59
+#, no-wrap
+msgid ""
+"Tutorial.DataTypes.GenericDataTypes> :t Some\n"
+"Tutorial.DataTypes.GenericDataTypes.Some : a -> Option a\n"
+"Tutorial.DataTypes.GenericDataTypes> :t None\n"
+"Tutorial.DataTypes.GenericDataTypes.None : Option a\n"
+"Tutorial.DataTypes.GenericDataTypes> :t Option\n"
+"Tutorial.DataTypes.GenericDataTypes.Option : Type -> Type\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:74
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> `Option` is what we call a *type constructor*, it is not yet a saturated type. It is, instead, a *function* from `Type` to `Type`. Only when we provide it a `Type` argument does it actually become a *type*.\n"
+">\n"
+"> We say that `Option` is a type constructor *parameterized* over a *parameter* of type `Type`. While `Option` may not be a type, `Option Bool` is a type, and so is `Option Weekday`. Even `Option (Option Bool)` is a valid type.\n"
+">\n"
+"> `Some` and `None` are `Option`'s *data constructors*, they are functions used to create values of type `Option a` for a given type `a`\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:76
+msgid ""
+"Let's see some other use cases for `Option`. Below is a safe division "
+"operation, returning `None` on an attempt to divide by zero, instead of "
+"throwing an exception:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:77
+#, no-wrap
+msgid ""
+"total\n"
+"safeDiv : Integer -> Integer -> Option Integer\n"
+"safeDiv n 0 = None\n"
+"safeDiv n k = Some (n `div` k)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:85
+msgid ""
+"It is important to understand the distinction between a function returning, "
+"say, `Maybe Integer` and returning `null` in a language like Java. In the "
+"former case, the possibility of failure is visible in the types, and as a "
+"result the type checker forces the programmer to deal with the possibility "
+"of the function returning `Nothing`; you can't get an `Integer` out of a "
+"`Maybe Integer` without pattern matching on it and exposing the `Nothing`, "
+"and Idris doesn't let us forget to handle a case in a pattern match. This "
+"stands in stark contrast with the Java-esq approach, where `null` is "
+"implicitly a valid value of *every* pointer-backed type, and programmers may "
+"(and often *will*) forget to handle the `null` case, leading to unexpected "
+"and often hard to debug runtime exceptions."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:86
+#, no-wrap
+msgid "Either"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:89
+msgid ""
+"While `Maybe` is very useful for quickly encoding the possibilty of failure, "
+"the one value it can provide for the failure case, `Nothing`, isn't very "
+"informative in that it doesn't encode any information about *what* went "
+"wrong. While there are many cases where this is sensible (for instance, if "
+"you are attempting to look up a value in a Map, a return value of `Nothing` "
+"can reasonably be assumed to mean the desired value wasn't present in the "
+"Map), there are many more cases where multiple things could have gone wrong "
+"and the user of or function would know to know which of the things actually "
+"did go wrong."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:91
+msgid ""
+"As an example, in the case of our `Weekday` parsing function, it might be "
+"useful later on to know the value of the invalid input string. Just like "
+"with `Maybe`/`Option` in the previous section, this concept is general "
+"enough that we want to consider other types of invalid data."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:93
+msgid "Let's build a data type to encode this:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:94
+#, no-wrap
+msgid "data Validated e a = Invalid e | Valid a\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:102
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> `Validated` is a type constructor parameterized over *two* type parameters, `e` and `a`.\n"
+">\n"
+"> It's data constructors are `Invalid`, which holds a value describing some error condition, and `Valid`, which describes the result of a successful computation.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:104
+msgid ""
+"With our new `Validated` type, we can augment our `readWeekday` function "
+"with some pretty useful error reporting:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:105
+#, no-wrap
+msgid ""
+"total\n"
+"readWeekdayV : String -> Validated String Weekday\n"
+"readWeekdayV \"Monday\"    = Valid Monday\n"
+"readWeekdayV \"Tuesday\"   = Valid Tuesday\n"
+"readWeekdayV \"Wednesday\" = Valid Wednesday\n"
+"readWeekdayV \"Thursday\"  = Valid Thursday\n"
+"readWeekdayV \"Friday\"    = Valid Friday\n"
+"readWeekdayV \"Saturday\"  = Valid Saturday\n"
+"readWeekdayV \"Sunday\"    = Valid Sunday\n"
+"readWeekdayV s           = Invalid (\"Not a weekday: \" ++ s)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:122
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> Much like `Maybe`, this is such a general and common concept that the *Prelude* already contains a data type like `Validated`: `Either`\n"
+">\n"
+"> Either's `Left` data constructor is equivalent to `Validated`'s `Invalid`, and `Right` is equivalent to `Valid`.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:124
+msgid ""
+"It is very common for functions to encode the possibility of failure by "
+"returning an `Either err val`, where `err` is the error type and `val` is "
+"the desired return type. This provides a type safe (and total!) alternative "
+"to throwing a catchable exception in an imperative language."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:127
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> Use of `Either` does not always imply that `Left` is an error and `Right` is a success, a function returning `Either` just means that it can have two different types of results, each of which are *tagged* with the corresponding data constructor.\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:128
+#, no-wrap
+msgid "List"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:131
+msgid ""
+"One of the most important data structures in pure functional programming is "
+"the singly linked list, defined as follows (called `Seq` in order for it not "
+"to collide with `List`, which is of course already available from the "
+"Prelude):"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:132
+#, no-wrap
+msgid "data Seq a = Nil | (::) a (Seq a)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:143
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> `Seq` consists of two *data constructors*:\n"
+">\n"
+"> - `Nil`, representing the empty list\n"
+"> - `(::)`, usually pronounced 'cons', which adds a new element of type `a` onto another list of values of type `a`.\n"
+">\n"
+"> Notice how we are using operators as data constructors, this is sometimes quite useful, but it's usually more helpful to give your functions and data constructors clear names, and only use operators sparingly, when there is a compelling case to be made that they would improve readability.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:145
+msgid ""
+"If we wanted to use the `List` data constructors directly, it would look "
+"something like this:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:146
+#, no-wrap
+msgid ""
+"total\n"
+"ints : List Int64\n"
+"ints = 1 :: 2 :: -3 :: Nil\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:153
+msgid ""
+"However, there is a more concise way of writing the above. Idris accepts "
+"special syntax for constructing data types consisting exactly of the two "
+"constructors `Nil` and `(::)`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:154
+#, no-wrap
+msgid ""
+"total\n"
+"ints2 : List Int64\n"
+"ints2 = [1, 2, -3]\n"
+"\n"
+"total\n"
+"ints3 : List Int64\n"
+"ints3 = []\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:165
+msgid ""
+"The two definitions `ints` and `ints2` are treated identically by the "
+"compiler."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:168
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> List syntax can also be used in pattern matching.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:170
+msgid ""
+"`Seq` and `List` both have another special property, each of them is defined "
+"in terms of itself, due to the cons operating taking a value and *another* "
+"`List`/`Seq` as arguments. We call such data types *recursive* data types, "
+"and as a result of their recursive nature, decomposing or consuming them "
+"typically requires recursive functions."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:172
+msgid ""
+"In a traditional imperative language, we might use a for loop, or similar "
+"construct, to iterate over the values of a `List`, but traditional loops "
+"don't exist in a lanugage without in-place mutation. Let's take a look at "
+"the recursive way of summing a list of integers:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:173
+#, no-wrap
+msgid ""
+"total\n"
+"intSum : List Integer -> Integer\n"
+"intSum Nil       = 0\n"
+"intSum (n :: ns) = n + intSum ns\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:181
+msgid ""
+"Recursive functions can be hard to grasp at first, so we'll break this down "
+"a bit. If we invoke `intSum` with the empty list, the first pattern matches "
+"and the function returns zero immediately. If, however, we invoke `intSum` "
+"with a non-empty list - `[7,5,9]` for instance - the following happens:"
+msgstr ""
+
+#. type: Bullet: '1. '
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:183
+msgid ""
+"The second pattern matches and splits the list into two parts: Its head "
+"(`7`) is bound to variable `n` and its tail (`[5,9]`) is bound to `ns`:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:184
+#, no-wrap
+msgid "   7 + intSum [5,9]\n"
+msgstr ""
+
+#. type: Bullet: '2. '
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:189
+msgid ""
+"In a second invocation, `intSum` is called with a new list: `[5,9]`. The "
+"second pattern matches, `n` is bound to `5`, and `ns` is bound to `[9]`:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:190
+#, no-wrap
+msgid "   7 + (5 + intSum [9])\n"
+msgstr ""
+
+#. type: Bullet: '3. '
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:195
+msgid ""
+"In a third invocation `intSum` is called with list `[9]`. The second pattern "
+"matches, `n` is bound to `9`, and `ns` is bound to `[]`:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:196
+#, no-wrap
+msgid "   7 + (5 + (9 + intSum [])\n"
+msgstr ""
+
+#. type: Bullet: '4. '
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:201
+msgid ""
+"In a fourth invocation, `intSum` is called with list `[]` and returns `0` "
+"immediately:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:202
+#, no-wrap
+msgid "   7 + (5 + (9 + 0)\n"
+msgstr ""
+
+#. type: Bullet: '5. '
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:207
+msgid "In the third invocation, `9` and `0` are added and `9` is returned:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:208
+#, no-wrap
+msgid "   7 + (5 + 9)\n"
+msgstr ""
+
+#. type: Bullet: '6. '
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:213
+msgid "In the second invocation, `5` and `9` are added and `14` is returned:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:214
+#, no-wrap
+msgid "   7 + 14\n"
+msgstr ""
+
+#. type: Bullet: '7. '
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:219
+msgid ""
+"Finally, our initial invocation of `intSum` adds `7` and `14`, returning "
+"`21`."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:221
+msgid ""
+"The recursive implementation of `intSum` leads to a sequence of nested calls "
+"to `intSum`, terminating once the argument is the empty list."
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:222
+#, no-wrap
+msgid "Generic Functions"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:225
+msgid ""
+"In order to fully appreciate the versatility of generic data types, we need "
+"to talk about generic functions. Much like generic types, they are "
+"parameterized over one or more *type parameters*."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:227
+msgid ""
+"Consider, for instance, breaking a value out of the `Option` data type. In "
+"the event it contains a `Some`, we'd like to return the stored value, while "
+"for the `None` case we'd like to provide a default value. Let's take a look "
+"at a function that implements this logic, specialized over `Integer`s:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:228
+#, no-wrap
+msgid ""
+"total\n"
+"integerFromOption : Integer -> Option Integer -> Integer\n"
+"integerFromOption _ (Some y) = y\n"
+"integerFromOption x None     = x\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:236
+msgid ""
+"As the pattern of this section might imply, this approach isn't as general "
+"as we'd like; with a specialized implementation like this, we'd need "
+"similarly bespoke functions to break a value out of an `Option Bool`, or an "
+"`Option String`, or any other possible `Option` type. We can, of course, do "
+"better, with our generic `fromOption` function:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:237
+#, no-wrap
+msgid ""
+"total\n"
+"fromOption : a -> Option a -> a\n"
+"fromOption _ (Some y) = y\n"
+"fromOption x None     = x\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:245
+msgid ""
+"The lower-case `a` here is once again a *type parameter*, allowing us to "
+"read the type signature as \"For any type `a`, given a *value* of type `a`, "
+"and a value of type `Option a`, we can return a value of type `a`\"."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:248
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> The compiler knows nothing about `a` except for the fact that it is a type, as a result we can't summon a value of `a` out of thin air like we can with an `Integer`. We *must* have a value available to deal with the `None` case.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:250
+msgid ""
+"The equivalent to `fromOption` for `Maybe` is called `fromMaybe` and is "
+"available from the `Data.Maybe` module in the *base* library."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:252
+msgid ""
+"Sometimes, even `fromOption` is not general enough. Assume we'd like to "
+"print the value of a freshly parsed `Bool`, giving some generic error "
+"message in case of a `None`. We can't use `fromOption` for this, as we have "
+"an `Option Bool` and we'd like to return a `String`. Here's one way we might "
+"accomplish this:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:253
+#, no-wrap
+msgid ""
+"total\n"
+"option : b -> (a -> b) -> Option a -> b\n"
+"option _ f (Some y) = f y\n"
+"option x _ None     = x\n"
+"\n"
+"total\n"
+"handleBool : Option Bool -> String\n"
+"handleBool = option \"Not a boolean value.\" show\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:265
+msgid ""
+"The function `option` is parameterized over *two* type parameters. The `a` "
+"parameter represents the type of the values stored in the `Option`, while "
+"`b` is the return type of the function. If the `Option` turns out to be a "
+"`Just`, we need a way to convert the resulting `a` to a `b`, and that's done "
+"using second argument, which has the type of a function from `a` to `b`."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/GenericDataTypes.md:267
+msgid ""
+"In Idris, lower-case identifiers in function types are treated as *type "
+"parameters*, while upper-case identifiers are treated as types or type "
+"constructors, which must be in scope."
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes/Records.md:1
+#, no-wrap
+msgid "Records"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:3
+#, no-wrap
+msgid ""
+"module Tutorial.DataTypes.Records\n"
+"\n"
+"import Tutorial.DataTypes.Enumerations\n"
+"import Tutorial.DataTypes.SumTypes\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:11
+msgid ""
+"It is often useful to group together several related values into a single "
+"logical unit. For instance, in our web application, we might want to group "
+"several pieces of information about a user into a single data type. Such "
+"data types are often called *product types*. The most common and convenient "
+"way to define such types is the `record` keyword:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:12
+#, no-wrap
+msgid ""
+"record User where\n"
+"  constructor MkUser\n"
+"  name  : String\n"
+"  title : Title\n"
+"  age   : Bits8\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:21
+msgid ""
+"The declaration above creates a new *type*, called `User`, and a new *data "
+"constructor* called `MkUser`. As usual, let's have a look at their types in "
+"the REPL:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/Records.md:22
+#, no-wrap
+msgid ""
+"Tutorial.DataTypes.Records> :t User\n"
+"Tutorial.DataTypes.Records.User : Type\n"
+"Tutorial.DataTypes.Records> :t MkUser\n"
+"Tutorial.DataTypes.Records.MkUser : String -> Title -> Bits8 -> User\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:30
+msgid ""
+"We can use `MkUser`, which is a function from `String` to `Title` to `Bits8` "
+"to `User`, to create values of type `User`:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:31
+#, no-wrap
+msgid ""
+"total\n"
+"agentY : User\n"
+"agentY = MkUser \"Y\" (Other \"Agent\") 51\n"
+"\n"
+"total\n"
+"drNo : User\n"
+"drNo = MkUser \"No\" dr 73\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:42
+msgid ""
+"We can also use pattern matching to extract the fields from a value of the "
+"`User` type, binding them to local variables, just as we previously explored "
+"in the context of sum types:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:43
+#, no-wrap
+msgid ""
+"total\n"
+"greetUser : User -> String\n"
+"greetUser (MkUser n t _) = greet t n\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:50
+msgid ""
+"In our `greetUser` function, the `name` and `title` field are bound to two "
+"new local variables (`n` and `t` respectively), which can then be used on "
+"the right hand side of its implementation. For the `age` field, which is not "
+"used on the right hand side, we can use an underscore as a catch-all "
+"pattern, signifying our intent to ignore it's value."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:52
+msgid ""
+"In this instance, Idris will prevent us from making a common mistake, if we "
+"confuse the order of arguments, the implementation will no longer type check."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:54
+msgid "We can verify this by putting the erroneous code in a `failing` block:"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:61
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> The `failing` keyword marks an indented code block which is intended to fail to type check. Idris will attempt to compile the code inside the `failing` block, and give us an error if the included code actually does type check.\n"
+">\n"
+"> Additionally, a string can optionally be specified as an argument to the `failing` keyword. If such a string is given, Idris will verify that the resulting compilation error contains the provided string, and provide a compilation error otherwise.\n"
+">\n"
+"> `failing` blocks serve as a useful tool to show that type saftey works in two directions, allowing us to show not only that valid code type checks, but also that invalid code does not type check.\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:62
+#, no-wrap
+msgid ""
+"failing \"Mismatch between: String and Title\"\n"
+"  greetUser' : User -> String\n"
+"  greetUser' (MkUser n t _) = greet n t\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:69
+msgid ""
+"Alternatively, we can prevent such errors more generally by exploiting the "
+"fact that the arguments of a record constructor are, in fact, *named "
+"arguments*:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:70
+#, no-wrap
+msgid ""
+"total\n"
+"greetUser' : User -> String\n"
+"greetUser' (MkUser {name = n, title = t, age = _}) = greet t n\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:77
+msgid ""
+"We'll explore this syntax in full detail in the chapter on advanced function "
+"topics, but for now, take note that using the named argument syntax frees us "
+"from having to care about the order of the augments:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:78
+#, no-wrap
+msgid ""
+"total\n"
+"greetUser'' : User -> String\n"
+"greetUser'' (MkUser {age = _, title = t, name = n}) = greet t n\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:85
+msgid ""
+"For every record field, Idris creates an accessor function of the same name. "
+"This can either be used as a regular function, or it can be used in postfix "
+"notation by appending it to a variable of the associated record type "
+"separated by a dot:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:86
+#, no-wrap
+msgid ""
+"getAgeFunction : User -> Bits8\n"
+"getAgeFunction u = age u\n"
+"\n"
+"getAgePostfix : User -> Bits8\n"
+"getAgePostfix u = u.age\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Records.md:94
+#, no-wrap
+msgid "Syntactic Sugar for Records"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:97
+msgid ""
+"As we discussed in the introduction, Idris is a *pure* functional "
+"programming language. In pure functions, we are not allowed to modify global "
+"mutable state, as such, if we want to modify a record value, we must create "
+"a *new* value, leaving the original value remaining unchanged. Records, like "
+"other values in Idris, are *immutable*. While this *can* have an impact on "
+"performance, it comes with the benefit that we can freely pass a record "
+"value to different functions, without needing to consider the possibility of "
+"the functions modifying the value through in-place mutation. These are, "
+"again, very strong guarantees, making it drastically easier to reason about "
+"our code."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:99
+msgid ""
+"There are several ways to modify a record, the most general being to pattern "
+"match on the record and adjust each field as desired. If, for instance, we'd "
+"like to increase the age of a `User` by one, we could do the following:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:100
+#, no-wrap
+msgid ""
+"total\n"
+"incAge : User -> User\n"
+"incAge (MkUser name title age) = MkUser name title (age + 1)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:107
+msgid ""
+"That's a lot of code for such a simple thing, so Idris offers several "
+"syntactic conveniences for \"modifying\" values in records. For instance, "
+"using *record* syntax, we can directly access and update the `age` field of "
+"a value:"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:110
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> In record syntax, `:=` updates the named field to a provided *value*, while `$=` updates the named field by applying a provided *function* to its current value.\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:111
+#, no-wrap
+msgid ""
+"total\n"
+"incAge2 : User -> User\n"
+"incAge2 u = { age := u.age + 1 } u\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:118
+msgid ""
+"Here, the assignment operator `:=` assigns a new value to the `age` field in "
+"the record stored in `u`. Remember, this will create a new `User` value, the "
+"original value in `u` remains unaffected by this."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:120
+msgid ""
+"We can access a record field, either by using the field name as a projection "
+"function (`age u`; also have a look at `:t age` in the REPL), or by using "
+"dot syntax: `u.age`. This is its own special syntax and is *not* related to "
+"the dot operator for function composition (`(.)`)."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:122
+msgid ""
+"Modifying a record field is such a common use case that Idris provides "
+"special syntax for it as well:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:123
+#, no-wrap
+msgid ""
+"total\n"
+"incAge3 : User -> User\n"
+"incAge3 u = { age $= (+ 1) } u\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:130
+#, no-wrap
+msgid "In this example, we use an *operator section* (`(+ 1)`) to define a function that accepts a numeric value and adds one to to it, here inferred to have type `Bits8 -> Bits8` due to the type of the `age` field, in a concise manner. As a more general alternative, we could have used an anonymous function instead:\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:131
+#, no-wrap
+msgid ""
+"total\n"
+"incAge4 : User -> User\n"
+"incAge4 u = { age $= \\x => x + 1 } u\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:138
+msgid ""
+"Since our function's argument `u` is only used once at the very end, we can "
+"drop it altogether, to get the following, highly concise version. You may "
+"recognize this as an example of [tacit programming](https://en.wikipedia.org/"
+"wiki/Tacit_programming), sometimes also called \"point-free\" style:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:139
+#, no-wrap
+msgid ""
+"total\n"
+"incAge5 : User -> User\n"
+"incAge5 = { age $= (+ 1) }\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:146
+msgid "As usual, we should give this a try at the REPL:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/Records.md:147
+#, no-wrap
+msgid ""
+"Tutorial.DataTypes.Records> incAge5 drNo\n"
+"MkUser \"No\" (Other \"Dr.\") 74\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:154
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> Record syntax can also be used to set and/or update multiple record fields at once\n"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:155
+#, no-wrap
+msgid ""
+"total\n"
+"drNoJunior : User\n"
+"drNoJunior = { name $= (++ \" Jr.\"), title := Mr, age := 17 } drNo\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Records.md:161
+#, no-wrap
+msgid "Tuples"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:164
+msgid ""
+"Previously, we refereed to records as *product types*. Much like how *sum "
+"types* are named by analogy to addition, product types are named by analogy "
+"to multiplication. Before we dig into this, lets define an example record to "
+"discuss in concrete terms:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:165
+#, no-wrap
+msgid ""
+"record Foo where\n"
+"  constructor MkFoo\n"
+"  wd   : Weekday\n"
+"  bool : Bool\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:173
+msgid ""
+"Consider how many possible values there are of type `Foo`. There are 7 "
+"possible values for the `wd` field, since it is of type `Weekday`, and 2 "
+"possible values for the `bool` field. Since `Foo` can contain any possible "
+"combination of valid values of these two types, we need to multiply, or take "
+"the *product*, the numbers of possible values for each of the two types, "
+"getting `7 * 2 = 14`."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:175
+msgid ""
+"The most basic product type is the `Pair`, a type that stores two values, "
+"each of different types. Idris provides `Pair` in the *Prelude*:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:176
+#, no-wrap
+msgid ""
+"total\n"
+"weekdayAndBool : Weekday -> Bool -> Pair Weekday Bool\n"
+"weekdayAndBool wd b = MkPair wd b\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:183
+msgid ""
+"Since it is quite common to return several values from a function wrapped in "
+"a `Pair`, or a larger tuple, Idris provides some syntactic sugar for working "
+"with tuples. Instead of `Pair Weekday Bool`, we can write `(Weekday, Bool)`. "
+"Likewise, instead of `MkPair wd b`, we can write `(wd, b)` (the space is "
+"optional):"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:184
+#, no-wrap
+msgid ""
+"total\n"
+"weekdayAndBool2 : Weekday -> Bool -> (Weekday, Bool)\n"
+"weekdayAndBool2 wd b = (wd, b)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:191
+msgid "This works also for nested tuples:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:192
+#, no-wrap
+msgid ""
+"total\n"
+"triple : Pair Bool (Pair Weekday String)\n"
+"triple = MkPair False (Friday, \"foo\")\n"
+"\n"
+"total\n"
+"triple2 : (Bool, Weekday, String)\n"
+"triple2 = (False, Friday, \"foo\")\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:206
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> Tuples of more than two elements, such as in the `triple2` example, are converted into nested tuples, as in the `triple` example, by the Idris compiler.\n"
+">\n"
+"> `(a, b, c)` becomes `(a, (b, c))`, also written `Pair a (Pair b c)`, `(a, b, c, d)` becomes `(a, (b, (c, d)))`, and so on.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:208
+msgid "Tuple syntax can also be used in pattern matching:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:209
+#, no-wrap
+msgid ""
+"total\n"
+"bar : Bool\n"
+"bar = case triple of\n"
+"  (b,wd,_) => b && isWeekend wd\n"
+msgstr ""
+
+#. type: Title ##
+#: ../src/Tutorial/DataTypes/Records.md:216
+#, no-wrap
+msgid "As Patterns"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:219
+msgid ""
+"Sometimes, we'd like to take apart a value by pattern matching on it, but "
+"still retain the original value as a whole for using it in further "
+"computations:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/Records.md:220
+#, no-wrap
+msgid ""
+"total\n"
+"baz : (Bool,Weekday,String) -> (Nat,Bool,Weekday,String)\n"
+"baz t@(_,_,s) = (length s, t)\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/Records.md:227
+msgid ""
+"In our `baz` function, the variable `t` is *bound* to the triple as a whole, "
+"which is then reused to construct the resulting quadruple. Remember, that "
+"`(Nat,Bool,Weekday,String)` is just sugar for `Pair Nat "
+"(Bool,Weekday,String)`, and `(length s, t)` is just sugar for `MkPair "
+"(length s) t`. Hence, the implementation above is correct as is confirmed by "
+"the type checker."
+msgstr ""
+
+#. type: Title #
+#: ../src/Tutorial/DataTypes/SumTypes.md:1
+#, no-wrap
+msgid "Sum Types"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/SumTypes.md:3
+#, no-wrap
+msgid "module Tutorial.DataTypes.SumTypes \n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:8
+msgid ""
+"The simple enumerations we covered in the previous chapter are only the most "
+"basic form of the more general *sum types*. A lot of traditional imperative "
+"programming languages, if they have enumerations at all, only have the basic "
+"form we've already explored, where the only data stored in a value of the "
+"enumeration type is the information on which variant the particular value "
+"is. Like other functional programming languages and many contemporary "
+"imperative languages, Idris goes a step further, allowing you to store "
+"additional data of your choosing in each of the variants of your type."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:10
+msgid ""
+"To provide an example, lets assume we'd like to write some web form, where "
+"users of our web application can tell us how they would like to be "
+"addressed. We'll give them a choice between two common predefined forms of "
+"address (Mr and Mrs), but also allow them to input a completely custom, "
+"freeform value. We can encode these choices in an Idris data type like so:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/SumTypes.md:11
+#, no-wrap
+msgid ""
+"public export\n"
+"data Title = Mr | Mrs | Other String\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:17
+msgid ""
+"This looks almost like the enumeration types from the previous section, "
+"except that there is a new *thing* in the `Other` \"slot\", called a *data "
+"constructor*, which accepts a `String` argument."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:20
+#, no-wrap
+msgid ""
+"> [!TIP]\n"
+"> The values in a simple enumeration are also called (nullary) data constructors\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:22
+msgid "If we inspect the types at the REPL, we learn the following:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/SumTypes.md:23
+#, no-wrap
+msgid ""
+"Tutorial.DataTypes.SumTypes> :t Mr\n"
+"Tutorial.DataTypes.SumTypes.Mr : Title\n"
+"Tutorial.DataTypes.SumTypes> :t Other\n"
+"Tutorial.DataTypes.SumTypes.Other : String -> Title\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:31
+msgid ""
+"As the REPL has informed us,`Other` is actually a *function* from a `String` "
+"to a `Title`. This means that we can pass `Other` a `String` argument and "
+"get a `Title` as the result:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/SumTypes.md:32
+#, no-wrap
+msgid ""
+"public export\n"
+"total\n"
+"dr : Title\n"
+"dr = Other \"Dr.\"\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:40
+msgid ""
+"Just as with simple enumerations, a value of type `Title` can only consist "
+"of one of the three choices listed above, and we can again use pattern "
+"matching to implement functions on the `Title` data type in a provably total "
+"way:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/SumTypes.md:41
+#, no-wrap
+msgid ""
+"export\n"
+"total\n"
+"showTitle : Title -> String\n"
+"showTitle Mr        = \"Mr.\"\n"
+"showTitle Mrs       = \"Mrs.\"\n"
+"showTitle (Other x) = x\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:54
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> In the last pattern match, the string value stored in the `Other` data constructor is *bound* to the local variable `x`. Additionally, the `Other x` pattern has to be wrapped in parentheses, as otherwise Idris would think that `Other` and `x` were two distinct function arguments.\n"
+">\n"
+"> Pattern matching as such is a very common way to extract the values from data constructors.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:56
+msgid ""
+"We can build upon `showTitle` to implement a function for creating a "
+"courteous greeting from a `Title` and a name, passed in as a `String`. We'll "
+"use string literals and the string concatenation operator `(++)` to assemble "
+"the greeting from its parts:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/SumTypes.md:57
+#, no-wrap
+msgid ""
+"export\n"
+"total\n"
+"greet : Title -> String -> String\n"
+"greet t name = \"Hello, \" ++ showTitle t ++ \" \" ++ name ++ \"!\"\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:65
+msgid "At the REPL:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/SumTypes.md:66
+#, no-wrap
+msgid ""
+"Tutorial.DataTypes.SumTypes> greet dr \"Höck\"\n"
+"\"Hello, Dr. Höck!\"\n"
+"Tutorial.DataTypes.SumTypes> greet Mrs \"Smith\"\n"
+"\"Hello, Mrs. Smith!\"\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:74
+msgid ""
+"Data types such as `Title` are called *sum types*, as they consist of the "
+"sum of their different parts: A value of type `Title` is either a `Mr`, a "
+"`Mrs`, or a `String` wrapped up in `Other`."
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:76
+msgid ""
+"To provide another (drastically simplified) example of a sum type, let's "
+"assume that we want to allow two forms of authentication in our web "
+"application, either by entering a username plus a password (which we will "
+"represent with an unsigned 64 bit integer here), or by providing username "
+"plus a very complex secret key (which we will represent with a string). We "
+"can encode these two options as a sum type as follows:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/SumTypes.md:77
+#, no-wrap
+msgid "data Credentials = Password String Bits64 | Key String String\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:82
+msgid ""
+"We can then use this type to implement a very primitive login function by "
+"hard-coding some known credentials:"
+msgstr ""
+
+#. type: Fenced code block (idris)
+#: ../src/Tutorial/DataTypes/SumTypes.md:83
+#, no-wrap
+msgid ""
+"total\n"
+"login : Credentials -> String\n"
+"login (Password \"Anderson\" 6665443) = greet Mr \"Anderson\"\n"
+"login (Key \"Y\" \"xyz\")               = greet (Other \"Agent\") \"Y\"\n"
+"login _                             = \"Access denied!\"\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:93
+#, no-wrap
+msgid ""
+"> [!NOTE]\n"
+"> As our `login` function demonstrates, we can also pattern match against primitive values by using integer and string literals.\n"
+msgstr ""
+
+#. type: Plain text
+#: ../src/Tutorial/DataTypes/SumTypes.md:95
+msgid "Let's go ahead and try out `login` at the REPL:"
+msgstr ""
+
+#. type: Fenced code block (repl)
+#: ../src/Tutorial/DataTypes/SumTypes.md:96
+#, no-wrap
+msgid ""
+"Tutorial.DataTypes.SumTypes> login (Password \"Anderson\" 6665443)\n"
+"\"Hello, Mr. Anderson!\"\n"
+"Tutorial.DataTypes.SumTypes> login (Key \"Y\" \"xyz\")\n"
+"\"Hello, Agent Y!\"\n"
+"Tutorial.DataTypes.SumTypes> login (Key \"Y\" \"foo\")\n"
+"\"Access denied!\"\n"
+msgstr ""

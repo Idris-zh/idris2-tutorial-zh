@@ -1,0 +1,49 @@
+# Chinese translations for Idris 2 Community Tutorial package
+# Copyright (C) 2026 Stefan Hoeck, Idris Community
+# This file is distributed under the same license as the Idris 2 Community Tutorial package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Idris 2 Community Tutorial 1.0\n"
+"POT-Creation-Date: 2026-06-14 03:36+0000\n"
+"PO-Revision-Date: 2026-12-31 14:43+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title #
+#: ../src/Preface.md:1
+#, no-wrap
+msgid "The Idris 2 Programming Language"
+msgstr "关于 Idris 编程语言"
+
+#. type: Plain text
+#: ../src/Preface.md:4
+msgid ""
+"_by Stefan Höck, Nathan McCarty, [and others](https://github.com/idris-"
+"community/idris2-tutorial/graphs/contributors)_"
+msgstr ""
+"_作者：Stefan Höck、Nathan McCarty、[等人](https://github.com/idris-"
+"community/idris2-tutorial/graphs/contributors)_"
+
+#. type: Plain text
+#: ../src/Preface.md:6
+msgid ""
+"Welcome to the community Idris 2 tutorial! This book aims to be a "
+"comprehensive resource for learning the Idris 2 programming language."
+msgstr ""
+"欢迎来到社区 Idris 2 教程！本书旨在成为学习 Idris 2 编程语言的全面资源。"
+
+#. type: Plain text
+#: ../src/Preface.md:7
+msgid ""
+"This book is rendered from a collection of [Idris source files](https://"
+"github.com/idris-community/idris2-tutorial) structured as a normal Idris "
+"project, which you can download and play around with."
+msgstr ""
+"本书由一组 [Idris 源文件](https://github.com/idris-community/idris2-tutorial)"
+"渲染而成，这些源文件按普通 Idris 项目的方式组织，你可以下载它们并动手尝试。"

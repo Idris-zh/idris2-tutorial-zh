@@ -1,0 +1,726 @@
+# Chinese translations for Idris 2 Community Tutorial package
+# Copyright (C) 2026 Stefan Hoeck, Idris Community
+# This file is distributed under the same license as the Idris 2 Community Tutorial package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Idris 2 Community Tutorial 1.0\n"
+"POT-Creation-Date: 2026-06-14 03:36+0000\n"
+"PO-Revision-Date: 2026-12-31 14:43+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title #
+#: ../src/SUMMARY.md:1
+#, no-wrap
+msgid "Summary"
+msgstr "目录"
+
+#. type: Plain text
+#: ../src/SUMMARY.md:4
+msgid "[The Idris 2 Programming Langauge](./Preface.md)"
+msgstr "[关于 Idris 编程语言](./Preface.md)"
+
+#. type: Title #
+#: ../src/SUMMARY.md:5
+#, no-wrap
+msgid "Core Language Features"
+msgstr "核心语言特性"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Introduction](./Tutorial/Intro.md)"
+msgstr "[引言](./Tutorial/Intro.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid ""
+"[About The Idris Programming Language](./Tutorial/Intro/AboutTheLanguage.md)"
+msgstr "[关于 Idris 编程语言](./Tutorial/Intro/AboutTheLanguage.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Using the REPL](./Tutorial/Intro/UsingTheRepl.md)"
+msgstr "[使用 REPL](./Tutorial/Intro/UsingTheRepl.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[A First Idris Program](./Tutorial/Intro/FirstIdrisProgram.md)"
+msgstr "[第一个 Idris 程序](./Tutorial/Intro/FirstIdrisProgram.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[The Shape of an Idris Definition](./Tutorial/Intro/ShapeOfADef.md)"
+msgstr "[如何声明一个 Idris 定义](./Tutorial/Intro/ShapeOfADef.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Where to Get Help](./Tutorial/Intro/WhereToGetHelp.md)"
+msgstr "[在哪里可以获得帮助](./Tutorial/Intro/WhereToGetHelp.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Intro/Conclusion.md)"
+msgstr "[结论](./Tutorial/Intro/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Introduction To Functions](./Tutorial/Functions1.md)"
+msgstr "[函数第 1 部分](./Tutorial/Functions1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid ""
+"[Functions With More Than One Argument](./Tutorial/Functions1/"
+"FunctionsWithMultipleArguments.md)"
+msgstr "[多参函数](./Tutorial/Functions1/FunctionsWithMultipleArguments.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Function Composition](./Tutorial/Functions1/FunctionComposition.md)"
+msgstr "[函数组合](./Tutorial/Functions1/FunctionComposition.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Higher Order Functions](./Tutorial/Functions1/HigherOrder.md)"
+msgstr "[高阶函数](./Tutorial/Functions1/HigherOrder.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Currying](./Tutorial/Functions1/Currying.md)"
+msgstr "[柯里化](./Tutorial/Functions1/Currying.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Anonymous Functions](./Tutorial/Functions1/Lambdas.md)"
+msgstr "[匿名函数](./Tutorial/Functions1/Lambdas.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Operators](./Tutorial/Functions1/Operators.md)"
+msgstr "[运算符](./Tutorial/Functions1/Operators.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Introductory Function Exercises](./Tutorial/Functions1/Exercises.md)"
+msgstr "[函数入门练习](./Tutorial/Functions1/Exercises.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Functions1/Conclusion.md)"
+msgstr "[结论](./Tutorial/Functions1/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Algebraic Data Types](./Tutorial/DataTypes.md)"
+msgstr "[代数数据类型](./Tutorial/DataTypes.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Enumerations](./Tutorial/DataTypes/Enumerations.md)"
+msgstr "[枚举](./Tutorial/DataTypes/Enumerations.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Enumeration Exercises](./Tutorial/DataTypes/Exercises1.md)"
+msgstr "[枚举练习](./Tutorial/DataTypes/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Sum Types](./Tutorial/DataTypes/SumTypes.md)"
+msgstr "[和类型](./Tutorial/DataTypes/SumTypes.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Sum Type Exercises](./Tutorial/DataTypes/Exercises2.md)"
+msgstr "[和类型练习](./Tutorial/DataTypes/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Records](./Tutorial/DataTypes/Records.md)"
+msgstr "[记录](./Tutorial/DataTypes/Records.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Record Exercises](./Tutorial/DataTypes/Exercises3.md)"
+msgstr "[记录练习](./Tutorial/DataTypes/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Generic Data Types](./Tutorial/DataTypes/GenericDataTypes.md)"
+msgstr "[泛型数据类型](./Tutorial/DataTypes/GenericDataTypes.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Generic Data Type Exercises](./Tutorial/DataTypes/Exercises4.md)"
+msgstr "[泛型数据类型练习](./Tutorial/DataTypes/Exercises4.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid ""
+"[Alternative Syntax for Data Definitions](./Tutorial/DataTypes/AltSyntax.md)"
+msgstr "[数据定义的替代语法](./Tutorial/DataTypes/AltSyntax.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/DataTypes/Conclusion.md)"
+msgstr "[结论](./Tutorial/DataTypes/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Interfaces](./Tutorial/Interfaces.md)"
+msgstr "[接口](./Tutorial/Interfaces.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Interface Basics](./Tutorial/Interfaces/Basics.md)"
+msgstr "[接口基础](./Tutorial/Interfaces/Basics.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Interfaces/Exercises1.md)"
+msgstr "[练习第 1 部分](./Tutorial/Interfaces/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[More About Interfaces](./Tutorial/Interfaces/More.md)"
+msgstr "[更多关于接口的信息](./Tutorial/Interfaces/More.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Interfaces/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/Interfaces/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Interfaces in the Prelude](./Tutorial/Interfaces/Prelude.md)"
+msgstr "[*Prelude* 中的接口](./Tutorial/Interfaces/Prelude.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Interfaces/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/Interfaces/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Interfaces/Conclusion.md)"
+msgstr "[结论](./Tutorial/Interfaces/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Functions Part 2](./Tutorial/Functions2.md)"
+msgstr "[函数第 2 部分](./Tutorial/Functions2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid ""
+"[Let Bindings and Local Definitions](./Tutorial/Functions2/LetBindings.md)"
+msgstr "[Let 绑定和局部定义](./Tutorial/Functions2/LetBindings.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Functions2/Exercises1.md)"
+msgstr "[练习](./Tutorial/Functions2/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[The Truth about Function Arguments](./Tutorial/Functions2/TheTruth.md)"
+msgstr "[关于函数参数的真相](./Tutorial/Functions2/TheTruth.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Programming with Holes](./Tutorial/Functions2/Holes.md)"
+msgstr "[孔编程](./Tutorial/Functions2/Holes.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Functions2/Conclusion.md)"
+msgstr "[结论](./Tutorial/Functions2/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Dependent Types](./Tutorial/Dependent.md)"
+msgstr "[依值类型](./Tutorial/Dependent.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Length-Indexed Lists](./Tutorial/Dependent/LengthIndexedLists.md)"
+msgstr "[长度索引列表](./Tutorial/Dependent/LengthIndexedLists.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Dependent/Exercises1.md)"
+msgstr "[练习](./Tutorial/Dependent/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Fin: Safe Indexing Into Vectors](./Tutorial/Dependent/Fin.md)"
+msgstr "[`Fin`：向量的安全索引](./Tutorial/Dependent/Fin.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Dependent/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/Dependent/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Compile-Time Computations](./Tutorial/Dependent/Comptime.md)"
+msgstr "[编译时计算](./Tutorial/Dependent/Comptime.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Dependent/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/Dependent/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Dependent/Conclusion.md)"
+msgstr "[结论](./Tutorial/Dependent/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[IO: Programming with Side Effects](./Tutorial/IO.md)"
+msgstr "[IO：有副作用的编程](./Tutorial/IO.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Pure Side Effects?](./Tutorial/IO/PureSideEffects.md)"
+msgstr "[纯副作用？](./Tutorial/IO/PureSideEffects.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/IO/Exercises1.md)"
+msgstr "[练习第 1 部分](./Tutorial/IO/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Do Blocks, Desugared](./Tutorial/IO/DoUnsugared.md)"
+msgstr "[Do 语法块，脱糖](./Tutorial/IO/DoUnsugared.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/IO/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/IO/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Working With Files](./Tutorial/IO/Files.md)"
+msgstr "[使用文件](./Tutorial/IO/Files.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/IO/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/IO/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[How `IO` is Implemented](./Tutorial/IO/Impl.md)"
+msgstr "[`IO` 是如何实现的](./Tutorial/IO/Impl.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/IO/Conclusion.md)"
+msgstr "[结论](./Tutorial/IO/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Functor and Friends](./Tutorial/Functor.md)"
+msgstr "[函子和它的朋友们](./Tutorial/Functor.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Functor](./Tutorial/Functor/Functor.md)"
+msgstr "[函子](./Tutorial/Functor/Functor.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Functor/Exercises1.md)"
+msgstr "[练习第 1 部分](./Tutorial/Functor/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Applicative](./Tutorial/Functor/Applicative.md)"
+msgstr "[应用子](./Tutorial/Functor/Applicative.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Functor/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/Functor/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Monad](./Tutorial/Functor/Monad.md)"
+msgstr "[单子](./Tutorial/Functor/Monad.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Functor/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/Functor/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Background and further Reading](./Tutorial/Functor/Background.md)"
+msgstr "[背景和延伸阅读](./Tutorial/Functor/Background.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Functor/Conclusion.md)"
+msgstr "[结论](./Tutorial/Functor/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Recursion and Folds](./Tutorial/Folds.md)"
+msgstr "[递归和折叠](./Tutorial/Folds.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Recursion](./Tutorial/Folds/Recursion.md)"
+msgstr "[递归](./Tutorial/Folds/Recursion.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Folds/Exercises1.md)"
+msgstr "[练习第 1 部分](./Tutorial/Folds/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Notes on Totality Checking](./Tutorial/Folds/Totality.md)"
+msgstr "[关于完全性检查的一些注意事项](./Tutorial/Folds/Totality.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Folds/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/Folds/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Interface Foldable](./Tutorial/Folds/Foldable.md)"
+msgstr "[Foldable 接口](./Tutorial/Folds/Foldable.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Folds/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/Folds/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Folds/Conclusion.md)"
+msgstr "[结论](./Tutorial/Folds/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Effectful Traversals](./Tutorial/Traverse.md)"
+msgstr "[遍历副作用](./Tutorial/Traverse.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Reading CSV Tables](./Tutorial/Traverse/CSV.md)"
+msgstr "[读取 CSV 表](./Tutorial/Traverse/CSV.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Traverse/Exercises1.md)"
+msgstr "[练习第 1 部分](./Tutorial/Traverse/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Programming with State](./Tutorial/Traverse/State.md)"
+msgstr "[用状态编程](./Tutorial/Traverse/State.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Traverse/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/Traverse/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[The Power of Composition](./Tutorial/Traverse/Composition.md)"
+msgstr "[组合的力量](./Tutorial/Traverse/Composition.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Traverse/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/Traverse/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Traverse/Conclusion.md)"
+msgstr "[结论](./Tutorial/Traverse/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Sigma Types](./Tutorial/DPair.md)"
+msgstr "[Sigma 类型](./Tutorial/DPair.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Dependent Pairs](./Tutorial/DPair/DPair.md)"
+msgstr "[依值对](./Tutorial/DPair/DPair.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/DPair/Exercises1.md)"
+msgstr "[练习第 1 部分](./Tutorial/DPair/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Use Case: Nucleic Acids](./Tutorial/DPair/DNA.md)"
+msgstr "[用例：核酸](./Tutorial/DPair/DNA.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/DPair/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/DPair/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Use Case: CSV Files with a Schema](./Tutorial/DPair/CSV.md)"
+msgstr "[用例：带有模式的 CSV 文件](./Tutorial/DPair/CSV.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/DPair/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/DPair/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/DPair/Conclusion.md)"
+msgstr "[结论](./Tutorial/DPair/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Propositional Equality](./Tutorial/Eq.md)"
+msgstr "[命题等式](./Tutorial/Eq.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Equality as a Type](./Tutorial/Eq/Eq.md)"
+msgstr "[等式作为一种类型](./Tutorial/Eq/Eq.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Eq/Exercises1.md)"
+msgstr "[练习第 1 部分](./Tutorial/Eq/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Programs as Proofs](./Tutorial/Eq/ProgramsAsProofs.md)"
+msgstr "[程序作为证明](./Tutorial/Eq/ProgramsAsProofs.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Eq/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/Eq/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Into the Void](./Tutorial/Eq/Void.md)"
+msgstr "[进入虚空](./Tutorial/Eq/Void.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Eq/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/Eq/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Rewrite Rules](./Tutorial/Eq/Rewrite.md)"
+msgstr "[重写规则](./Tutorial/Eq/Rewrite.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Eq/Exercises4.md)"
+msgstr "[练习第 4 部分](./Tutorial/Eq/Exercises4.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Eq/Conclusion.md)"
+msgstr "[结论](./Tutorial/Eq/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Predicates and Proof Search](./Tutorial/Predicates.md)"
+msgstr "[谓词和证明搜索](./Tutorial/Predicates.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Preconditions](./Tutorial/Predicates/Preconditions.md)"
+msgstr "[前置条件](./Tutorial/Predicates/Preconditions.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Predicates/Exercises1.md)"
+msgstr "[练习第 1 部分](./Tutorial/Predicates/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Contracts between Values](./Tutorial/Predicates/Contracts.md)"
+msgstr "[值之间的契约](./Tutorial/Predicates/Contracts.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Predicates/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/Predicates/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid ""
+"[Use Case: Flexible Error Handling](./Tutorial/Predicates/ErrorHandling.md)"
+msgstr "[用例：灵活的错误处理](./Tutorial/Predicates/ErrorHandling.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Predicates/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/Predicates/Exercises3.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[The Truth about Interfaces](./Tutorial/Predicates/Truth.md)"
+msgstr "[关于接口的真相](./Tutorial/Predicates/Truth.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Conclusion](./Tutorial/Predicates/Conclusion.md)"
+msgstr "[结论](./Tutorial/Predicates/Conclusion.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:125
+msgid "[Primitives](./Tutorial/Prim.md)"
+msgstr "[原语](./Tutorial/Prim.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[How Primitives are Implemented](./Tutorial/Prim/Prim.md)"
+msgstr "[原语是如何实现的](./Tutorial/Prim/Prim.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Working with Strings](./Tutorial/Prim/Strings.md)"
+msgstr "[使用字符串](./Tutorial/Prim/Strings.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Prim/Exercises1.md)"
+msgstr "[练习第 1 部分](./Tutorial/Prim/Exercises1.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Integers](./Tutorial/Prim/Integers.md)"
+msgstr "[整数](./Tutorial/Prim/Integers.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Prim/Exercises2.md)"
+msgstr "[练习第 2 部分](./Tutorial/Prim/Exercises2.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Refined Primitives](./Tutorial/Prim/Refined.md)"
+msgstr "[精炼原语](./Tutorial/Prim/Refined.md)"
+
+#. type: Bullet: '  - '
+#: ../src/SUMMARY.md:125
+msgid "[Exercises](./Tutorial/Prim/Exercises3.md)"
+msgstr "[练习第 3 部分](./Tutorial/Prim/Exercises3.md)"
+
+#. type: Title #
+#: ../src/SUMMARY.md:128
+#, no-wrap
+msgid "Appendices"
+msgstr "附录"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:134
+msgid "[Getting Started with pack and Idris 2](./Appendices/Install.md)"
+msgstr "[pack 和 Idris2 入门](./Appendices/Install.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:134
+msgid "[Interactive Editing in Neovim](./Appendices/Neovim.md)"
+msgstr "[Neovim 中的交互式编辑](./Appendices/Neovim.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:134
+msgid "[Structuring Idris Projects](./Appendices/Projects.md)"
+msgstr "[构造 Idris 项目](./Appendices/Projects.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:134
+msgid "[A Deep Dive into Quantitative Type Theory](./Appendices/QTT.md)"
+msgstr "[深入理解量化类型理论](./Appendices/QTT.md)"
+
+#. type: Title #
+#: ../src/SUMMARY.md:137
+#, no-wrap
+msgid "Exercise Solutions"
+msgstr "习题解答"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Introductory Function Exercises](./Solutions/Functions1.md)"
+msgstr "[函数第 1 部分](./Solutions/Functions1.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Algebraic Data Types](./Solutions/DataTypes.md)"
+msgstr "[代数数据类型](./Solutions/DataTypes.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Interfaces](./Solutions/Interfaces.md)"
+msgstr "[接口](./Solutions/Interfaces.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Functions Part 2](./Solutions/Functions2.md)"
+msgstr "[函数第 2 部分](./Solutions/Functions2.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Dependent Types](./Solutions/Dependent.md)"
+msgstr "[依值类型](./Solutions/Dependent.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[IO: Programming with Side Effects](./Solutions/IO.md)"
+msgstr "[IO：副作用编程](./Solutions/IO.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Functor and Friends](./Solutions/Functor.md)"
+msgstr "[函子及其相关](./Solutions/Functor.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Recursion and Folds](./Solutions/Folds.md)"
+msgstr "[递归与折叠](./Solutions/Folds.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Effectful Traversals](./Solutions/Traverse.md)"
+msgstr "[带副作用的遍历](./Solutions/Traverse.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Sigma Types](./Solutions/DPair.md)"
+msgstr "[Sigma 类型](./Solutions/DPair.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Propositional Equality](./Solutions/Eq.md)"
+msgstr "[命题等式](./Solutions/Eq.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Predicates and Proof Search](./Solutions/Predicates.md)"
+msgstr "[谓词和证明搜索](./Solutions/Predicates.md)"
+
+#. type: Bullet: '- '
+#: ../src/SUMMARY.md:151
+msgid "[Primitives](./Solutions/Prim.md)"
+msgstr "[原语](./Solutions/Prim.md)"
